@@ -1,0 +1,1301 @@
+{
+  "model": "text-embedding-3-large",
+  "terms": [
+    {
+      "field": "bridge_type",
+      "name": "悬索桥",
+      "aliases": []
+    },
+    {
+      "field": "bridge_type",
+      "name": "拱桥",
+      "aliases": []
+    },
+    {
+      "field": "bridge_type",
+      "name": "斜拉桥",
+      "aliases": []
+    },
+    {
+      "field": "bridge_type",
+      "name": "梁桥",
+      "aliases": [
+        "梁式桥"
+      ]
+    },
+    {
+      "field": "bridge_type",
+      "name": "涵洞",
+      "aliases": []
+    },
+    {
+      "field": "bridge_type",
+      "name": "混合梁桥",
+      "aliases": []
+    },
+    {
+      "field": "bridge_type",
+      "name": "盖板涵",
+      "aliases": []
+    },
+    {
+      "field": "bridge_type",
+      "name": "简支梁桥",
+      "aliases": []
+    },
+    {
+      "field": "bridge_type",
+      "name": "管涵",
+      "aliases": []
+    },
+    {
+      "field": "bridge_type",
+      "name": "箱涵",
+      "aliases": []
+    },
+    {
+      "field": "bridge_type",
+      "name": "连续刚构桥",
+      "aliases": []
+    },
+    {
+      "field": "bridge_type",
+      "name": "连续梁桥",
+      "aliases": []
+    },
+    {
+      "field": "bridge_type",
+      "name": "预应力混凝土空心板梁桥",
+      "aliases": []
+    },
+    {
+      "field": "bridge_type",
+      "name": "预应力混凝土箱梁桥",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "U形桥台",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "上部结构及下部结构",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "主梁",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "主梁内顶板",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "主梁混凝土桥面板",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "主梁箱梁",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "主缆巡检通道扶手绳及扣板",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "主缆扶手绳及扣板",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "伸缩缝",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "伸缩缝装置",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "伸缩缝装置混凝土",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "伸缩缝装置锚固区",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "伸缩缝锚固区",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "台帽",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "台身",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "吊索",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "吊索减震器及支架",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "吊索护套",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "墩台基础",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "墩台挡块",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "护坡",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "护套",
+      "aliases": [
+        "保护套"
+      ]
+    },
+    {
+      "field": "component",
+      "name": "护栏",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "护栏和风障",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "护栏栏杆",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "支座",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "支座钢垫板",
+      "aliases": [
+        "钢制支座垫板"
+      ]
+    },
+    {
+      "field": "component",
+      "name": "支座钢构件",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "支座钢组件",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "斜拉索",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "斜拉索PE护套",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "斜拉索密封圈",
+      "aliases": [
+        "斜拉索橡胶密封圈"
+      ]
+    },
+    {
+      "field": "component",
+      "name": "斜拉索护套",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "斜拉索护套及密封圈",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "斜拉索螺旋线",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "斜拉索锚具",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "斜拉索锚固端",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "斜拉索防雨罩密封胶",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "板梁铰缝",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "栏杆",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "栏杆、护栏",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "桥台",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "桥台台帽",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "桥台台身",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "桥台挡块",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "桥墩",
+      "aliases": [
+        "墩柱"
+      ]
+    },
+    {
+      "field": "component",
+      "name": "桥面铺装",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "梁体",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "检修井盖板",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "检修养护设施",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "正交异性板横向加劲肋",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "泄水管",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "泄水装置",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "涵台（侧墙）",
+      "aliases": [
+        "涵台侧墙"
+      ]
+    },
+    {
+      "field": "component",
+      "name": "混凝土构件",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "混凝土箱梁",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "照明装置",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "盆式支座螺栓",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "盖板",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "盖梁",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "空心板梁",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "箱梁",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "索塔",
+      "aliases": [
+        "主塔",
+        "塔柱",
+        "塔身",
+        "桥塔"
+      ]
+    },
+    {
+      "field": "component",
+      "name": "索塔基座",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "索塔基础",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "索夹防水螺母",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "翼墙",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "翼墙、耳墙",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "螺栓",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "重力式桥台",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "钢箱梁",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "钢箱梁局部混凝土",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "钢箱梁螺栓",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "钢箱梁连接件",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "钢锚梁",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "钢锚梁螺栓",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "铰缝",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "锚碇",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "锥坡、护坡",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "防水帽",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "阻尼器钢组件",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "预应力混凝土现浇箱梁",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "预应力混凝土箱梁",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "预应力混凝土连续箱梁",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "风嘴",
+      "aliases": []
+    },
+    {
+      "field": "component",
+      "name": "龙门架基础螺栓",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "PE网裂",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "伸缩缝堵塞",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "伸缩缝损坏",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "冲刷",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "冲蚀",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "冲蚀冲刷",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "刮擦",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "刮痕",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "台前填土流失",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "台身斜向裂缝",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "台身竖向裂缝",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "吊索护套破损",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "吊索表面劣化",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "基础冲蚀冲刷",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "孔洞",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "密封圈开裂",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "密封圈渗水",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "密封圈老化开裂",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "密封材料劣化",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "密封胶老化开裂",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "扣板松弛",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "扣板脱落",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "扶手绳扣板松弛",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "扶手绳扣板脱落",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "护坡开裂",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "护坡破损",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "护套刮擦",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "护套表面损伤",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "护套表面缺损",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "挡块开裂",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "挡块破损",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "支座严重串动",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "支座偏位",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "支座局部脱空",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "支座移位",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "支座纵向偏位",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "支座脱空",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "支座钢垫板锈蚀",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "斜向裂缝",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "斜拉索异常抖动",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "未勾缝",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "松散",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "桥面纵向裂缝",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "梁体积水",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "横向裂缝",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "污染",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "油渍",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "泄水管缺失",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "泥土堆积",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "涂层剥落",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "涂层劣化",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "涂层开裂",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "涂层损伤",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "涂层缺陷",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "混凝土剥落",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "混凝土破损",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "混凝土表观缺损",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "混凝土裂缝",
+      "aliases": [
+        "混凝土开裂"
+      ]
+    },
+    {
+      "field": "defect",
+      "name": "混凝土锈胀",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "渗水",
+      "aliases": [
+        "漏水"
+      ]
+    },
+    {
+      "field": "defect",
+      "name": "渗水析白",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "渗漏",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "漏油",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "漏焊",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "火损",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "烟熏",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "烟熏痕迹",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "焊缝不饱满",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "焊缝开裂",
+      "aliases": [
+        "焊接裂纹",
+        "焊缝裂纹"
+      ]
+    },
+    {
+      "field": "defect",
+      "name": "焊缝气孔",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "焊缝缺陷",
+      "aliases": [
+        "焊缝施工缺陷"
+      ]
+    },
+    {
+      "field": "defect",
+      "name": "焊缝锈蚀",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "焦斑",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "盖板缺失",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "破损",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "破损露筋",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "砼缺陷",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "积水",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "空洞",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "竖向裂缝",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "索体防护层缺损",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "索力偏差",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "纵向裂缝",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "缺失",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "缺焊",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "网状裂缝",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "网裂",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "翼墙错位",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "老化开裂",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "脏污",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "脱空",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "蜂窝",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "蜂窝麻面",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "螺栓松动",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "螺栓缺失",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "螺栓缺失及松动",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "螺栓连接缺陷",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "螺栓锈断",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "表面涂层劣化",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "表面裂缝",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "裂纹",
+      "aliases": [
+        "开裂",
+        "裂缝"
+      ]
+    },
+    {
+      "field": "defect",
+      "name": "连接件松脱",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "连接构件松弛脱落",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "连接间隙",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "钢构件表面劣化",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "钢构件裂纹",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "钢构件连接件断裂",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "钢构件锈蚀",
+      "aliases": [
+        "钢材锈蚀",
+        "钢构件腐蚀"
+      ]
+    },
+    {
+      "field": "defect",
+      "name": "钢筋锈胀",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "钢筋锈蚀",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "钢箱梁内锈蚀",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "钢箱梁涂层劣化",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "铰缝渗水",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "铰缝缺损",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "铰缝通长渗水",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "铺装病害",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "锈胀",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "锈胀露筋",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "锈蚀",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "锈迹",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "锚固区开裂",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "锚固区混凝土开裂",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "锚固区网状裂缝",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "锚固端渗漏及锈蚀",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "锚固端积水",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "锚固端积水锈蚀",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "锚固端锈蚀",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "锥坡开裂",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "防护层破损",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "防水帽漏油",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "防水缺陷",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "防水螺母与螺母间存在缝隙",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "防腐涂装维护",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "附属设施缺失破损",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "霉斑",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "露筋",
+      "aliases": [
+        "钢筋外露"
+      ]
+    },
+    {
+      "field": "defect",
+      "name": "露筋锈蚀",
+      "aliases": []
+    },
+    {
+      "field": "defect",
+      "name": "频率偏差",
+      "aliases": [
+        "基频偏差"
+      ]
+    },
+    {
+      "field": "defect",
+      "name": "麻面",
+      "aliases": []
+    },
+    {
+      "field": "material",
+      "name": "PE",
+      "aliases": []
+    },
+    {
+      "field": "material",
+      "name": "密封胶",
+      "aliases": []
+    },
+    {
+      "field": "material",
+      "name": "橡胶",
+      "aliases": []
+    },
+    {
+      "field": "material",
+      "name": "混凝土",
+      "aliases": [
+        "砼"
+      ]
+    },
+    {
+      "field": "material",
+      "name": "片石混凝土",
+      "aliases": []
+    },
+    {
+      "field": "material",
+      "name": "环氧沥青",
+      "aliases": []
+    },
+    {
+      "field": "material",
+      "name": "钢",
+      "aliases": [
+        "钢材",
+        "钢结构"
+      ]
+    },
+    {
+      "field": "material",
+      "name": "钢筋混凝土",
+      "aliases": []
+    },
+    {
+      "field": "material",
+      "name": "镀锌钢丝",
+      "aliases": []
+    },
+    {
+      "field": "material",
+      "name": "预应力混凝土",
+      "aliases": []
+    },
+    {
+      "field": "material",
+      "name": "高密度聚乙烯",
+      "aliases": []
+    },
+    {
+      "field": "material",
+      "name": "高密度聚乙烯及橡胶",
+      "aliases": []
+    }
+  ]
+}

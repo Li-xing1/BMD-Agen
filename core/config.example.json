@@ -1,0 +1,20 @@
+{
+  "chat": {
+    "base_url": "",
+    "api_key": "",
+    "model": "gpt-6.2-sol",
+    "timeout": 360,
+    "max_output_tokens": 14000
+  },
+  "embedding": {
+    "base_url": "",
+    "api_key": "",
+    "model": "text-embedding-3-large"
+  },
+  "neo4j": {
+    "uri": "bolt://127.0.0.1:17687",
+    "username": "neo4j",
+    "password": "",
+    "database": "neo4j"
+  }
+}

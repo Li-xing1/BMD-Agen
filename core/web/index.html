@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bridge maintenance · Decision graph</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/viewer.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Bridge maintenance</h1>
+    <div class="filters">
+      <select id="bridge" aria-label="Bridge type" disabled></select>
+      <label class="search">
+        <input type="search" id="search" aria-label="Search decision cards" placeholder="Search cards, IDs or local reports" disabled>
+      </label>
+    </div>
+  </header>
+  <main>
+    <section class="map" aria-label="Knowledge graph">
+      <div id="viewport">
+        <canvas id="graph" tabindex="0" aria-label="Decision graph. Use arrow keys to pan, plus and minus to zoom, and Home to fit. Browse paths in the decision card panel."></canvas>
+        <div id="tooltip" hidden></div>
+        <div id="message" role="status">Loading decision cards…</div>
+      </div>
+      <div class="graph-status">
+        <span id="count" aria-live="polite"></span>
+        <div class="controls">
+          <button id="out" aria-label="Zoom out" title="Zoom out">−</button>
+          <button id="fit" aria-label="Fit graph to view" title="Fit graph to view">100%</button>
+          <button id="in" aria-label="Zoom in" title="Zoom in">+</button>
+        </div>
+      </div>
+      <div id="legend" aria-label="Node types"></div>
+    </section>
+    <aside>
+      <nav aria-label="Workspace">
+        <a id="show-card" href="/">Decision card</a>
+        <a id="show-ask" href="/maintenance">Repair assistant</a>
+      </nav>
+      <section id="card">
+        <div class="pager">
+          <button id="all" hidden>All cards</button>
+          <span id="page" aria-live="polite"></span>
+          <button id="previous" aria-label="Previous card" title="Previous card" disabled>‹</button>
+          <button id="next" aria-label="Next card" title="Next card" disabled>›</button>
+        </div>
+        <article id="detail"></article>
+      </section>
+      <section id="ask" hidden>
+        <form id="consult">
+          <label for="question">Describe the defect</label>
+          <textarea id="question" rows="5" required dir="auto" placeholder="Include the bridge type, component, material, defect and any measured limits."></textarea>
+          <button type="submit">Get recommendation</button>
+        </form>
+        <article id="answer" aria-live="polite"></article>
+      </section>
+    </aside>
+  </main>
+</body>
+</html>

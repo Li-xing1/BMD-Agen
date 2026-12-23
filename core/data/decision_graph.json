@@ -1,0 +1,2442 @@
+[
+  {
+    "id": "BMD-001",
+    "bridge_type": "悬索桥",
+    "component": "主缆巡检通道扶手绳及扣板",
+    "material": "未明确",
+    "defect": "连接件松脱",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "扶手绳及扣板修复\n对主缆巡检通道扶手绳及扣板进行修复",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-002",
+    "bridge_type": "悬索桥",
+    "component": "主缆扶手绳及扣板",
+    "material": "未明确",
+    "defect": "连接构件松弛脱落",
+    "condition": "适用于该连接构件松弛脱落；程度阈值未给出。",
+    "repair_plan": "主缆巡检通道扶手绳及扣板修复\n尽快修复主缆巡检通道的扶手绳及扣板",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-003",
+    "bridge_type": "悬索桥",
+    "component": "吊索",
+    "material": "未明确",
+    "defect": "涂层损伤",
+    "condition": "适用于该钢构件表面劣化；程度阈值未给出。",
+    "repair_plan": "部分防腐专项涂装\n定期进行部分防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-004",
+    "bridge_type": "悬索桥",
+    "component": "吊索",
+    "material": "未明确",
+    "defect": "防护层破损",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "吊索护套修复\n及时进行处置修复\n按 JTG/T 5122-2021 第5.1.6条执行",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-005",
+    "bridge_type": "悬索桥",
+    "component": "吊索",
+    "material": "钢",
+    "defect": "吊索表面劣化",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "吊索积水锈蚀处置\n及时进行处置修复\n加强观测\n按 JTG/T 5122-2021 第5.1.8条执行",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-006",
+    "bridge_type": "悬索桥",
+    "component": "吊索",
+    "material": "钢",
+    "defect": "涂层损伤",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "部分防腐专项涂装\n定期进行部分防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-007",
+    "bridge_type": "悬索桥",
+    "component": "栏杆",
+    "material": "钢",
+    "defect": "涂层损伤",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "部分防腐专项涂装\n定期进行部分防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-008",
+    "bridge_type": "悬索桥",
+    "component": "桥面铺装",
+    "material": "环氧沥青",
+    "defect": "铺装病害",
+    "condition": "历史养护处治案例；原文未给出具体工艺条件",
+    "repair_plan": "桥面铺装病害维修\n维修边跨铺装病害",
+    "kind": "implemented_case"
+  },
+  {
+    "id": "BMD-009",
+    "bridge_type": "悬索桥",
+    "component": "正交异性板横向加劲肋",
+    "material": "钢",
+    "defect": "钢构件裂纹",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "横向加劲肋裂纹修补处治\n对正交异性板横向加劲肋裂纹进行修补和处治\n加强观测\n在后续的检查检测中重点关注处治效果",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-010",
+    "bridge_type": "悬索桥",
+    "component": "索塔",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度大于或等于0.15mm的索塔混凝土裂缝。",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-011",
+    "bridge_type": "悬索桥",
+    "component": "索塔",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度小于0.15mm的索塔混凝土裂缝。",
+    "repair_plan": "环氧树脂封闭裂缝\n涂刷环氧树脂进行封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-012",
+    "bridge_type": "悬索桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "混凝土表观缺损修复\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用混凝土材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n对混凝土表层进行涂料防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-013",
+    "bridge_type": "悬索桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "裂缝宽度≥0.15mm时适用",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-014",
+    "bridge_type": "悬索桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "裂缝宽度＜0.15mm时适用",
+    "repair_plan": "环氧树脂封闭裂缝\n涂刷环氧树脂进行封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-015",
+    "bridge_type": "悬索桥",
+    "component": "索塔基础",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度大于或等于0.15mm的索塔基础裂缝。",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-016",
+    "bridge_type": "悬索桥",
+    "component": "索塔基础",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度小于0.15mm的索塔基础裂缝。",
+    "repair_plan": "环氧树脂封闭裂缝\n涂刷环氧树脂进行封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-017",
+    "bridge_type": "悬索桥",
+    "component": "索塔基础",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "露筋锈蚀混凝土修复\n凿除松散混凝土\n对钢筋锈蚀部位进行除锈、阻锈处理\n采用聚合物砂浆修复破损部位",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-018",
+    "bridge_type": "悬索桥",
+    "component": "索塔基础",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "裂缝宽度≥0.15mm时适用",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-019",
+    "bridge_type": "悬索桥",
+    "component": "索塔基础",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "裂缝宽度＜0.15mm时适用",
+    "repair_plan": "环氧树脂封闭裂缝\n涂刷环氧树脂进行封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-020",
+    "bridge_type": "悬索桥",
+    "component": "索夹防水螺母",
+    "material": "未明确",
+    "defect": "连接间隙",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "螺栓预紧力专项检测\n进行螺栓预紧力专项检测\n明确防水螺母是否松动\n进行螺栓预紧力专项检测，明确防水螺母是否松动",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-021",
+    "bridge_type": "悬索桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "涂层损伤",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "部分防腐专项涂装\n定期进行部分防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-022",
+    "bridge_type": "悬索桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "焊缝开裂",
+    "condition": "历史养护处治案例；原文未给出具体工艺条件",
+    "repair_plan": "钢箱梁焊缝开裂维修\n维修钢箱梁内部焊缝开裂",
+    "kind": "implemented_case"
+  },
+  {
+    "id": "BMD-023",
+    "bridge_type": "悬索桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "焊缝开裂",
+    "condition": "存在焊缝开裂；仅表达原文明示的病害存在前提，未给出程度阈值",
+    "repair_plan": "焊缝开裂重新焊接\n对焊缝开裂处重新焊接\n后期加强监测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-024",
+    "bridge_type": "悬索桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "焊缝开裂",
+    "condition": "存在焊缝开裂；仅表达原文明示的病害存在前提，未给出程度阈值",
+    "repair_plan": "焊缝重新焊接\n对焊缝开裂处重新焊接\n后期加强监测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-025",
+    "bridge_type": "悬索桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "焊缝缺陷",
+    "condition": "适用于该焊缝施工缺陷；程度阈值未给出。",
+    "repair_plan": "焊缝维修\n维修存在不饱满、气孔或漏焊的焊缝",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-026",
+    "bridge_type": "悬索桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "焊缝缺陷",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "焊缝缺陷维修\n维修存在不饱满、气孔或漏焊的焊缝",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-027",
+    "bridge_type": "悬索桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "钢箱梁内重新涂装\n进行重新涂装处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-028",
+    "bridge_type": "悬索桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "适用于该钢构件表面劣化；程度阈值未给出。",
+    "repair_plan": "部分防腐专项涂装\n定期进行部分防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-029",
+    "bridge_type": "悬索桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件锈蚀",
+    "condition": "历史养护处治案例；原文未给出具体工艺条件",
+    "repair_plan": "钢箱梁锈蚀维修\n维修钢箱梁内外表面锈蚀",
+    "kind": "implemented_case"
+  },
+  {
+    "id": "BMD-030",
+    "bridge_type": "悬索桥",
+    "component": "锚碇",
+    "material": "未明确",
+    "defect": "混凝土裂缝",
+    "condition": "裂缝宽度≥0.15mm时适用",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-031",
+    "bridge_type": "悬索桥",
+    "component": "锚碇",
+    "material": "未明确",
+    "defect": "混凝土裂缝",
+    "condition": "裂缝宽度＜0.15mm时适用",
+    "repair_plan": "环氧树脂封闭裂缝\n涂刷环氧树脂进行封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-032",
+    "bridge_type": "悬索桥",
+    "component": "锚碇",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度大于或等于0.15mm的锚碇裂缝。",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-033",
+    "bridge_type": "悬索桥",
+    "component": "锚碇",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度小于0.15mm的锚碇裂缝。",
+    "repair_plan": "环氧树脂封闭裂缝\n涂刷环氧树脂进行封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-034",
+    "bridge_type": "斜拉桥",
+    "component": "主梁内顶板",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于主梁内顶板裂缝；裂缝宽度大于等于0.15mm，采用压力压浆法灌注环氧树脂胶。",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n采用压力压浆法灌注环氧树脂胶\n加强对主梁内顶板裂缝的观测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-035",
+    "bridge_type": "斜拉桥",
+    "component": "主梁内顶板",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于主梁内顶板裂缝；裂缝宽度小于0.15mm，采用封闭处理。",
+    "repair_plan": "环氧树脂封闭裂缝\n涂刷环氧树脂进行封闭处理\n加强对主梁内顶板裂缝的观测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-036",
+    "bridge_type": "斜拉桥",
+    "component": "主梁混凝土桥面板",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出。",
+    "repair_plan": "混凝土缺损修补及表面防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-037",
+    "bridge_type": "斜拉桥",
+    "component": "伸缩缝",
+    "material": "未明确",
+    "defect": "伸缩缝堵塞",
+    "condition": "存在该病害；程度阈值未给出。",
+    "repair_plan": "伸缩缝堵塞物清理\n定期对伸缩缝堵塞物进行清理\n保证梁体自由伸缩",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-038",
+    "bridge_type": "斜拉桥",
+    "component": "伸缩缝装置",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于伸缩缝装置混凝土开裂；程度阈值未给出",
+    "repair_plan": "伸缩缝混凝土裂缝修复\n采用环氧砂浆进行涂抹修复",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-039",
+    "bridge_type": "斜拉桥",
+    "component": "伸缩缝装置锚固区",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于伸缩缝装置锚固区裂缝；程度阈值未给出。",
+    "repair_plan": "环氧砂浆修复锚固区裂缝\n采用环氧砂浆进行修复",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-040",
+    "bridge_type": "斜拉桥",
+    "component": "吊索减震器及支架",
+    "material": "钢",
+    "defect": "钢构件锈蚀",
+    "condition": "存在吊索减震器及支架钢材锈蚀；程度阈值未给出",
+    "repair_plan": "吊索减震器及支架加强巡查\n加强对吊索减震器及支架锈蚀的巡查",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-041",
+    "bridge_type": "斜拉桥",
+    "component": "吊索护套",
+    "material": "高密度聚乙烯",
+    "defect": "索体防护层缺损",
+    "condition": "适用于吊索护套破损；程度阈值未给出",
+    "repair_plan": "吊索护套破损处置修复\n对吊索护套破损及时进行处置修复，防止进一步损坏\n按 JTG/T 5122-2021 第5.1.6条执行",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-042",
+    "bridge_type": "斜拉桥",
+    "component": "墩台基础",
+    "material": "未明确",
+    "defect": "基础冲蚀冲刷",
+    "condition": "适用于墩台基础冲蚀、冲刷；原文仅说明必要时采用片石混凝土修补，程度阈值未给出。",
+    "repair_plan": "墩台基础片石混凝土修补\n加强观测\n必要时采用片石混凝土进行修补",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-043",
+    "bridge_type": "斜拉桥",
+    "component": "墩台基础",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出。",
+    "repair_plan": "混凝土缺损修补及表面防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-044",
+    "bridge_type": "斜拉桥",
+    "component": "护栏和风障",
+    "material": "钢",
+    "defect": "钢构件锈蚀",
+    "condition": "历史处治记录，未给出程度阈值。",
+    "repair_plan": "护栏和风障防腐涂装\n开展护栏和风障防腐涂装",
+    "kind": "implemented_case"
+  },
+  {
+    "id": "BMD-045",
+    "bridge_type": "斜拉桥",
+    "component": "支座钢组件",
+    "material": "钢",
+    "defect": "钢构件锈蚀",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "支座钢组件除锈\n对支座钢组件进行除锈\n加强观察",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-046",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索",
+    "material": "钢",
+    "defect": "斜拉索异常抖动",
+    "condition": "适用于检测时发现的斜拉索异常抖动；程度阈值未给出。",
+    "repair_plan": "斜拉索异常抖动监测分析\n进一步加强监测分析",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-047",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索",
+    "material": "钢",
+    "defect": "索力偏差",
+    "condition": "实测频率相对基准年偏差超过10%的斜拉索加强监测。",
+    "repair_plan": "斜拉索索力偏差监测\n对频率偏差超过10%的斜拉索加强监测\n加强斜拉索监测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-048",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "适用于该病害；程度阈值未给出。",
+    "repair_plan": "斜拉索防腐专项涂装\n逐年按批次进行防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-049",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索",
+    "material": "镀锌钢丝",
+    "defect": "频率偏差",
+    "condition": "斜拉索实测基频相对基准的频率偏差绝对值超过10%时加强监测",
+    "repair_plan": "斜拉索加强监测\n对频率偏差绝对值超过10%的斜拉索加强监测\n加强对频率偏差绝对值超过10%的斜拉索监测\n三年内完成全桥斜拉索检测，每年均覆盖长索、中长索和短索",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-050",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索PE护套",
+    "material": "高密度聚乙烯",
+    "defect": "护套表面缺损",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "斜拉索PE护套修补\n对斜拉索PE护套出现的刮痕、开裂进行修补",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-051",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索密封圈",
+    "material": "橡胶",
+    "defect": "密封圈渗水",
+    "condition": "发生渗水的密封圈",
+    "repair_plan": "斜拉索密封圈更换\n密封圈渗水后及时更换",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-052",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索密封圈",
+    "material": "橡胶",
+    "defect": "密封圈渗水",
+    "condition": "发生渗水的密封圈",
+    "repair_plan": "斜拉索密封圈更换\n密封圈渗水后及时更换",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-053",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索密封圈",
+    "material": "橡胶",
+    "defect": "密封圈渗水",
+    "condition": "发生渗水的密封圈",
+    "repair_plan": "斜拉索密封圈更换\n密封圈渗水后及时更换",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-054",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索密封圈",
+    "material": "橡胶",
+    "defect": "密封圈老化开裂",
+    "condition": "老化开裂的密封圈",
+    "repair_plan": "斜拉索密封圈修补\n修补出现老化开裂的斜拉索橡胶密封圈",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-055",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索密封圈",
+    "material": "橡胶",
+    "defect": "密封圈老化开裂",
+    "condition": "老化开裂的密封圈",
+    "repair_plan": "斜拉索密封圈修补\n修补出现老化开裂的斜拉索橡胶密封圈",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-056",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索护套",
+    "material": "PE",
+    "defect": "护套表面损伤",
+    "condition": "适用于斜拉索护套刮擦；程度阈值未给出。",
+    "repair_plan": "斜拉索护套损伤处置修复\n及时进行处置修复\n按 JTG/T 5122-2021 第5.1.6条执行",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-057",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索护套及密封圈",
+    "material": "高密度聚乙烯及橡胶",
+    "defect": "索体防护层缺损",
+    "condition": "适用于吊索PE网裂或密封圈开裂；程度阈值未给出",
+    "repair_plan": "护套及密封圈修补涂装\n对吊索PE网裂、密封圈开裂进行修补\n重新涂装\n加强对吊索防护层破损、积水和锈迹现象的观测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-058",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索螺旋线",
+    "material": "未明确",
+    "defect": "未明确",
+    "condition": "历史处治记录，未给出程度阈值。",
+    "repair_plan": "斜拉索螺旋线修复\n开展斜拉索螺旋线修复",
+    "kind": "implemented_case"
+  },
+  {
+    "id": "BMD-059",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索锚具",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "锚具钢构件锈蚀及涂层缺陷处治\n对锈蚀、涂层缺陷区域进行处治",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-060",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索锚固端",
+    "material": "未明确",
+    "defect": "锚固端渗漏及锈蚀",
+    "condition": "适用于斜拉索锚固端漏油、积水、锈蚀；程度阈值未给出。",
+    "repair_plan": "斜拉索锚固端处置修复\n及时进行处置修复\n加强对拉索下锚头渗水渗油现象的观测\n按 JTG/T 5122-2021 第5.1.8条执行",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-061",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索锚固端",
+    "material": "未明确",
+    "defect": "锚固端积水锈蚀",
+    "condition": "适用于吊索锚固端积水或锈蚀；程度阈值未给出",
+    "repair_plan": "锚固端处置修复\n对吊索锚固端积水、锈蚀病害及时进行处置修复\n按 JTG/T 5122-2021 第5.1.8条执行",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-062",
+    "bridge_type": "斜拉桥",
+    "component": "斜拉索防雨罩密封胶",
+    "material": "密封胶",
+    "defect": "密封材料劣化",
+    "condition": "适用于斜拉索防雨罩密封胶老化开裂；程度阈值未给出。",
+    "repair_plan": "防雨罩密封胶处置修复\n及时进行处置修复\n按 JTG/T 5122-2021 第5.1.6条执行",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-063",
+    "bridge_type": "斜拉桥",
+    "component": "未明确",
+    "material": "钢",
+    "defect": "钢构件连接件断裂",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "钢构件连接件焊缝维修\n适时开展焊缝维修\n后期加强监测\n加强监测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-064",
+    "bridge_type": "斜拉桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "存在该病害；程度阈值未给出。",
+    "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-065",
+    "bridge_type": "斜拉桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于桥墩混凝土表观缺损；程度阈值未给出",
+    "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-066",
+    "bridge_type": "斜拉桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于桥墩裂缝；裂缝宽度大于等于0.15mm，采用压力压浆法灌注环氧树脂胶。",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-067",
+    "bridge_type": "斜拉桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于桥墩裂缝；裂缝宽度小于0.15mm，采用封闭处理。",
+    "repair_plan": "环氧树脂封闭裂缝\n涂刷环氧树脂进行封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-068",
+    "bridge_type": "斜拉桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度大于等于0.15mm的混凝土桥墩裂缝",
+    "repair_plan": "桥墩较宽裂缝压力灌胶\n采用压力灌胶法封闭处理\n加强观察",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-069",
+    "bridge_type": "斜拉桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度小于0.15mm的混凝土桥墩裂缝",
+    "repair_plan": "桥墩细微裂缝封闭\n采用环氧树脂胶封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-070",
+    "bridge_type": "斜拉桥",
+    "component": "检修养护设施",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "适用于该病害；程度阈值未给出。",
+    "repair_plan": "检修设施防腐专项涂装\n逐年按批次进行防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-071",
+    "bridge_type": "斜拉桥",
+    "component": "泄水装置",
+    "material": "未明确",
+    "defect": "附属设施缺失破损",
+    "condition": "存在泄水装置缺失或破损；程度阈值未给出",
+    "repair_plan": "泄水装置维修或更换\n对缺失或破损的泄水装置进行维修\n必要时进行更换",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-072",
+    "bridge_type": "斜拉桥",
+    "component": "混凝土构件",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出。",
+    "repair_plan": "混凝土缺损修复及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复材料进行修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸或环氧树脂）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-073",
+    "bridge_type": "斜拉桥",
+    "component": "照明装置",
+    "material": "未明确",
+    "defect": "附属设施缺失破损",
+    "condition": "存在照明装置缺失或破损；程度阈值未给出",
+    "repair_plan": "照明装置维修或更换\n对缺失或破损的照明装置进行维修\n必要时进行更换",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-074",
+    "bridge_type": "斜拉桥",
+    "component": "盆式支座螺栓",
+    "material": "钢",
+    "defect": "螺栓锈断",
+    "condition": "支座存在螺栓锈断时，必要时更换；具体更换判定阈值未给出",
+    "repair_plan": "支座螺栓更换\n密切关注存在螺栓锈断的支座\n必要时进行螺栓更换",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-075",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "未明确",
+    "defect": "未明确",
+    "condition": "历史养护处治记录同时记载索塔外部涂层劣化、裂缝；原因与处治名称对应关系不明确",
+    "repair_plan": "索塔外部维修\n对索塔外部进行维修",
+    "kind": "implemented_case"
+  },
+  {
+    "id": "BMD-076",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度大于或等于0.15mm的索塔混凝土裂缝。",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-077",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度小于0.15mm的索塔混凝土裂缝。",
+    "repair_plan": "环氧树脂封闭裂缝\n涂刷环氧树脂进行封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-078",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "存在该病害；程度阈值未给出。",
+    "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-079",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于索塔混凝土表观缺损；程度阈值未给出",
+    "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-080",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于索塔破损、空洞、蜂窝或麻面等混凝土表观缺损；程度阈值未给出",
+    "repair_plan": "索塔混凝土缺损修补\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹材料修复缺损（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂等涂料保护混凝土表面（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-081",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于索塔露筋锈蚀；程度阈值未给出",
+    "repair_plan": "索塔露筋锈蚀聚合物砂浆修复\n凿除露筋锈蚀部位的松散混凝土\n对钢筋锈蚀部位进行除锈、阻锈处理\n采用聚合物砂浆修复破损部位",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-082",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "索塔混凝土表观缺损修复\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复混凝土缺损（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n对混凝土表层进行涂料防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-083",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出。",
+    "repair_plan": "混凝土缺损修补及表面防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-084",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "索塔裂缝宽度大于等于0.15mm时采用压力压浆法灌注环氧树脂胶",
+    "repair_plan": "索塔裂缝压力压浆\n对宽度大于等于0.15mm裂缝采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-085",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "索塔裂缝宽度小于0.15mm时采用涂刷环氧树脂封闭处理",
+    "repair_plan": "索塔裂缝环氧树脂封闭\n对宽度小于0.15mm裂缝涂刷环氧树脂进行封闭处理\n加强索塔侧墙修补裂缝封闭后的观测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-086",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "裂缝宽度大于等于0.15mm时采用压力压浆法灌注环氧树脂胶。",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n对裂缝进行专项修复处理\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-087",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "裂缝宽度小于0.15mm时采用封闭处理。",
+    "repair_plan": "环氧树脂胶封闭裂缝\n对裂缝进行专项修复处理\n涂刷环氧树脂胶进行封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-088",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于索塔裂缝；裂缝宽度大于等于0.15mm，采用压力压浆法灌注环氧树脂胶。",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-089",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于索塔裂缝；裂缝宽度小于0.15mm，采用封闭处理。",
+    "repair_plan": "环氧树脂封闭裂缝\n涂刷环氧树脂进行封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-090",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度大于或等于0.15mm的索塔裂缝。",
+    "repair_plan": "环氧树脂压力压浆\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-091",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度大于等于0.15mm的混凝土索塔裂缝",
+    "repair_plan": "索塔较宽裂缝压力灌胶\n采用压力灌胶法封闭处理\n加强观察",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-092",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度大于等于0.15mm的索塔混凝土裂缝",
+    "repair_plan": "裂缝低压灌胶\n采用低压灌胶处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-093",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度小于0.15mm的混凝土索塔裂缝",
+    "repair_plan": "索塔细微裂缝封闭\n采用环氧树脂胶封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-094",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度小于0.15mm的索塔混凝土裂缝",
+    "repair_plan": "裂缝表面封闭\n对裂缝进行表面封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-095",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度小于0.15mm的索塔裂缝。",
+    "repair_plan": "环氧树脂涂刷封闭\n涂刷环氧树脂封闭裂缝",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-096",
+    "bridge_type": "斜拉桥",
+    "component": "索塔",
+    "material": "钢筋混凝土",
+    "defect": "露筋锈蚀",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "索塔露筋锈蚀修复\n凿除松散混凝土\n对钢筋锈蚀部位进行除锈、阻锈处理\n采用聚合物砂浆修复破损部位",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-097",
+    "bridge_type": "斜拉桥",
+    "component": "索塔基座",
+    "material": "未明确",
+    "defect": "未明确",
+    "condition": "历史处治记录中的处治原因与处治范围存在矛盾，未给出程度阈值。",
+    "repair_plan": "索塔基座网裂处置\n开展索塔基座网裂处置",
+    "kind": "implemented_case"
+  },
+  {
+    "id": "BMD-098",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "梁体积水",
+    "condition": "存在该病害；程度阈值未给出。",
+    "repair_plan": "钢箱梁积水排除\n及时排除钢箱梁内部积水",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-099",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "焊缝开裂",
+    "condition": "存在焊缝开裂；仅表达原文明示的病害存在前提，未给出程度阈值",
+    "repair_plan": "焊缝重新焊接\n对焊缝开裂处重新焊接\n后期加强监测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-100",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "焊缝开裂",
+    "condition": "存在焊缝开裂；仅表达原文明示的病害存在前提，未给出程度阈值",
+    "repair_plan": "焊缝重新焊接\n对焊缝开裂处重新焊接\n后期加强监测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-101",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "焊缝开裂",
+    "condition": "存在焊缝开裂；仅表达原文明示的病害存在前提，未给出程度阈值",
+    "repair_plan": "焊缝重新焊接并监测\n对钢箱梁开裂焊缝重新焊接\n加强对已开裂焊缝及周围构件的观测\n尽快开展加固维修",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-102",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "焊缝缺陷",
+    "condition": "存在该病害；程度阈值未给出。",
+    "repair_plan": "焊缝维修\n适时开展焊缝维修",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-103",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "焊缝缺陷",
+    "condition": "适用于该焊缝施工缺陷；程度阈值未给出。",
+    "repair_plan": "焊缝维修\n维修存在不饱满、气孔或漏焊的焊缝",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-104",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "焊缝缺陷",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "钢箱梁焊缝维修\n适时开展焊缝维修\n后期加强监测\n加强监测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-105",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "焊缝锈蚀",
+    "condition": "适用于该病害；程度阈值未给出。",
+    "repair_plan": "焊缝锈蚀维修\n维修锈蚀焊缝",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-106",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "存在该病害；程度阈值未给出。",
+    "repair_plan": "钢构件除锈除污及重新涂装\n开展除锈、除污工作\n对病害部位的钢构件表面重新涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-107",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "适用于该病害；程度阈值未给出。",
+    "repair_plan": "钢构件除锈除污及重新涂装\n对病害部位开展除锈、除污工作\n对病害部位的钢构件表面重新涂装\n涂层受损的钢箱梁、拉索等构件应定期局部防腐涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-108",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "适用于该病害；程度阈值未给出。",
+    "repair_plan": "钢箱梁防腐专项涂装\n逐年按批次进行防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-109",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "适用于该钢构件表面劣化；程度阈值未给出。",
+    "repair_plan": "部分防腐专项涂装\n定期进行部分防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-110",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "适用于钢箱梁涂层劣化、锈蚀；程度阈值未给出",
+    "repair_plan": "部分防腐专项涂装\n每年进行部分防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-111",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "适用于钢箱梁钢构件表面劣化；程度阈值未给出",
+    "repair_plan": "钢构件除锈除污及重新涂装\n开展除锈、除污工作\n对病害部位的钢构件表面重新涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-112",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "适用于钢箱梁锈蚀或涂层劣化；程度阈值未给出",
+    "repair_plan": "钢箱梁重新涂装\n对钢箱梁内锈蚀、涂层劣化部位进行重新涂装处理\n每年进行部分防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-113",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件锈蚀",
+    "condition": "历史处治记录，未给出程度阈值。",
+    "repair_plan": "钢箱梁内表面防腐涂装\n开展钢箱梁内表面防腐涂装",
+    "kind": "implemented_case"
+  },
+  {
+    "id": "BMD-114",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件锈蚀",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "钢箱梁锈蚀处涂层修复\n每年对钢箱梁锈蚀处重新涂刷涂层",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-115",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁局部混凝土",
+    "material": "混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于钢箱梁局部混凝土破损；程度阈值未给出",
+    "repair_plan": "局部混凝土缺损修补及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹材料修复缺损（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂等涂料保护混凝土表面（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-116",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁螺栓",
+    "material": "钢",
+    "defect": "螺栓连接缺陷",
+    "condition": "适用于钢箱梁螺栓松动或缺失；程度阈值未给出",
+    "repair_plan": "螺栓紧固及增补\n对螺栓松动部位及时紧固\n对螺栓缺失部位进行螺栓增补",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-117",
+    "bridge_type": "斜拉桥",
+    "component": "钢箱梁连接件",
+    "material": "钢",
+    "defect": "螺栓连接缺陷",
+    "condition": "适用于该病害；程度阈值未给出。",
+    "repair_plan": "螺栓紧固及增补\n对螺栓松动部位及时紧固\n对螺栓缺失部位进行螺栓增补",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-118",
+    "bridge_type": "斜拉桥",
+    "component": "钢锚梁",
+    "material": "钢",
+    "defect": "钢构件锈蚀",
+    "condition": "适用于索塔内钢锚梁锈蚀部位；程度阈值未给出",
+    "repair_plan": "钢锚梁除锈\n对锈蚀部位进行除锈",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-119",
+    "bridge_type": "斜拉桥",
+    "component": "钢锚梁螺栓",
+    "material": "钢",
+    "defect": "螺栓缺失及松动",
+    "condition": "存在该病害；程度阈值未给出。",
+    "repair_plan": "钢锚梁螺栓修补\n修补索塔内钢锚梁螺栓松动或缺失的位置",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-120",
+    "bridge_type": "斜拉桥",
+    "component": "钢锚梁螺栓",
+    "material": "钢",
+    "defect": "螺栓连接缺陷",
+    "condition": "适用于索塔内钢锚梁螺栓缺失、松动部位；程度阈值未给出",
+    "repair_plan": "钢锚梁螺栓修补\n对缺失、松动部位进行修补",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-121",
+    "bridge_type": "斜拉桥",
+    "component": "防水帽",
+    "material": "未明确",
+    "defect": "防水缺陷",
+    "condition": "适用于防水帽漏油；程度阈值未给出",
+    "repair_plan": "防水帽漏油处置修复\n对防水帽漏油及时进行处置修复，防止进一步损坏\n按 JTG/T 5122-2021 第5.1.6条执行",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-122",
+    "bridge_type": "斜拉桥",
+    "component": "阻尼器钢组件",
+    "material": "钢",
+    "defect": "钢构件锈蚀",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "阻尼器钢组件除锈\n对阻尼器钢组件进行除锈\n加强观察",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-123",
+    "bridge_type": "斜拉桥",
+    "component": "风嘴",
+    "material": "钢",
+    "defect": "钢构件锈蚀",
+    "condition": "历史处治记录，未给出程度阈值。",
+    "repair_plan": "风嘴内表面防腐涂装\n开展风嘴内表面防腐涂装",
+    "kind": "implemented_case"
+  },
+  {
+    "id": "BMD-124",
+    "bridge_type": "未明确",
+    "component": "伸缩缝锚固区",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于伸缩缝锚固区混凝土开裂；程度阈值未给出。",
+    "repair_plan": "伸缩缝锚固区混凝土修复\n对伸缩缝装置锚固区混凝土开裂进行修复",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-125",
+    "bridge_type": "未明确",
+    "component": "墩台基础",
+    "material": "未明确",
+    "defect": "冲蚀冲刷",
+    "condition": "适用于墩台基础冲蚀或冲刷；程度阈值未给出",
+    "repair_plan": "片石混凝土冲刷修补\n加强对墩台基础冲蚀、冲刷部位的观测\n必要时采用片石混凝土进行修补",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-126",
+    "bridge_type": "未明确",
+    "component": "支座",
+    "material": "钢",
+    "defect": "钢构件锈蚀",
+    "condition": "适用于该病害；程度阈值未给出。",
+    "repair_plan": "支座钢构件重新涂装\n对支座钢构件锈蚀部位进行重新涂装处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-127",
+    "bridge_type": "未明确",
+    "component": "支座钢构件",
+    "material": "钢",
+    "defect": "钢构件锈蚀",
+    "condition": "适用于支座钢构件锈蚀；程度阈值未给出。",
+    "repair_plan": "支座钢构件重新涂装\n进行重新涂装处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-128",
+    "bridge_type": "未明确",
+    "component": "栏杆",
+    "material": "未明确",
+    "defect": "涂层损伤",
+    "condition": "适用于该构件涂层损伤；程度阈值未给出。",
+    "repair_plan": "部分防腐专项涂装\n定期进行部分防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-129",
+    "bridge_type": "未明确",
+    "component": "混凝土构件",
+    "material": "混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该混凝土表观缺损；程度阈值未给出。",
+    "repair_plan": "混凝土缺损修复及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层进行涂料防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-130",
+    "bridge_type": "未明确",
+    "component": "混凝土箱梁",
+    "material": "未明确",
+    "defect": "混凝土裂缝",
+    "condition": "历史养护处治记录明确记载混凝土箱梁内裂缝维修；具体裂缝宽度及维修方法未明确",
+    "repair_plan": "混凝土箱梁裂缝维修\n对混凝土箱梁内裂缝进行维修",
+    "kind": "implemented_case"
+  },
+  {
+    "id": "BMD-131",
+    "bridge_type": "未明确",
+    "component": "混凝土箱梁",
+    "material": "未明确",
+    "defect": "混凝土裂缝",
+    "condition": "历史养护处治记录明确记载混凝土箱梁内裂缝维修；具体裂缝宽度及维修方法未明确",
+    "repair_plan": "混凝土箱梁裂缝维修\n对混凝土箱梁内裂缝进行维修",
+    "kind": "implemented_case"
+  },
+  {
+    "id": "BMD-132",
+    "bridge_type": "未明确",
+    "component": "混凝土箱梁",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "混凝土箱梁裂缝宽度<0.15mm",
+    "repair_plan": "环氧树脂封闭裂缝\n涂刷环氧树脂进行封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-133",
+    "bridge_type": "未明确",
+    "component": "混凝土箱梁",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "混凝土箱梁裂缝宽度>=0.15mm",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-134",
+    "bridge_type": "未明确",
+    "component": "混凝土箱梁",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于混凝土箱梁破损、空洞、孔洞、蜂窝或麻面等表观缺损；程度阈值未给出",
+    "repair_plan": "混凝土缺损修补及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹材料修复缺损（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂等涂料保护混凝土表面（可选：丙烯酸涂料或环氧树脂涂料）\n加强混凝土箱梁内修补裂缝封闭后的观测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-135",
+    "bridge_type": "未明确",
+    "component": "混凝土箱梁",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于混凝土箱梁露筋锈蚀；程度阈值未给出",
+    "repair_plan": "箱梁露筋锈蚀聚合物砂浆修复\n凿除露筋锈蚀部位的松散混凝土\n对钢筋锈蚀部位进行除锈、阻锈处理\n采用聚合物砂浆修复破损部位",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-136",
+    "bridge_type": "未明确",
+    "component": "混凝土箱梁",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "裂缝宽度大于等于0.15mm时采用压力压浆法灌注环氧树脂胶",
+    "repair_plan": "环氧树脂压力压浆\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-137",
+    "bridge_type": "未明确",
+    "component": "混凝土箱梁",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "裂缝宽度小于0.15mm时采用封闭处理",
+    "repair_plan": "环氧树脂裂缝封闭\n涂刷环氧树脂进行封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-138",
+    "bridge_type": "未明确",
+    "component": "螺栓",
+    "material": "未明确",
+    "defect": "螺栓连接缺陷",
+    "condition": "适用于该螺栓连接缺陷；程度阈值未给出。",
+    "repair_plan": "螺栓紧固及增补\n对螺栓松动的部位及时紧固\n对缺失部位进行螺栓增补",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-139",
+    "bridge_type": "未明确",
+    "component": "重力式桥台",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "重力式桥台裂缝宽度大于等于0.15mm时采用压力压浆法灌注环氧树脂胶",
+    "repair_plan": "桥台裂缝压力压浆\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-140",
+    "bridge_type": "未明确",
+    "component": "重力式桥台",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "重力式桥台裂缝宽度小于0.15mm时采用涂刷环氧树脂进行封闭处理",
+    "repair_plan": "桥台裂缝环氧树脂封闭\n涂刷环氧树脂进行封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-141",
+    "bridge_type": "未明确",
+    "component": "锥坡、护坡",
+    "material": "未明确",
+    "defect": "混凝土裂缝",
+    "condition": "适用于锥坡开裂；程度阈值未给出。表面封闭修补与注浆封闭修补两种表述并存，处治方法存在差异，需复核",
+    "repair_plan": "锥坡裂缝注浆封闭修补\n加强对锥坡开裂部位的观测\n必要时采用修补剂进行注浆封闭修补",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-142",
+    "bridge_type": "未明确",
+    "component": "锥坡、护坡",
+    "material": "未明确",
+    "defect": "混凝土裂缝",
+    "condition": "适用于锥坡开裂；程度阈值未给出。表面封闭修补与注浆封闭修补两种表述并存，处治方法存在差异，需复核",
+    "repair_plan": "锥坡裂缝表面封闭修补\n加强对锥坡开裂部位的观测\n必要时采用修补剂进行表面封闭修补",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-143",
+    "bridge_type": "梁桥",
+    "component": "U形桥台",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于宽度不小于0.15mm的桥台混凝土裂缝",
+    "repair_plan": "裂缝低压灌胶\n采用低压灌胶处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-144",
+    "bridge_type": "梁桥",
+    "component": "U形桥台",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于宽度小于0.15mm的桥台混凝土裂缝",
+    "repair_plan": "裂缝表面封闭\n对裂缝进行表面封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-145",
+    "bridge_type": "梁桥",
+    "component": "伸缩缝装置",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于伸缩缝装置混凝土开裂；程度阈值未给出",
+    "repair_plan": "伸缩缝混凝土裂缝修复\n采用环氧砂浆进行涂抹修复",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-146",
+    "bridge_type": "梁桥",
+    "component": "伸缩缝装置锚固区",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于伸缩缝装置锚固区混凝土开裂；程度阈值未给出。",
+    "repair_plan": "伸缩缝锚固区混凝土裂缝修复\n修复伸缩缝装置锚固区混凝土开裂",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-147",
+    "bridge_type": "梁桥",
+    "component": "伸缩缝装置锚固区",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于该病害；程度阈值未给出。",
+    "repair_plan": "环氧砂浆涂抹修复\n采用环氧砂浆进行涂抹修复\n加强观测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-148",
+    "bridge_type": "梁桥",
+    "component": "台帽",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度大于或等于0.15mm的台帽裂缝。",
+    "repair_plan": "环氧树脂压力压浆\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-149",
+    "bridge_type": "梁桥",
+    "component": "台帽",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度大于等于0.15mm。",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n采用压力压浆法灌注环氧树脂胶\n加强观测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-150",
+    "bridge_type": "梁桥",
+    "component": "台帽",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度小于0.15mm。",
+    "repair_plan": "环氧树脂封闭裂缝\n涂刷环氧树脂进行封闭处理\n加强观测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-151",
+    "bridge_type": "梁桥",
+    "component": "台帽",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度小于0.15mm的台帽裂缝。",
+    "repair_plan": "环氧树脂涂刷封闭\n涂刷环氧树脂封闭裂缝",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-152",
+    "bridge_type": "梁桥",
+    "component": "台身",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度大于或等于0.15mm的台身裂缝。",
+    "repair_plan": "环氧树脂压力压浆\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-153",
+    "bridge_type": "梁桥",
+    "component": "台身",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度大于等于0.15mm。",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n采用压力压浆法灌注环氧树脂胶\n加强观测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-154",
+    "bridge_type": "梁桥",
+    "component": "台身",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度小于0.15mm。",
+    "repair_plan": "环氧树脂封闭裂缝\n涂刷环氧树脂进行封闭处理\n加强观测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-155",
+    "bridge_type": "梁桥",
+    "component": "台身",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度小于0.15mm的台身裂缝。",
+    "repair_plan": "环氧树脂涂刷封闭\n涂刷环氧树脂封闭裂缝",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-156",
+    "bridge_type": "梁桥",
+    "component": "墩台基础",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于宽度不小于0.15mm的墩台基础混凝土裂缝",
+    "repair_plan": "裂缝低压灌胶\n采用低压灌胶处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-157",
+    "bridge_type": "梁桥",
+    "component": "墩台基础",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于宽度小于0.15mm的墩台基础混凝土裂缝",
+    "repair_plan": "裂缝表面封闭\n对裂缝进行表面封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-158",
+    "bridge_type": "梁桥",
+    "component": "护栏",
+    "material": "钢",
+    "defect": "防腐涂装维护",
+    "condition": "适用于护栏防腐专项涂装；程度阈值未给出。",
+    "repair_plan": "防腐专项涂装\n逐年按批次进行防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-159",
+    "bridge_type": "梁桥",
+    "component": "支座",
+    "material": "未明确",
+    "defect": "支座严重串动",
+    "condition": "适用于支座串动严重的情况。",
+    "repair_plan": "支座更换\n更换串动严重的支座",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-160",
+    "bridge_type": "梁桥",
+    "component": "支座",
+    "material": "未明确",
+    "defect": "支座偏位",
+    "condition": "适用于支座偏位；程度阈值未给出。",
+    "repair_plan": "支座偏位复位\n采用千斤顶或者其他工具恢复支座原有位置",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-161",
+    "bridge_type": "梁桥",
+    "component": "支座",
+    "material": "未明确",
+    "defect": "支座脱空",
+    "condition": "适用于支座脱空；程度阈值未给出。",
+    "repair_plan": "支座脱空找平垫实\n采用楔形薄钢板结合涂抹胶体材料找平垫实脱空",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-162",
+    "bridge_type": "梁桥",
+    "component": "桥台",
+    "material": "钢筋混凝土",
+    "defect": "台前填土流失",
+    "condition": "台前填土流失时加强观测",
+    "repair_plan": "桥台台前填土流失观测\n加强观测\n持续观测桥台变位及桥头沉降情况",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-163",
+    "bridge_type": "梁桥",
+    "component": "桥台",
+    "material": "钢筋混凝土",
+    "defect": "台前填土流失",
+    "condition": "当发现桥台异常变位或桥头明显沉降时及时处理；未给出程度阈值",
+    "repair_plan": "桥台异常时及时处理（具体措施未给出）\n桥台异常变位或桥头明显沉降时及时处置",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-164",
+    "bridge_type": "梁桥",
+    "component": "桥台",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "混凝土表观缺损修补及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用环氧树脂小石子混凝土或膨胀水泥混凝土涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂涂料进行表层防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-165",
+    "bridge_type": "梁桥",
+    "component": "桥台台帽",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "裂缝表面封闭\n对桥台台帽裂缝进行表面封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-166",
+    "bridge_type": "梁桥",
+    "component": "桥台挡块",
+    "material": "未明确",
+    "defect": "挡块破损",
+    "condition": "适用于该病害；程度阈值未给出。",
+    "repair_plan": "挡块破损修复\n修复挡块破损\n加强观测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-167",
+    "bridge_type": "梁桥",
+    "component": "桥墩",
+    "material": "未明确",
+    "defect": "混凝土裂缝",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "墩柱裂缝修复或防腐涂装\n对墩柱网状裂缝采用环氧砂浆进行涂抹修复或防腐专项涂装（可选：采用环氧砂浆进行涂抹修复或防腐专项涂装）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-168",
+    "bridge_type": "梁桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "泥土堆积",
+    "condition": "当发现桥墩有异常变位时及时处理；未给出程度阈值",
+    "repair_plan": "桥墩异常时及时处理（具体措施未给出）\n发现桥墩异常变位后及时处置",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-169",
+    "bridge_type": "梁桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "泥土堆积",
+    "condition": "泥土堆积时加强观测",
+    "repair_plan": "桥墩泥土堆积观测\n加强观测\n持续观测桥墩变位情况",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-170",
+    "bridge_type": "梁桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "混凝土表观缺损修补及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用环氧树脂小石子混凝土或膨胀水泥混凝土涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂涂料进行表层防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-171",
+    "bridge_type": "梁桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于宽度不小于0.15mm的桥墩混凝土裂缝",
+    "repair_plan": "裂缝低压灌胶\n采用低压灌胶处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-172",
+    "bridge_type": "梁桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于宽度小于0.15mm的桥墩混凝土裂缝",
+    "repair_plan": "裂缝表面封闭\n对裂缝进行表面封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-173",
+    "bridge_type": "梁桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度大于或等于0.15mm的桥墩裂缝。",
+    "repair_plan": "环氧树脂压力压浆\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-174",
+    "bridge_type": "梁桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度小于0.15mm的桥墩裂缝。",
+    "repair_plan": "环氧树脂涂刷封闭\n涂刷环氧树脂封闭裂缝",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-175",
+    "bridge_type": "梁桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "防腐涂装维护",
+    "condition": "适用于桥墩防腐专项涂装；程度阈值未给出。",
+    "repair_plan": "防腐专项涂装\n逐年按批次进行防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-176",
+    "bridge_type": "梁桥",
+    "component": "检修井盖板",
+    "material": "未明确",
+    "defect": "盖板缺失",
+    "condition": "适用于检修井盖板缺失部位；程度阈值未给出",
+    "repair_plan": "检修井盖板安装\n及时安装盖板",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-177",
+    "bridge_type": "梁桥",
+    "component": "泄水管",
+    "material": "未明确",
+    "defect": "泄水管缺失",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "泄水管修复\n对泄水管缺失部分进行修复",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-178",
+    "bridge_type": "梁桥",
+    "component": "箱梁",
+    "material": "预应力混凝土",
+    "defect": "防腐涂装维护",
+    "condition": "适用于箱梁防腐专项涂装；程度阈值未给出。",
+    "repair_plan": "防腐专项涂装\n逐年按批次进行防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-179",
+    "bridge_type": "梁桥",
+    "component": "翼墙、耳墙",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于宽度不小于0.15mm的翼墙、耳墙混凝土裂缝",
+    "repair_plan": "裂缝低压灌胶\n采用低压灌胶处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-180",
+    "bridge_type": "梁桥",
+    "component": "翼墙、耳墙",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于宽度小于0.15mm的翼墙、耳墙混凝土裂缝",
+    "repair_plan": "裂缝表面封闭\n对裂缝进行表面封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-181",
+    "bridge_type": "梁桥",
+    "component": "翼墙、耳墙",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度大于等于0.15mm。",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n采用压力压浆法灌注环氧树脂胶\n加强观测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-182",
+    "bridge_type": "梁桥",
+    "component": "翼墙、耳墙",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度小于0.15mm。",
+    "repair_plan": "环氧树脂封闭裂缝\n涂刷环氧树脂进行封闭处理\n加强观测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-183",
+    "bridge_type": "梁桥",
+    "component": "预应力混凝土现浇箱梁",
+    "material": "预应力混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "混凝土表观缺损修补及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用环氧树脂小石子混凝土或膨胀水泥混凝土涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂涂料进行表层防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-184",
+    "bridge_type": "梁桥",
+    "component": "预应力混凝土箱梁",
+    "material": "预应力混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于箱梁钢筋锈胀、破损、露筋锈蚀、空洞、孔洞、蜂窝、麻面部位；程度阈值未给出",
+    "repair_plan": "混凝土缺损修复与表面防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修复材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n对混凝土表层进行涂料防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-185",
+    "bridge_type": "梁桥",
+    "component": "预应力混凝土箱梁",
+    "material": "预应力混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于宽度不小于0.15mm的箱梁混凝土裂缝",
+    "repair_plan": "裂缝低压灌胶\n采用低压灌胶处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-186",
+    "bridge_type": "梁桥",
+    "component": "预应力混凝土箱梁",
+    "material": "预应力混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于宽度小于0.15mm的箱梁混凝土裂缝",
+    "repair_plan": "裂缝表面封闭\n对裂缝进行表面封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-187",
+    "bridge_type": "梁桥",
+    "component": "预应力混凝土箱梁",
+    "material": "预应力混凝土",
+    "defect": "表面涂层劣化",
+    "condition": "适用于箱梁出现锈蚀或涂层劣化部位；程度阈值未给出",
+    "repair_plan": "箱梁涂层修补或更换\n对箱梁出现锈蚀部位涂层进行修补或更换",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-188",
+    "bridge_type": "梁桥",
+    "component": "预应力混凝土连续箱梁",
+    "material": "预应力混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "裂缝表面封闭\n对箱梁裂缝进行表面封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-189",
+    "bridge_type": "梁桥",
+    "component": "龙门架基础螺栓",
+    "material": "钢",
+    "defect": "螺栓松动",
+    "condition": "适用于龙门架基础螺栓松动部位；程度阈值未给出",
+    "repair_plan": "基础螺栓检查与紧固\n检查接触面是否贴合\n查明松动原因\n进行紧固",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-190",
+    "bridge_type": "涵洞",
+    "component": "涵台（侧墙）",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于侧墙竖向裂缝；程度阈值未给出",
+    "repair_plan": "裂缝封闭胶修复\n采用裂缝封闭胶对侧墙竖向裂缝进行修复",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-191",
+    "bridge_type": "涵洞",
+    "component": "混凝土构件",
+    "material": "未明确",
+    "defect": "混凝土破损",
+    "condition": "适用于结构物破损部位；程度阈值未给出",
+    "repair_plan": "聚合物砂浆修复\n采用聚合物砂浆对结构物破损部位重新修复",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-192",
+    "bridge_type": "涵洞",
+    "component": "混凝土构件",
+    "material": "混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于蜂窝、麻面部位；程度阈值未给出",
+    "repair_plan": "蜂窝麻面修补\n对蜂窝、麻面部位进行修补\n恢复混凝土对钢筋的防护功能",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-193",
+    "bridge_type": "涵洞",
+    "component": "混凝土构件",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "裂缝宽度>0.15mm时适用",
+    "repair_plan": "宽裂缝灌浆封闭\n对裂缝进行灌浆封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-194",
+    "bridge_type": "涵洞",
+    "component": "混凝土构件",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "裂缝宽度≤0.15mm时适用",
+    "repair_plan": "细裂缝封闭处理\n采用环氧树脂等材料对裂缝进行封闭处理（可选：环氧树脂或其他封闭材料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-195",
+    "bridge_type": "涵洞",
+    "component": "翼墙",
+    "material": "未明确",
+    "defect": "翼墙错位",
+    "condition": "适用于翼墙错位构件；程度阈值未给出",
+    "repair_plan": "翼墙错位加固\n对翼墙错位构件进行加固处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-196",
+    "bridge_type": "涵洞",
+    "component": "铰缝",
+    "material": "未明确",
+    "defect": "铰缝缺损",
+    "condition": "适用于铰缝未勾缝表面；程度阈值未给出",
+    "repair_plan": "铰缝高强水泥砂浆维修\n清理铰缝未勾缝表面\n采用高强水泥砂浆进行维修处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-197",
+    "bridge_type": "混合梁桥",
+    "component": "伸缩缝装置锚固区",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "伸缩缝锚固区裂缝环氧砂浆修复\n采用环氧砂浆对伸缩缝装置锚固区混凝土开裂部位进行涂抹修复",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-198",
+    "bridge_type": "混合梁桥",
+    "component": "护栏栏杆",
+    "material": "混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "护栏栏杆混凝土刮擦修复\n对护栏栏杆处混凝土刮擦部位进行修复处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-199",
+    "bridge_type": "混合梁桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "焊缝缺陷",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "钢箱梁焊缝补焊\n对钢箱梁内部缺焊、漏焊部位补焊",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-200",
+    "bridge_type": "混合梁桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "钢箱梁内部除锈涂装\n清理钢箱梁内部的脏污、锈迹\n对锈蚀处进行除锈\n重新涂装防锈漆",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-201",
+    "bridge_type": "混合梁桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "钢箱梁表面涂装处理\n对钢箱梁涂层剥落、火损、油渍等部位进行涂装处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-202",
+    "bridge_type": "混合梁桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "钢箱梁部分防腐专项涂装\n定期进行部分防腐专项涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-203",
+    "bridge_type": "盖板涵",
+    "component": "盖板",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于盖板露筋、锈蚀部位；程度阈值未给出",
+    "repair_plan": "盖板露筋锈蚀修复\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用专用修补砂浆予以修复",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-204",
+    "bridge_type": "连续刚构桥",
+    "component": "主梁箱梁",
+    "material": "预应力混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "存在混凝土表观缺损；程度阈值未给出",
+    "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-205",
+    "bridge_type": "连续刚构桥",
+    "component": "主梁箱梁",
+    "material": "预应力混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "存在混凝土裂缝且裂缝宽度大于或等于0.15mm；程度阈值已给出",
+    "repair_plan": "环氧树脂灌胶（压力表述不一致）\n原文一处建议采用压力压浆法灌注环氧树脂胶，另一处建议采用低压灌胶处理\n持续关注裂缝长度及宽度变化",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-206",
+    "bridge_type": "连续刚构桥",
+    "component": "主梁箱梁",
+    "material": "预应力混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "存在混凝土裂缝且裂缝宽度小于0.15mm；程度阈值已给出",
+    "repair_plan": "环氧树脂表面封闭\n涂刷环氧树脂进行封闭处理\n持续关注裂缝长度及宽度变化",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-207",
+    "bridge_type": "连续刚构桥",
+    "component": "伸缩缝装置锚固区",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "存在伸缩缝装置锚固区混凝土开裂；程度阈值未给出",
+    "repair_plan": "伸缩缝锚固区混凝土开裂修复\n对伸缩缝装置锚固区混凝土开裂进行修复",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-208",
+    "bridge_type": "连续刚构桥",
+    "component": "伸缩缝锚固区",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "伸缩缝锚固区混凝土裂缝修复\n对伸缩缝装置锚固区混凝土开裂进行修复",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-209",
+    "bridge_type": "连续刚构桥",
+    "component": "支座",
+    "material": "钢",
+    "defect": "钢构件锈蚀",
+    "condition": "存在钢构件锈蚀；程度阈值未给出",
+    "repair_plan": "钢构件重新涂装\n进行重新涂装处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-210",
+    "bridge_type": "连续刚构桥",
+    "component": "栏杆、护栏",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "存在混凝土表观缺损；程度阈值未给出",
+    "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-211",
+    "bridge_type": "连续刚构桥",
+    "component": "桥墩",
+    "material": "混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "混凝土缺损凿除修补及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-212",
+    "bridge_type": "连续刚构桥",
+    "component": "桥墩",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度≥0.15mm的裂缝",
+    "repair_plan": "裂缝低压灌胶\n对裂缝采用低压灌胶处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-213",
+    "bridge_type": "连续刚构桥",
+    "component": "桥墩",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度＜0.15mm的裂缝",
+    "repair_plan": "裂缝表面封闭\n对裂缝进行表面封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-214",
+    "bridge_type": "连续刚构桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "存在混凝土表观缺损；程度阈值未给出",
+    "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-215",
+    "bridge_type": "连续刚构桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "存在混凝土裂缝且裂缝宽度大于或等于0.15mm；程度阈值已给出",
+    "repair_plan": "环氧树脂压力压浆\n采用压力压浆法灌注环氧树脂胶",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-216",
+    "bridge_type": "连续刚构桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "存在混凝土裂缝且裂缝宽度小于0.15mm；程度阈值已给出",
+    "repair_plan": "环氧树脂表面封闭\n涂刷环氧树脂进行封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-217",
+    "bridge_type": "连续刚构桥",
+    "component": "混凝土箱梁",
+    "material": "预应力混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "混凝土缺损凿除修补及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-218",
+    "bridge_type": "连续刚构桥",
+    "component": "混凝土箱梁",
+    "material": "预应力混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度≥0.15mm的裂缝",
+    "repair_plan": "裂缝低压灌胶\n对裂缝采用低压灌胶处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-219",
+    "bridge_type": "连续刚构桥",
+    "component": "混凝土箱梁",
+    "material": "预应力混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于裂缝宽度＜0.15mm的裂缝",
+    "repair_plan": "裂缝表面封闭\n对裂缝进行表面封闭处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-220",
+    "bridge_type": "连续刚构桥",
+    "component": "钢箱梁",
+    "material": "钢",
+    "defect": "钢构件表面劣化",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "钢箱梁表面除锈除污及涂装\n开展病害部位除锈、除污工作\n对病害部位的钢构件表面重新涂装",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-221",
+    "bridge_type": "连续梁桥",
+    "component": "上部结构及下部结构",
+    "material": "未明确",
+    "defect": "混凝土表观缺损",
+    "condition": "历史记录明确为砼缺陷；具体缺损子类和程度阈值未给出。",
+    "repair_plan": "混凝土缺陷加固处治\n加固",
+    "kind": "implemented_case"
+  },
+  {
+    "id": "BMD-222",
+    "bridge_type": "连续梁桥",
+    "component": "上部结构及下部结构",
+    "material": "未明确",
+    "defect": "露筋锈蚀",
+    "condition": "历史记录明确为露筋锈蚀；具体程度阈值未给出。",
+    "repair_plan": "露筋锈蚀加固处治\n加固",
+    "kind": "implemented_case"
+  },
+  {
+    "id": "BMD-223",
+    "bridge_type": "连续梁桥",
+    "component": "主梁",
+    "material": "预应力混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "存在钢筋锈胀、破损、露筋锈蚀、空洞、孔洞、蜂窝或麻面等混凝土表观缺损；程度阈值未给出。",
+    "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用防护涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-224",
+    "bridge_type": "连续梁桥",
+    "component": "主梁",
+    "material": "预应力混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "存在宽度≥0.15mm的混凝土裂缝；适用宽度阈值为≥0.15mm。",
+    "repair_plan": "压力压浆灌注环氧树脂胶\n采用压力压浆法灌注环氧树脂胶\n持续关注裂缝长度及宽度变化",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-225",
+    "bridge_type": "连续梁桥",
+    "component": "主梁",
+    "material": "预应力混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "存在宽度＜0.15mm的混凝土裂缝；适用宽度阈值为＜0.15mm。",
+    "repair_plan": "环氧树脂涂刷封闭裂缝\n涂刷环氧树脂进行封闭处理\n持续关注裂缝长度及宽度变化",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-226",
+    "bridge_type": "连续梁桥",
+    "component": "伸缩缝装置",
+    "material": "未明确",
+    "defect": "伸缩缝损坏",
+    "condition": "历史记录明确为伸缩缝损坏；具体损坏程度阈值未给出。",
+    "repair_plan": "伸缩缝加固\n加固",
+    "kind": "implemented_case"
+  },
+  {
+    "id": "BMD-227",
+    "bridge_type": "连续梁桥",
+    "component": "伸缩缝锚固区",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "存在伸缩缝装置锚固区混凝土开裂；程度阈值未给出。",
+    "repair_plan": "伸缩缝锚固区混凝土裂缝修复\n对伸缩缝装置锚固区混凝土开裂进行修复",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-228",
+    "bridge_type": "连续梁桥",
+    "component": "支座钢构件",
+    "material": "钢",
+    "defect": "钢构件锈蚀",
+    "condition": "存在支座钢构件锈蚀；程度阈值未给出。",
+    "repair_plan": "钢构件重新涂装\n对钢构件进行重新涂装处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-229",
+    "bridge_type": "连续梁桥",
+    "component": "桥墩",
+    "material": "钢筋混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "存在钢筋锈胀或露筋锈蚀等混凝土表观缺损；程度阈值未给出。",
+    "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用防护涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-230",
+    "bridge_type": "连续梁桥",
+    "component": "梁体",
+    "material": "预应力混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "历史记录明确为梁体裂缝封缝；裂缝宽度等适用条件未给出。",
+    "repair_plan": "梁体裂缝封缝\n封缝",
+    "kind": "implemented_case"
+  },
+  {
+    "id": "BMD-231",
+    "bridge_type": "预应力混凝土空心板梁桥",
+    "component": "墩台挡块",
+    "material": "未明确",
+    "defect": "挡块开裂",
+    "condition": "适用于墩台挡块开裂；程度阈值未给出",
+    "repair_plan": "挡块裂缝修补\n对墩台挡块开裂处及时进行修补\n加强观测",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-232",
+    "bridge_type": "预应力混凝土空心板梁桥",
+    "component": "护坡",
+    "material": "片石混凝土",
+    "defect": "护坡破损",
+    "condition": "适用于护坡破损严重情形；严重程度未量化",
+    "repair_plan": "自密实混凝土压浆\n采用自密实混凝土进行压浆处理\n加强观测开裂位置后续发展情况\n严重时采用自密实混凝土压浆",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-233",
+    "bridge_type": "预应力混凝土空心板梁桥",
+    "component": "护坡",
+    "material": "片石混凝土",
+    "defect": "护坡破损",
+    "condition": "适用于护坡破损；严重程度阈值未给出",
+    "repair_plan": "护坡病害观测\n加强观测开裂位置后续发展情况",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-234",
+    "bridge_type": "预应力混凝土空心板梁桥",
+    "component": "支座",
+    "material": "未明确",
+    "defect": "支座纵向偏位",
+    "condition": "适用于支座纵向偏位；串动严重时建议更换，严重程度阈值未给出",
+    "repair_plan": "支座复位或更换\n采用千斤顶或者其他工具，恢复支座原来位置\n对串动严重的支座予以更换\n加强对偏位支座修复后的跟踪观察",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-235",
+    "bridge_type": "预应力混凝土空心板梁桥",
+    "component": "支座",
+    "material": "未明确",
+    "defect": "支座脱空",
+    "condition": "适用于支座脱空；程度阈值未给出",
+    "repair_plan": "楔形钢板结合胶体找平垫实\n采用楔形薄钢板结合涂抹胶体材料找平垫实\n加强对脱空支座修复后的跟踪观察",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-236",
+    "bridge_type": "预应力混凝土空心板梁桥",
+    "component": "支座钢垫板",
+    "material": "钢",
+    "defect": "钢构件锈蚀",
+    "condition": "适用于支座钢垫板锈蚀；程度阈值未给出",
+    "repair_plan": "钢垫板除锈防锈\n除去表面的锈层\n做好防锈处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-237",
+    "bridge_type": "预应力混凝土空心板梁桥",
+    "component": "板梁铰缝",
+    "material": "未明确",
+    "defect": "铰缝渗水",
+    "condition": "适用于车行道板梁铰缝通长渗水且桥面出现纵向裂缝；长度阈值未给出",
+    "repair_plan": "横向联系维修\n满足条件后及时维修相应位置的横向联系\n加强对板梁铰缝渗水的巡查",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-238",
+    "bridge_type": "预应力混凝土空心板梁桥",
+    "component": "桥台台身",
+    "material": "未明确",
+    "defect": "混凝土裂缝",
+    "condition": "适用于桥台裂缝；裂缝宽度及程度阈值未给出",
+    "repair_plan": "桥台裂缝封闭\n对桥台裂缝进行封闭处理\n日常巡检时重点观察原有病害是否继续劣化\n观察维修加固部位的病害是否存在再次发展的现象",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-239",
+    "bridge_type": "预应力混凝土空心板梁桥",
+    "component": "空心板梁",
+    "material": "预应力混凝土",
+    "defect": "渗水析白",
+    "condition": "适用于空心板梁渗水析白；程度阈值未给出",
+    "repair_plan": "钻孔泄水\n避开结构关键部位以及主要受力钢筋进行钻孔泄水\n泄水后保留泄水孔",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-240",
+    "bridge_type": "预应力混凝土箱梁桥",
+    "component": "伸缩缝装置混凝土",
+    "material": "混凝土",
+    "defect": "混凝土裂缝",
+    "condition": "适用于伸缩缝装置混凝土开裂；原文未给程度阈值",
+    "repair_plan": "伸缩缝混凝土裂缝修补\n采用环氧砂浆进行涂抹修复",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-241",
+    "bridge_type": "预应力混凝土箱梁桥",
+    "component": "支座钢垫板",
+    "material": "钢",
+    "defect": "钢构件锈蚀",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "钢垫板除锈与防锈处理\n除去表面的锈层\n做好防锈处理",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-242",
+    "bridge_type": "预应力混凝土箱梁桥",
+    "component": "桥墩",
+    "material": "未明确",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "墩身混凝土破损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹材料修复缺损（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂等涂料保护混凝土表面（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-243",
+    "bridge_type": "预应力混凝土箱梁桥",
+    "component": "混凝土箱梁",
+    "material": "预应力混凝土",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "混凝土破损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹材料修复缺损（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂等涂料保护混凝土表面（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  },
+  {
+    "id": "BMD-244",
+    "bridge_type": "预应力混凝土箱梁桥",
+    "component": "盖梁",
+    "material": "未明确",
+    "defect": "混凝土表观缺损",
+    "condition": "适用于该病害；程度阈值未给出",
+    "repair_plan": "盖梁混凝土破损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹材料修复缺损（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂等涂料保护混凝土表面（可选：丙烯酸涂料或环氧树脂涂料）",
+    "kind": "report_recommendation"
+  }
+]
