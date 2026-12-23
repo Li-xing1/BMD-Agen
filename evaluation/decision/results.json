@@ -1,0 +1,9098 @@
+[
+  {
+    "id": "V4-001",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "锚碇",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-032",
+          "BMD-033",
+          "BMD-212",
+          "BMD-213",
+          "BMD-015"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.5000487135,
+          0.5000487135,
+          0.4889034979
+        ],
+        "checks": {
+          "BMD-032": "unmatched",
+          "BMD-033": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.14",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-002",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "锚碇",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-032",
+          "BMD-033",
+          "BMD-212",
+          "BMD-213",
+          "BMD-015"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.5000487135,
+          0.5000487135,
+          0.4889034979
+        ],
+        "checks": {
+          "BMD-032": "unmatched",
+          "BMD-033": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.14",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-003",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "锚碇",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-032",
+          "BMD-033",
+          "BMD-212",
+          "BMD-213",
+          "BMD-015"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.5000487135,
+          0.5000487135,
+          0.4889034979
+        ],
+        "checks": {
+          "BMD-032": "unmatched",
+          "BMD-033": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.14",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-004",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "锚碇",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-032",
+          "BMD-033",
+          "BMD-212",
+          "BMD-213",
+          "BMD-015"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.5000487135,
+          0.5000487135,
+          0.4889034979
+        ],
+        "checks": {
+          "BMD-032": "unmatched",
+          "BMD-033": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.14",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-005",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-171",
+          "BMD-174",
+          "BMD-173",
+          "BMD-172",
+          "BMD-069"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.8513866079
+        ],
+        "checks": {
+          "BMD-171": "unmatched",
+          "BMD-174": "matched",
+          "BMD-173": "unmatched",
+          "BMD-172": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.12",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-006",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-171",
+          "BMD-174",
+          "BMD-173",
+          "BMD-172",
+          "BMD-069"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.8513866079
+        ],
+        "checks": {
+          "BMD-171": "unmatched",
+          "BMD-174": "matched",
+          "BMD-173": "unmatched",
+          "BMD-172": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.12",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-007",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-171",
+          "BMD-174",
+          "BMD-173",
+          "BMD-172",
+          "BMD-069"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.8513866079
+        ],
+        "checks": {
+          "BMD-171": "unmatched",
+          "BMD-174": "matched",
+          "BMD-173": "unmatched",
+          "BMD-172": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.12",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-008",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-171",
+          "BMD-174",
+          "BMD-173",
+          "BMD-172",
+          "BMD-069"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.8513866079
+        ],
+        "checks": {
+          "BMD-171": "unmatched",
+          "BMD-174": "matched",
+          "BMD-173": "unmatched",
+          "BMD-172": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.12",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-009",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥台台身",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-154",
+          "BMD-153",
+          "BMD-155",
+          "BMD-152",
+          "BMD-150"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.7921780403
+        ],
+        "checks": {
+          "BMD-154": "unmatched",
+          "BMD-153": "matched",
+          "BMD-155": "unmatched",
+          "BMD-152": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-010",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥台台身",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-154",
+          "BMD-153",
+          "BMD-155",
+          "BMD-152",
+          "BMD-150"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.7921780403
+        ],
+        "checks": {
+          "BMD-154": "unmatched",
+          "BMD-153": "matched",
+          "BMD-155": "unmatched",
+          "BMD-152": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-011",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥台台身",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-154",
+          "BMD-153",
+          "BMD-155",
+          "BMD-152",
+          "BMD-150"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.7921780403
+        ],
+        "checks": {
+          "BMD-154": "unmatched",
+          "BMD-153": "matched",
+          "BMD-155": "unmatched",
+          "BMD-152": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-012",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥台台身",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-154",
+          "BMD-153",
+          "BMD-155",
+          "BMD-152",
+          "BMD-150"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.7921780403
+        ],
+        "checks": {
+          "BMD-154": "unmatched",
+          "BMD-153": "matched",
+          "BMD-155": "unmatched",
+          "BMD-152": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-013",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "墩台基础",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-157",
+          "BMD-156",
+          "BMD-143",
+          "BMD-144",
+          "BMD-212"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.6402880438,
+          0.6402880438,
+          0.5454482712
+        ],
+        "checks": {
+          "BMD-157": "unmatched",
+          "BMD-156": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.17",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-014",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "墩台基础",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-157",
+          "BMD-156",
+          "BMD-143",
+          "BMD-144",
+          "BMD-212"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.6402880438,
+          0.6402880438,
+          0.5454482712
+        ],
+        "checks": {
+          "BMD-157": "unmatched",
+          "BMD-156": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.17",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-015",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "墩台基础",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-157",
+          "BMD-156",
+          "BMD-143",
+          "BMD-144",
+          "BMD-212"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.6402880438,
+          0.6402880438,
+          0.5454482712
+        ],
+        "checks": {
+          "BMD-157": "unmatched",
+          "BMD-156": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.17",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-016",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "墩台基础",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-157",
+          "BMD-156",
+          "BMD-143",
+          "BMD-144",
+          "BMD-212"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.6402880438,
+          0.6402880438,
+          0.5454482712
+        ],
+        "checks": {
+          "BMD-157": "unmatched",
+          "BMD-156": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.17",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-017",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "索塔基础",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-018",
+          "BMD-019",
+          "BMD-013",
+          "BMD-014",
+          "BMD-086"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8420152252,
+          0.8420152252,
+          0.7309098657
+        ],
+        "checks": {
+          "BMD-018": "matched",
+          "BMD-019": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-018",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "索塔基础",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-018",
+          "BMD-019",
+          "BMD-013",
+          "BMD-014",
+          "BMD-086"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8420152252,
+          0.8420152252,
+          0.7309098657
+        ],
+        "checks": {
+          "BMD-018": "matched",
+          "BMD-019": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-019",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "索塔基础",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-018",
+          "BMD-019",
+          "BMD-013",
+          "BMD-014",
+          "BMD-086"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8420152252,
+          0.8420152252,
+          0.7309098657
+        ],
+        "checks": {
+          "BMD-018": "matched",
+          "BMD-019": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-020",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "索塔基础",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-018",
+          "BMD-019",
+          "BMD-013",
+          "BMD-014",
+          "BMD-086"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8420152252,
+          0.8420152252,
+          0.7309098657
+        ],
+        "checks": {
+          "BMD-018": "matched",
+          "BMD-019": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-021",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "主梁箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 10,
+        "top5": [
+          "BMD-205",
+          "BMD-206",
+          "BMD-218",
+          "BMD-219",
+          "BMD-225"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.7549776957,
+          0.7549776957,
+          0.729669146
+        ],
+        "checks": {
+          "BMD-205": "unmatched",
+          "BMD-206": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.13",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-022",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "主梁箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 10,
+        "top5": [
+          "BMD-205",
+          "BMD-206",
+          "BMD-218",
+          "BMD-219",
+          "BMD-225"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.7549776957,
+          0.7549776957,
+          0.729669146
+        ],
+        "checks": {
+          "BMD-205": "unmatched",
+          "BMD-206": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.13",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-023",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "主梁箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 10,
+        "top5": [
+          "BMD-205",
+          "BMD-206",
+          "BMD-218",
+          "BMD-219",
+          "BMD-225"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.7549776957,
+          0.7549776957,
+          0.729669146
+        ],
+        "checks": {
+          "BMD-205": "unmatched",
+          "BMD-206": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.13",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-024",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "主梁箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 10,
+        "top5": [
+          "BMD-205",
+          "BMD-206",
+          "BMD-218",
+          "BMD-219",
+          "BMD-225"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.7549776957,
+          0.7549776957,
+          0.729669146
+        ],
+        "checks": {
+          "BMD-205": "unmatched",
+          "BMD-206": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.13",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-025",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索",
+          "material": "钢",
+          "defect": "索力偏差"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-047"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-047": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "frequency_deviation": {
+        "value": "12",
+        "unit": "%"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-026",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索",
+          "material": "钢",
+          "defect": "索力偏差"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-047"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-047": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "frequency_deviation": {
+        "value": "12",
+        "unit": "%"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-027",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索",
+          "material": "钢",
+          "defect": "索力偏差"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-047"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-047": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "frequency_deviation": {
+        "value": "12",
+        "unit": "%"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-028",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索",
+          "material": "钢",
+          "defect": "索力偏差"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-047"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-047": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "frequency_deviation": {
+        "value": "12",
+        "unit": "%"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-029",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-099",
+          "BMD-101",
+          "BMD-100",
+          "BMD-024",
+          "BMD-023"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-099": "matched",
+          "BMD-101": "matched",
+          "BMD-100": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-030",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-099",
+          "BMD-101",
+          "BMD-100",
+          "BMD-024",
+          "BMD-023"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-099": "matched",
+          "BMD-101": "matched",
+          "BMD-100": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-031",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-099",
+          "BMD-101",
+          "BMD-100",
+          "BMD-024",
+          "BMD-023"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-099": "matched",
+          "BMD-101": "matched",
+          "BMD-100": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-032",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-099",
+          "BMD-101",
+          "BMD-100",
+          "BMD-024",
+          "BMD-023"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-099": "matched",
+          "BMD-101": "matched",
+          "BMD-100": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-033",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-024",
+          "BMD-023",
+          "BMD-022",
+          "BMD-099",
+          "BMD-101"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-024": "matched",
+          "BMD-023": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-034",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-024",
+          "BMD-023",
+          "BMD-022",
+          "BMD-099",
+          "BMD-101"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-024": "matched",
+          "BMD-023": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-035",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-024",
+          "BMD-023",
+          "BMD-022",
+          "BMD-099",
+          "BMD-101"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-024": "matched",
+          "BMD-023": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-036",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-024",
+          "BMD-023",
+          "BMD-022",
+          "BMD-099",
+          "BMD-101"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-024": "matched",
+          "BMD-023": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-037",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "泥土堆积"
+        },
+        "candidate_count": 2,
+        "top5": [
+          "BMD-169",
+          "BMD-168"
+        ],
+        "scores": [
+          1.0,
+          1.0
+        ],
+        "checks": {
+          "BMD-169": "matched",
+          "BMD-168": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "泥土堆积": true,
+      "桥墩异常变位": false
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-038",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "泥土堆积"
+        },
+        "candidate_count": 2,
+        "top5": [
+          "BMD-169",
+          "BMD-168"
+        ],
+        "scores": [
+          1.0,
+          1.0
+        ],
+        "checks": {
+          "BMD-169": "matched",
+          "BMD-168": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "泥土堆积": true,
+      "桥墩异常变位": false
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-039",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "泥土堆积"
+        },
+        "candidate_count": 2,
+        "top5": [
+          "BMD-169",
+          "BMD-168"
+        ],
+        "scores": [
+          1.0,
+          1.0
+        ],
+        "checks": {
+          "BMD-169": "matched",
+          "BMD-168": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "泥土堆积": true,
+      "桥墩异常变位": false
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-040",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "泥土堆积"
+        },
+        "candidate_count": 2,
+        "top5": [
+          "BMD-169",
+          "BMD-168"
+        ],
+        "scores": [
+          1.0,
+          1.0
+        ],
+        "checks": {
+          "BMD-169": "matched",
+          "BMD-168": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "泥土堆积": true,
+      "桥墩异常变位": false
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-041",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "混凝土箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土表观缺损"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-217",
+          "BMD-243",
+          "BMD-204",
+          "BMD-184",
+          "BMD-183"
+        ],
+        "scores": [
+          1.0,
+          0.8686022699,
+          0.7549776957,
+          0.7263588492,
+          0.682975161
+        ],
+        "checks": {
+          "BMD-217": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-042",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "混凝土箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土表观缺损"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-217",
+          "BMD-243",
+          "BMD-204",
+          "BMD-184",
+          "BMD-183"
+        ],
+        "scores": [
+          1.0,
+          0.8686022699,
+          0.7549776957,
+          0.7263588492,
+          0.682975161
+        ],
+        "checks": {
+          "BMD-217": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-043",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "混凝土箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土表观缺损"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-217",
+          "BMD-243",
+          "BMD-204",
+          "BMD-184",
+          "BMD-183"
+        ],
+        "scores": [
+          1.0,
+          0.8686022699,
+          0.7549776957,
+          0.7263588492,
+          0.682975161
+        ],
+        "checks": {
+          "BMD-217": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-044",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "混凝土箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土表观缺损"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-217",
+          "BMD-243",
+          "BMD-204",
+          "BMD-184",
+          "BMD-183"
+        ],
+        "scores": [
+          1.0,
+          0.8686022699,
+          0.7549776957,
+          0.7263588492,
+          0.682975161
+        ],
+        "checks": {
+          "BMD-217": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-045",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-118",
+          "BMD-114",
+          "BMD-113",
+          "BMD-111",
+          "BMD-112"
+        ],
+        "scores": [
+          1.0,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201
+        ],
+        "checks": {
+          "BMD-118": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-046",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-118",
+          "BMD-114",
+          "BMD-113",
+          "BMD-111",
+          "BMD-112"
+        ],
+        "scores": [
+          1.0,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201
+        ],
+        "checks": {
+          "BMD-118": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-047",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-118",
+          "BMD-114",
+          "BMD-113",
+          "BMD-111",
+          "BMD-112"
+        ],
+        "scores": [
+          1.0,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201
+        ],
+        "checks": {
+          "BMD-118": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-048",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-118",
+          "BMD-114",
+          "BMD-113",
+          "BMD-111",
+          "BMD-112"
+        ],
+        "scores": [
+          1.0,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201
+        ],
+        "checks": {
+          "BMD-118": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-049",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-120",
+          "BMD-119",
+          "BMD-116",
+          "BMD-117",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6391087982
+        ],
+        "checks": {
+          "BMD-120": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-050",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-120",
+          "BMD-119",
+          "BMD-116",
+          "BMD-117",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6391087982
+        ],
+        "checks": {
+          "BMD-120": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-051",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-120",
+          "BMD-119",
+          "BMD-116",
+          "BMD-117",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6391087982
+        ],
+        "checks": {
+          "BMD-120": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-052",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-120",
+          "BMD-119",
+          "BMD-116",
+          "BMD-117",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6391087982
+        ],
+        "checks": {
+          "BMD-120": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-053",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索护套",
+          "material": "PE",
+          "defect": "护套刮擦"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-056"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-056": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-054",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索护套",
+          "material": "PE",
+          "defect": "护套刮擦"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-056"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-056": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-055",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索护套",
+          "material": "PE",
+          "defect": "护套刮擦"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-056"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-056": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-056",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索护套",
+          "material": "PE",
+          "defect": "护套刮擦"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-056"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-056": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-057",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-118",
+          "BMD-040",
+          "BMD-045"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.7289157657,
+          0.6843587185,
+          0.6374227075
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      },
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "涂层缺陷"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-059"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-058",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-118",
+          "BMD-040",
+          "BMD-045"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.7289157657,
+          0.6843587185,
+          0.6374227075
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      },
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "涂层劣化"
+        },
+        "candidate_count": 11,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-111",
+          "BMD-112",
+          "BMD-107"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.5916356673,
+          0.5916356673,
+          0.5916356673
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-059",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-118",
+          "BMD-040",
+          "BMD-045"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.7289157657,
+          0.6843587185,
+          0.6374227075
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      },
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "涂层缺陷"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-059"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-060",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-118",
+          "BMD-040",
+          "BMD-045"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.7289157657,
+          0.6843587185,
+          0.6374227075
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      },
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "涂层劣化"
+        },
+        "candidate_count": 11,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-111",
+          "BMD-112",
+          "BMD-107"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.5916356673,
+          0.5916356673,
+          0.5916356673
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-061",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "涂层损伤"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-028",
+          "BMD-021",
+          "BMD-109",
+          "BMD-006",
+          "BMD-007"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8888946405,
+          0.5898414336,
+          0.5627139218
+        ],
+        "checks": {
+          "BMD-021": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-062",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "涂层损伤"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-028",
+          "BMD-021",
+          "BMD-109",
+          "BMD-006",
+          "BMD-007"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8888946405,
+          0.5898414336,
+          0.5627139218
+        ],
+        "checks": {
+          "BMD-021": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-063",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "涂层损伤"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-028",
+          "BMD-021",
+          "BMD-109",
+          "BMD-006",
+          "BMD-007"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8888946405,
+          0.5898414336,
+          0.5627139218
+        ],
+        "checks": {
+          "BMD-021": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-064",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "涂层损伤"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-028",
+          "BMD-021",
+          "BMD-109",
+          "BMD-006",
+          "BMD-007"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8888946405,
+          0.5898414336,
+          0.5627139218
+        ],
+        "checks": {
+          "BMD-021": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-065",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-116",
+          "BMD-117",
+          "BMD-120",
+          "BMD-119",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6201140022
+        ],
+        "checks": {
+          "BMD-116": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-066",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-116",
+          "BMD-117",
+          "BMD-120",
+          "BMD-119",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6201140022
+        ],
+        "checks": {
+          "BMD-116": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-067",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-116",
+          "BMD-117",
+          "BMD-120",
+          "BMD-119",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6201140022
+        ],
+        "checks": {
+          "BMD-116": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-068",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-116",
+          "BMD-117",
+          "BMD-120",
+          "BMD-119",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6201140022
+        ],
+        "checks": {
+          "BMD-116": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-069",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "盆式支座螺栓",
+          "material": "钢",
+          "defect": "螺栓锈断"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-074"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-074": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-070",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "盆式支座螺栓",
+          "material": "钢",
+          "defect": "螺栓锈断"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-074"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-074": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-071",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "盆式支座螺栓",
+          "material": "钢",
+          "defect": "螺栓锈断"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-074"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-074": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-072",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "盆式支座螺栓",
+          "material": "钢",
+          "defect": "螺栓锈断"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-074"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-074": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-073",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "涵洞",
+          "component": "混凝土构件",
+          "material": "混凝土",
+          "defect": "麻面"
+        },
+        "candidate_count": 4,
+        "top5": [
+          "BMD-192",
+          "BMD-115",
+          "BMD-129",
+          "BMD-211"
+        ],
+        "scores": [
+          1.0,
+          0.4232903246,
+          0.4,
+          0.3184082598
+        ],
+        "checks": {
+          "BMD-192": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-074",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "涵洞",
+          "component": "混凝土构件",
+          "material": "混凝土",
+          "defect": "麻面"
+        },
+        "candidate_count": 4,
+        "top5": [
+          "BMD-192",
+          "BMD-115",
+          "BMD-129",
+          "BMD-211"
+        ],
+        "scores": [
+          1.0,
+          0.4232903246,
+          0.4,
+          0.3184082598
+        ],
+        "checks": {
+          "BMD-192": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-075",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "涵洞",
+          "component": "混凝土构件",
+          "material": "混凝土",
+          "defect": "麻面"
+        },
+        "candidate_count": 4,
+        "top5": [
+          "BMD-192",
+          "BMD-115",
+          "BMD-129",
+          "BMD-211"
+        ],
+        "scores": [
+          1.0,
+          0.4232903246,
+          0.4,
+          0.3184082598
+        ],
+        "checks": {
+          "BMD-192": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-076",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "涵洞",
+          "component": "混凝土构件",
+          "material": "混凝土",
+          "defect": "麻面"
+        },
+        "candidate_count": 4,
+        "top5": [
+          "BMD-192",
+          "BMD-115",
+          "BMD-129",
+          "BMD-211"
+        ],
+        "scores": [
+          1.0,
+          0.4232903246,
+          0.4,
+          0.3184082598
+        ],
+        "checks": {
+          "BMD-192": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-077",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "桥面铺装",
+          "material": "环氧沥青",
+          "defect": "铺装病害"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-008"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-008": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-078",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "桥面铺装",
+          "material": "环氧沥青",
+          "defect": "铺装病害"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-008"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-008": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-079",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "桥面铺装",
+          "material": "环氧沥青",
+          "defect": "铺装病害"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-008"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-008": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-080",
+    "round": 1,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "桥面铺装",
+          "material": "环氧沥青",
+          "defect": "铺装病害"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-008"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-008": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-001",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "锚碇",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-032",
+          "BMD-033",
+          "BMD-212",
+          "BMD-213",
+          "BMD-015"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.5000487135,
+          0.5000487135,
+          0.4889034979
+        ],
+        "checks": {
+          "BMD-032": "unmatched",
+          "BMD-033": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.14",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-002",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "锚碇",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-032",
+          "BMD-033",
+          "BMD-212",
+          "BMD-213",
+          "BMD-015"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.5000487135,
+          0.5000487135,
+          0.4889034979
+        ],
+        "checks": {
+          "BMD-032": "unmatched",
+          "BMD-033": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.14",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-003",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "锚碇",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-032",
+          "BMD-033",
+          "BMD-212",
+          "BMD-213",
+          "BMD-015"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.5000487135,
+          0.5000487135,
+          0.4889034979
+        ],
+        "checks": {
+          "BMD-032": "unmatched",
+          "BMD-033": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.14",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-004",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "锚碇",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-032",
+          "BMD-033",
+          "BMD-212",
+          "BMD-213",
+          "BMD-015"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.5000487135,
+          0.5000487135,
+          0.4889034979
+        ],
+        "checks": {
+          "BMD-032": "unmatched",
+          "BMD-033": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.14",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-005",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-171",
+          "BMD-174",
+          "BMD-173",
+          "BMD-172",
+          "BMD-069"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.8513866079
+        ],
+        "checks": {
+          "BMD-171": "unmatched",
+          "BMD-174": "matched",
+          "BMD-173": "unmatched",
+          "BMD-172": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.12",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-006",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-171",
+          "BMD-174",
+          "BMD-173",
+          "BMD-172",
+          "BMD-069"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.8513866079
+        ],
+        "checks": {
+          "BMD-171": "unmatched",
+          "BMD-174": "matched",
+          "BMD-173": "unmatched",
+          "BMD-172": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.12",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-007",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-171",
+          "BMD-174",
+          "BMD-173",
+          "BMD-172",
+          "BMD-069"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.8513866079
+        ],
+        "checks": {
+          "BMD-171": "unmatched",
+          "BMD-174": "matched",
+          "BMD-173": "unmatched",
+          "BMD-172": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.12",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-008",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-171",
+          "BMD-174",
+          "BMD-173",
+          "BMD-172",
+          "BMD-069"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.8513866079
+        ],
+        "checks": {
+          "BMD-171": "unmatched",
+          "BMD-174": "matched",
+          "BMD-173": "unmatched",
+          "BMD-172": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.12",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-009",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥台台身",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-154",
+          "BMD-153",
+          "BMD-155",
+          "BMD-152",
+          "BMD-150"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.7921780403
+        ],
+        "checks": {
+          "BMD-154": "unmatched",
+          "BMD-153": "matched",
+          "BMD-155": "unmatched",
+          "BMD-152": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-010",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥台台身",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-154",
+          "BMD-153",
+          "BMD-155",
+          "BMD-152",
+          "BMD-150"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.7921780403
+        ],
+        "checks": {
+          "BMD-154": "unmatched",
+          "BMD-153": "matched",
+          "BMD-155": "unmatched",
+          "BMD-152": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-011",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥台台身",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-154",
+          "BMD-153",
+          "BMD-155",
+          "BMD-152",
+          "BMD-150"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.7921780403
+        ],
+        "checks": {
+          "BMD-154": "unmatched",
+          "BMD-153": "matched",
+          "BMD-155": "unmatched",
+          "BMD-152": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-012",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥台台身",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-154",
+          "BMD-153",
+          "BMD-155",
+          "BMD-152",
+          "BMD-150"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.7921780403
+        ],
+        "checks": {
+          "BMD-154": "unmatched",
+          "BMD-153": "matched",
+          "BMD-155": "unmatched",
+          "BMD-152": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-013",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "墩台基础",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-157",
+          "BMD-156",
+          "BMD-143",
+          "BMD-144",
+          "BMD-212"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.6402880438,
+          0.6402880438,
+          0.5454482712
+        ],
+        "checks": {
+          "BMD-157": "unmatched",
+          "BMD-156": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.17",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-014",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "墩台基础",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-157",
+          "BMD-156",
+          "BMD-143",
+          "BMD-144",
+          "BMD-212"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.6402880438,
+          0.6402880438,
+          0.5454482712
+        ],
+        "checks": {
+          "BMD-157": "unmatched",
+          "BMD-156": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.17",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-015",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "墩台基础",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-157",
+          "BMD-156",
+          "BMD-143",
+          "BMD-144",
+          "BMD-212"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.6402880438,
+          0.6402880438,
+          0.5454482712
+        ],
+        "checks": {
+          "BMD-157": "unmatched",
+          "BMD-156": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.17",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-016",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "墩台基础",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-157",
+          "BMD-156",
+          "BMD-143",
+          "BMD-144",
+          "BMD-212"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.6402880438,
+          0.6402880438,
+          0.5454482712
+        ],
+        "checks": {
+          "BMD-157": "unmatched",
+          "BMD-156": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.17",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-017",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "索塔基础",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-018",
+          "BMD-019",
+          "BMD-013",
+          "BMD-014",
+          "BMD-086"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8420152252,
+          0.8420152252,
+          0.7309098657
+        ],
+        "checks": {
+          "BMD-018": "matched",
+          "BMD-019": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-018",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "索塔基础",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-018",
+          "BMD-019",
+          "BMD-013",
+          "BMD-014",
+          "BMD-086"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8420152252,
+          0.8420152252,
+          0.7309098657
+        ],
+        "checks": {
+          "BMD-018": "matched",
+          "BMD-019": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-019",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "索塔基础",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-018",
+          "BMD-019",
+          "BMD-013",
+          "BMD-014",
+          "BMD-086"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8420152252,
+          0.8420152252,
+          0.7309098657
+        ],
+        "checks": {
+          "BMD-018": "matched",
+          "BMD-019": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-020",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "索塔基础",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-018",
+          "BMD-019",
+          "BMD-013",
+          "BMD-014",
+          "BMD-086"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8420152252,
+          0.8420152252,
+          0.7309098657
+        ],
+        "checks": {
+          "BMD-018": "matched",
+          "BMD-019": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-021",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "主梁箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 10,
+        "top5": [
+          "BMD-205",
+          "BMD-206",
+          "BMD-218",
+          "BMD-219",
+          "BMD-225"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.7549776957,
+          0.7549776957,
+          0.729669146
+        ],
+        "checks": {
+          "BMD-205": "unmatched",
+          "BMD-206": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.13",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-022",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "主梁箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 10,
+        "top5": [
+          "BMD-205",
+          "BMD-206",
+          "BMD-218",
+          "BMD-219",
+          "BMD-225"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.7549776957,
+          0.7549776957,
+          0.729669146
+        ],
+        "checks": {
+          "BMD-205": "unmatched",
+          "BMD-206": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.13",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-023",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "主梁箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 10,
+        "top5": [
+          "BMD-205",
+          "BMD-206",
+          "BMD-218",
+          "BMD-219",
+          "BMD-225"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.7549776957,
+          0.7549776957,
+          0.729669146
+        ],
+        "checks": {
+          "BMD-205": "unmatched",
+          "BMD-206": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.13",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-024",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "主梁箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 10,
+        "top5": [
+          "BMD-205",
+          "BMD-206",
+          "BMD-218",
+          "BMD-219",
+          "BMD-225"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.7549776957,
+          0.7549776957,
+          0.729669146
+        ],
+        "checks": {
+          "BMD-205": "unmatched",
+          "BMD-206": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.13",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-025",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索",
+          "material": "钢",
+          "defect": "索力偏差"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-047"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-047": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "frequency_deviation": {
+        "value": "12",
+        "unit": "%"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-026",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索",
+          "material": "钢",
+          "defect": "索力偏差"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-047"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-047": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "frequency_deviation": {
+        "value": "12",
+        "unit": "%"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-027",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索",
+          "material": "钢",
+          "defect": "索力偏差"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-047"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-047": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "frequency_deviation": {
+        "value": "12",
+        "unit": "%"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-028",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索",
+          "material": "钢",
+          "defect": "索力偏差"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-047"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-047": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "frequency_deviation": {
+        "value": "12",
+        "unit": "%"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-029",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-099",
+          "BMD-101",
+          "BMD-100",
+          "BMD-024",
+          "BMD-023"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-099": "matched",
+          "BMD-101": "matched",
+          "BMD-100": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-030",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-099",
+          "BMD-101",
+          "BMD-100",
+          "BMD-024",
+          "BMD-023"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-099": "matched",
+          "BMD-101": "matched",
+          "BMD-100": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-031",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-099",
+          "BMD-101",
+          "BMD-100",
+          "BMD-024",
+          "BMD-023"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-099": "matched",
+          "BMD-101": "matched",
+          "BMD-100": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-032",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-099",
+          "BMD-101",
+          "BMD-100",
+          "BMD-024",
+          "BMD-023"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-099": "matched",
+          "BMD-101": "matched",
+          "BMD-100": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-033",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-024",
+          "BMD-023",
+          "BMD-022",
+          "BMD-099",
+          "BMD-101"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-024": "matched",
+          "BMD-023": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-034",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-024",
+          "BMD-023",
+          "BMD-022",
+          "BMD-099",
+          "BMD-101"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-024": "matched",
+          "BMD-023": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-035",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-024",
+          "BMD-023",
+          "BMD-022",
+          "BMD-099",
+          "BMD-101"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-024": "matched",
+          "BMD-023": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-036",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-024",
+          "BMD-023",
+          "BMD-022",
+          "BMD-099",
+          "BMD-101"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-024": "matched",
+          "BMD-023": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-037",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "泥土堆积"
+        },
+        "candidate_count": 2,
+        "top5": [
+          "BMD-169",
+          "BMD-168"
+        ],
+        "scores": [
+          1.0,
+          1.0
+        ],
+        "checks": {
+          "BMD-169": "matched",
+          "BMD-168": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "泥土堆积": true,
+      "桥墩异常变位": false
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-038",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "泥土堆积"
+        },
+        "candidate_count": 2,
+        "top5": [
+          "BMD-169",
+          "BMD-168"
+        ],
+        "scores": [
+          1.0,
+          1.0
+        ],
+        "checks": {
+          "BMD-169": "matched",
+          "BMD-168": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "泥土堆积": true,
+      "桥墩异常变位": false
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-039",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "泥土堆积"
+        },
+        "candidate_count": 2,
+        "top5": [
+          "BMD-169",
+          "BMD-168"
+        ],
+        "scores": [
+          1.0,
+          1.0
+        ],
+        "checks": {
+          "BMD-169": "matched",
+          "BMD-168": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "泥土堆积": true,
+      "桥墩异常变位": false
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-040",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "泥土堆积"
+        },
+        "candidate_count": 2,
+        "top5": [
+          "BMD-169",
+          "BMD-168"
+        ],
+        "scores": [
+          1.0,
+          1.0
+        ],
+        "checks": {
+          "BMD-169": "matched",
+          "BMD-168": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "泥土堆积": true,
+      "桥墩异常变位": false
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-041",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "混凝土箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土表观缺损"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-217",
+          "BMD-243",
+          "BMD-204",
+          "BMD-184",
+          "BMD-183"
+        ],
+        "scores": [
+          1.0,
+          0.8686022699,
+          0.7549776957,
+          0.7263588492,
+          0.682975161
+        ],
+        "checks": {
+          "BMD-217": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-042",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "混凝土箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土表观缺损"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-217",
+          "BMD-243",
+          "BMD-204",
+          "BMD-184",
+          "BMD-183"
+        ],
+        "scores": [
+          1.0,
+          0.8686022699,
+          0.7549776957,
+          0.7263588492,
+          0.682975161
+        ],
+        "checks": {
+          "BMD-217": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-043",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "混凝土箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土表观缺损"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-217",
+          "BMD-243",
+          "BMD-204",
+          "BMD-184",
+          "BMD-183"
+        ],
+        "scores": [
+          1.0,
+          0.8686022699,
+          0.7549776957,
+          0.7263588492,
+          0.682975161
+        ],
+        "checks": {
+          "BMD-217": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-044",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "混凝土箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土表观缺损"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-217",
+          "BMD-243",
+          "BMD-204",
+          "BMD-184",
+          "BMD-183"
+        ],
+        "scores": [
+          1.0,
+          0.8686022699,
+          0.7549776957,
+          0.7263588492,
+          0.682975161
+        ],
+        "checks": {
+          "BMD-217": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-045",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-118",
+          "BMD-114",
+          "BMD-113",
+          "BMD-111",
+          "BMD-112"
+        ],
+        "scores": [
+          1.0,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201
+        ],
+        "checks": {
+          "BMD-118": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-046",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-118",
+          "BMD-114",
+          "BMD-113",
+          "BMD-111",
+          "BMD-112"
+        ],
+        "scores": [
+          1.0,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201
+        ],
+        "checks": {
+          "BMD-118": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-047",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-118",
+          "BMD-114",
+          "BMD-113",
+          "BMD-111",
+          "BMD-112"
+        ],
+        "scores": [
+          1.0,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201
+        ],
+        "checks": {
+          "BMD-118": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-048",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-118",
+          "BMD-114",
+          "BMD-113",
+          "BMD-111",
+          "BMD-112"
+        ],
+        "scores": [
+          1.0,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201
+        ],
+        "checks": {
+          "BMD-118": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-049",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-120",
+          "BMD-119",
+          "BMD-116",
+          "BMD-117",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6391087982
+        ],
+        "checks": {
+          "BMD-120": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-050",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-120",
+          "BMD-119",
+          "BMD-116",
+          "BMD-117",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6391087982
+        ],
+        "checks": {
+          "BMD-120": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-051",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-120",
+          "BMD-119",
+          "BMD-116",
+          "BMD-117",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6391087982
+        ],
+        "checks": {
+          "BMD-120": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-052",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-120",
+          "BMD-119",
+          "BMD-116",
+          "BMD-117",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6391087982
+        ],
+        "checks": {
+          "BMD-120": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-053",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索护套",
+          "material": "PE",
+          "defect": "护套刮擦"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-056"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-056": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-054",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索护套",
+          "material": "PE",
+          "defect": "护套刮擦"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-056"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-056": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-055",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索护套",
+          "material": "PE",
+          "defect": "护套刮擦"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-056"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-056": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-056",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索护套",
+          "material": "PE",
+          "defect": "护套刮擦"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-056"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-056": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-057",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-118",
+          "BMD-040",
+          "BMD-045"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.7289157657,
+          0.6843587185,
+          0.6374227075
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      },
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "涂层缺陷"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-059"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-058",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-118",
+          "BMD-040",
+          "BMD-045"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.7289157657,
+          0.6843587185,
+          0.6374227075
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      },
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "涂层劣化"
+        },
+        "candidate_count": 11,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-111",
+          "BMD-112",
+          "BMD-107"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.5916356673,
+          0.5916356673,
+          0.5916356673
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-059",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-118",
+          "BMD-040",
+          "BMD-045"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.7289157657,
+          0.6843587185,
+          0.6374227075
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      },
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "涂层缺陷"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-059"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-060",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-118",
+          "BMD-040",
+          "BMD-045"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.7289157657,
+          0.6843587185,
+          0.6374227075
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      },
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "涂层劣化"
+        },
+        "candidate_count": 11,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-111",
+          "BMD-112",
+          "BMD-107"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.5916356673,
+          0.5916356673,
+          0.5916356673
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-061",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "涂层损伤"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-028",
+          "BMD-021",
+          "BMD-109",
+          "BMD-006",
+          "BMD-007"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8888946405,
+          0.5898414336,
+          0.5627139218
+        ],
+        "checks": {
+          "BMD-021": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-062",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "涂层损伤"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-028",
+          "BMD-021",
+          "BMD-109",
+          "BMD-006",
+          "BMD-007"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8888946405,
+          0.5898414336,
+          0.5627139218
+        ],
+        "checks": {
+          "BMD-021": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-063",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "涂层损伤"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-028",
+          "BMD-021",
+          "BMD-109",
+          "BMD-006",
+          "BMD-007"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8888946405,
+          0.5898414336,
+          0.5627139218
+        ],
+        "checks": {
+          "BMD-021": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-064",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "涂层损伤"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-028",
+          "BMD-021",
+          "BMD-109",
+          "BMD-006",
+          "BMD-007"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8888946405,
+          0.5898414336,
+          0.5627139218
+        ],
+        "checks": {
+          "BMD-021": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-065",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-116",
+          "BMD-117",
+          "BMD-120",
+          "BMD-119",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6201140022
+        ],
+        "checks": {
+          "BMD-116": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-066",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-116",
+          "BMD-117",
+          "BMD-120",
+          "BMD-119",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6201140022
+        ],
+        "checks": {
+          "BMD-116": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-067",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-116",
+          "BMD-117",
+          "BMD-120",
+          "BMD-119",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6201140022
+        ],
+        "checks": {
+          "BMD-116": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-068",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-116",
+          "BMD-117",
+          "BMD-120",
+          "BMD-119",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6201140022
+        ],
+        "checks": {
+          "BMD-116": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-069",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "盆式支座螺栓",
+          "material": "钢",
+          "defect": "螺栓锈断"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-074"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-074": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-070",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "盆式支座螺栓",
+          "material": "钢",
+          "defect": "螺栓锈断"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-074"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-074": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-071",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "盆式支座螺栓",
+          "material": "钢",
+          "defect": "螺栓锈断"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-074"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-074": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-072",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "盆式支座螺栓",
+          "material": "钢",
+          "defect": "螺栓锈断"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-074"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-074": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-073",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "涵洞",
+          "component": "混凝土构件",
+          "material": "混凝土",
+          "defect": "麻面"
+        },
+        "candidate_count": 4,
+        "top5": [
+          "BMD-192",
+          "BMD-115",
+          "BMD-129",
+          "BMD-211"
+        ],
+        "scores": [
+          1.0,
+          0.4232903246,
+          0.4,
+          0.3184082598
+        ],
+        "checks": {
+          "BMD-192": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-074",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "涵洞",
+          "component": "混凝土构件",
+          "material": "混凝土",
+          "defect": "麻面"
+        },
+        "candidate_count": 4,
+        "top5": [
+          "BMD-192",
+          "BMD-115",
+          "BMD-129",
+          "BMD-211"
+        ],
+        "scores": [
+          1.0,
+          0.4232903246,
+          0.4,
+          0.3184082598
+        ],
+        "checks": {
+          "BMD-192": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-075",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "涵洞",
+          "component": "混凝土构件",
+          "material": "混凝土",
+          "defect": "麻面"
+        },
+        "candidate_count": 4,
+        "top5": [
+          "BMD-192",
+          "BMD-115",
+          "BMD-129",
+          "BMD-211"
+        ],
+        "scores": [
+          1.0,
+          0.4232903246,
+          0.4,
+          0.3184082598
+        ],
+        "checks": {
+          "BMD-192": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-076",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "涵洞",
+          "component": "混凝土构件",
+          "material": "混凝土",
+          "defect": "麻面"
+        },
+        "candidate_count": 4,
+        "top5": [
+          "BMD-192",
+          "BMD-115",
+          "BMD-129",
+          "BMD-211"
+        ],
+        "scores": [
+          1.0,
+          0.4232903246,
+          0.4,
+          0.3184082598
+        ],
+        "checks": {
+          "BMD-192": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-077",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "桥面铺装",
+          "material": "环氧沥青",
+          "defect": "铺装病害"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-008"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-008": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-078",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "桥面铺装",
+          "material": "环氧沥青",
+          "defect": "铺装病害"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-008"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-008": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-079",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "桥面铺装",
+          "material": "环氧沥青",
+          "defect": "铺装病害"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-008"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-008": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-080",
+    "round": 2,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "桥面铺装",
+          "material": "环氧沥青",
+          "defect": "铺装病害"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-008"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-008": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-001",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "锚碇",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-032",
+          "BMD-033",
+          "BMD-212",
+          "BMD-213",
+          "BMD-015"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.5000487135,
+          0.5000487135,
+          0.4889034979
+        ],
+        "checks": {
+          "BMD-032": "unmatched",
+          "BMD-033": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.14",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-002",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "锚碇",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-032",
+          "BMD-033",
+          "BMD-212",
+          "BMD-213",
+          "BMD-015"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.5000487135,
+          0.5000487135,
+          0.4889034979
+        ],
+        "checks": {
+          "BMD-032": "unmatched",
+          "BMD-033": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.14",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-003",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "锚碇",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-032",
+          "BMD-033",
+          "BMD-212",
+          "BMD-213",
+          "BMD-015"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.5000487135,
+          0.5000487135,
+          0.4889034979
+        ],
+        "checks": {
+          "BMD-032": "unmatched",
+          "BMD-033": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.14",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-004",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "锚碇",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-032",
+          "BMD-033",
+          "BMD-212",
+          "BMD-213",
+          "BMD-015"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.5000487135,
+          0.5000487135,
+          0.4889034979
+        ],
+        "checks": {
+          "BMD-032": "unmatched",
+          "BMD-033": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.14",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-005",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-171",
+          "BMD-174",
+          "BMD-173",
+          "BMD-172",
+          "BMD-069"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.8513866079
+        ],
+        "checks": {
+          "BMD-171": "unmatched",
+          "BMD-174": "matched",
+          "BMD-173": "unmatched",
+          "BMD-172": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.12",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-006",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-171",
+          "BMD-174",
+          "BMD-173",
+          "BMD-172",
+          "BMD-069"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.8513866079
+        ],
+        "checks": {
+          "BMD-171": "unmatched",
+          "BMD-174": "matched",
+          "BMD-173": "unmatched",
+          "BMD-172": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.12",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-007",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-171",
+          "BMD-174",
+          "BMD-173",
+          "BMD-172",
+          "BMD-069"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.8513866079
+        ],
+        "checks": {
+          "BMD-171": "unmatched",
+          "BMD-174": "matched",
+          "BMD-173": "unmatched",
+          "BMD-172": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.12",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-008",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-171",
+          "BMD-174",
+          "BMD-173",
+          "BMD-172",
+          "BMD-069"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.8513866079
+        ],
+        "checks": {
+          "BMD-171": "unmatched",
+          "BMD-174": "matched",
+          "BMD-173": "unmatched",
+          "BMD-172": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.12",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-009",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥台台身",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-154",
+          "BMD-153",
+          "BMD-155",
+          "BMD-152",
+          "BMD-150"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.7921780403
+        ],
+        "checks": {
+          "BMD-154": "unmatched",
+          "BMD-153": "matched",
+          "BMD-155": "unmatched",
+          "BMD-152": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-010",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥台台身",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-154",
+          "BMD-153",
+          "BMD-155",
+          "BMD-152",
+          "BMD-150"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.7921780403
+        ],
+        "checks": {
+          "BMD-154": "unmatched",
+          "BMD-153": "matched",
+          "BMD-155": "unmatched",
+          "BMD-152": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-011",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥台台身",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-154",
+          "BMD-153",
+          "BMD-155",
+          "BMD-152",
+          "BMD-150"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.7921780403
+        ],
+        "checks": {
+          "BMD-154": "unmatched",
+          "BMD-153": "matched",
+          "BMD-155": "unmatched",
+          "BMD-152": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-012",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥台台身",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-154",
+          "BMD-153",
+          "BMD-155",
+          "BMD-152",
+          "BMD-150"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.7921780403
+        ],
+        "checks": {
+          "BMD-154": "unmatched",
+          "BMD-153": "matched",
+          "BMD-155": "unmatched",
+          "BMD-152": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-013",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "墩台基础",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-157",
+          "BMD-156",
+          "BMD-143",
+          "BMD-144",
+          "BMD-212"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.6402880438,
+          0.6402880438,
+          0.5454482712
+        ],
+        "checks": {
+          "BMD-157": "unmatched",
+          "BMD-156": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.17",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-014",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "墩台基础",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-157",
+          "BMD-156",
+          "BMD-143",
+          "BMD-144",
+          "BMD-212"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.6402880438,
+          0.6402880438,
+          0.5454482712
+        ],
+        "checks": {
+          "BMD-157": "unmatched",
+          "BMD-156": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.17",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-015",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "墩台基础",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-157",
+          "BMD-156",
+          "BMD-143",
+          "BMD-144",
+          "BMD-212"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.6402880438,
+          0.6402880438,
+          0.5454482712
+        ],
+        "checks": {
+          "BMD-157": "unmatched",
+          "BMD-156": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.17",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-016",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "墩台基础",
+          "material": "混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 26,
+        "top5": [
+          "BMD-157",
+          "BMD-156",
+          "BMD-143",
+          "BMD-144",
+          "BMD-212"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.6402880438,
+          0.6402880438,
+          0.5454482712
+        ],
+        "checks": {
+          "BMD-157": "unmatched",
+          "BMD-156": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.17",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-017",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "索塔基础",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-018",
+          "BMD-019",
+          "BMD-013",
+          "BMD-014",
+          "BMD-086"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8420152252,
+          0.8420152252,
+          0.7309098657
+        ],
+        "checks": {
+          "BMD-018": "matched",
+          "BMD-019": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-018",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "索塔基础",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-018",
+          "BMD-019",
+          "BMD-013",
+          "BMD-014",
+          "BMD-086"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8420152252,
+          0.8420152252,
+          0.7309098657
+        ],
+        "checks": {
+          "BMD-018": "matched",
+          "BMD-019": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-019",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "索塔基础",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-018",
+          "BMD-019",
+          "BMD-013",
+          "BMD-014",
+          "BMD-086"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8420152252,
+          0.8420152252,
+          0.7309098657
+        ],
+        "checks": {
+          "BMD-018": "matched",
+          "BMD-019": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-020",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "索塔基础",
+          "material": "钢筋混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 49,
+        "top5": [
+          "BMD-018",
+          "BMD-019",
+          "BMD-013",
+          "BMD-014",
+          "BMD-086"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8420152252,
+          0.8420152252,
+          0.7309098657
+        ],
+        "checks": {
+          "BMD-018": "matched",
+          "BMD-019": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-021",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "主梁箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 10,
+        "top5": [
+          "BMD-205",
+          "BMD-206",
+          "BMD-218",
+          "BMD-219",
+          "BMD-225"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.7549776957,
+          0.7549776957,
+          0.729669146
+        ],
+        "checks": {
+          "BMD-205": "unmatched",
+          "BMD-206": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.13",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-022",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "主梁箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 10,
+        "top5": [
+          "BMD-205",
+          "BMD-206",
+          "BMD-218",
+          "BMD-219",
+          "BMD-225"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.7549776957,
+          0.7549776957,
+          0.729669146
+        ],
+        "checks": {
+          "BMD-205": "unmatched",
+          "BMD-206": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.13",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-023",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "主梁箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 10,
+        "top5": [
+          "BMD-205",
+          "BMD-206",
+          "BMD-218",
+          "BMD-219",
+          "BMD-225"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.7549776957,
+          0.7549776957,
+          0.729669146
+        ],
+        "checks": {
+          "BMD-205": "unmatched",
+          "BMD-206": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.13",
+        "unit": "mm"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-024",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "主梁箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土裂缝"
+        },
+        "candidate_count": 10,
+        "top5": [
+          "BMD-205",
+          "BMD-206",
+          "BMD-218",
+          "BMD-219",
+          "BMD-225"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.7549776957,
+          0.7549776957,
+          0.729669146
+        ],
+        "checks": {
+          "BMD-205": "unmatched",
+          "BMD-206": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "crack_width": {
+        "value": "0.13",
+        "unit": "毫米"
+      }
+    },
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-025",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索",
+          "material": "钢",
+          "defect": "索力偏差"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-047"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-047": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "frequency_deviation": {
+        "value": "12",
+        "unit": "%"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-026",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索",
+          "material": "钢",
+          "defect": "索力偏差"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-047"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-047": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "frequency_deviation": {
+        "value": "12",
+        "unit": "%"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-027",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索",
+          "material": "钢",
+          "defect": "频率偏差"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-047"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-047": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "frequency_deviation": {
+        "value": "12",
+        "unit": "%"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-028",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索",
+          "material": "钢",
+          "defect": "索力偏差"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-047"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-047": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "frequency_deviation": {
+        "value": "12",
+        "unit": "%"
+      }
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-029",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-099",
+          "BMD-101",
+          "BMD-100",
+          "BMD-024",
+          "BMD-023"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-099": "matched",
+          "BMD-101": "matched",
+          "BMD-100": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-030",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-099",
+          "BMD-101",
+          "BMD-100",
+          "BMD-024",
+          "BMD-023"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-099": "matched",
+          "BMD-101": "matched",
+          "BMD-100": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-031",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-099",
+          "BMD-101",
+          "BMD-100",
+          "BMD-024",
+          "BMD-023"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-099": "matched",
+          "BMD-101": "matched",
+          "BMD-100": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-032",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-099",
+          "BMD-101",
+          "BMD-100",
+          "BMD-024",
+          "BMD-023"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-099": "matched",
+          "BMD-101": "matched",
+          "BMD-100": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-033",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-024",
+          "BMD-023",
+          "BMD-022",
+          "BMD-099",
+          "BMD-101"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-024": "matched",
+          "BMD-023": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-034",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-024",
+          "BMD-023",
+          "BMD-022",
+          "BMD-099",
+          "BMD-101"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-024": "matched",
+          "BMD-023": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-035",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-024",
+          "BMD-023",
+          "BMD-022",
+          "BMD-099",
+          "BMD-101"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-024": "matched",
+          "BMD-023": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-036",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "焊缝开裂"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-024",
+          "BMD-023",
+          "BMD-022",
+          "BMD-099",
+          "BMD-101"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          0.8888946405,
+          0.8888946405
+        ],
+        "checks": {
+          "BMD-024": "matched",
+          "BMD-023": "matched"
+        }
+      }
+    ],
+    "facts": {
+      "焊缝开裂": true
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-037",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "泥土堆积"
+        },
+        "candidate_count": 2,
+        "top5": [
+          "BMD-169",
+          "BMD-168"
+        ],
+        "scores": [
+          1.0,
+          1.0
+        ],
+        "checks": {
+          "BMD-169": "matched",
+          "BMD-168": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "泥土堆积": true,
+      "桥墩异常变位": false
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-038",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "泥土堆积"
+        },
+        "candidate_count": 2,
+        "top5": [
+          "BMD-169",
+          "BMD-168"
+        ],
+        "scores": [
+          1.0,
+          1.0
+        ],
+        "checks": {
+          "BMD-169": "matched",
+          "BMD-168": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "泥土堆积": true,
+      "桥墩异常变位": false
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-039",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "泥土堆积"
+        },
+        "candidate_count": 2,
+        "top5": [
+          "BMD-169",
+          "BMD-168"
+        ],
+        "scores": [
+          1.0,
+          1.0
+        ],
+        "checks": {
+          "BMD-169": "matched",
+          "BMD-168": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "泥土堆积": true,
+      "桥墩异常变位": false
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-040",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "梁桥",
+          "component": "桥墩",
+          "material": "钢筋混凝土",
+          "defect": "泥土堆积"
+        },
+        "candidate_count": 2,
+        "top5": [
+          "BMD-169",
+          "BMD-168"
+        ],
+        "scores": [
+          1.0,
+          1.0
+        ],
+        "checks": {
+          "BMD-169": "matched",
+          "BMD-168": "unmatched"
+        }
+      }
+    ],
+    "facts": {
+      "泥土堆积": true,
+      "桥墩异常变位": false
+    },
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-041",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "混凝土箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土表观缺损"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-217",
+          "BMD-243",
+          "BMD-204",
+          "BMD-184",
+          "BMD-183"
+        ],
+        "scores": [
+          1.0,
+          0.8686022699,
+          0.7549776957,
+          0.7263588492,
+          0.682975161
+        ],
+        "checks": {
+          "BMD-217": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-042",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "混凝土箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土表观缺损"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-217",
+          "BMD-243",
+          "BMD-204",
+          "BMD-184",
+          "BMD-183"
+        ],
+        "scores": [
+          1.0,
+          0.8686022699,
+          0.7549776957,
+          0.7263588492,
+          0.682975161
+        ],
+        "checks": {
+          "BMD-217": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-043",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "混凝土箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土表观缺损"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-217",
+          "BMD-243",
+          "BMD-204",
+          "BMD-184",
+          "BMD-183"
+        ],
+        "scores": [
+          1.0,
+          0.8686022699,
+          0.7549776957,
+          0.7263588492,
+          0.682975161
+        ],
+        "checks": {
+          "BMD-217": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-044",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "连续刚构桥",
+          "component": "混凝土箱梁",
+          "material": "预应力混凝土",
+          "defect": "混凝土表观缺损"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-217",
+          "BMD-243",
+          "BMD-204",
+          "BMD-184",
+          "BMD-183"
+        ],
+        "scores": [
+          1.0,
+          0.8686022699,
+          0.7549776957,
+          0.7263588492,
+          0.682975161
+        ],
+        "checks": {
+          "BMD-217": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-045",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-118",
+          "BMD-114",
+          "BMD-113",
+          "BMD-111",
+          "BMD-112"
+        ],
+        "scores": [
+          1.0,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201
+        ],
+        "checks": {
+          "BMD-118": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-046",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-118",
+          "BMD-114",
+          "BMD-113",
+          "BMD-111",
+          "BMD-112"
+        ],
+        "scores": [
+          1.0,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201
+        ],
+        "checks": {
+          "BMD-118": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-047",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-118",
+          "BMD-114",
+          "BMD-113",
+          "BMD-111",
+          "BMD-112"
+        ],
+        "scores": [
+          1.0,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201
+        ],
+        "checks": {
+          "BMD-118": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-048",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-118",
+          "BMD-114",
+          "BMD-113",
+          "BMD-111",
+          "BMD-112"
+        ],
+        "scores": [
+          1.0,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201,
+          0.8055193201
+        ],
+        "checks": {
+          "BMD-118": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-049",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-120",
+          "BMD-119",
+          "BMD-116",
+          "BMD-117",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6391087982
+        ],
+        "checks": {
+          "BMD-120": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-050",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-120",
+          "BMD-119",
+          "BMD-116",
+          "BMD-117",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6391087982
+        ],
+        "checks": {
+          "BMD-120": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-051",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-120",
+          "BMD-119",
+          "BMD-116",
+          "BMD-117",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6391087982
+        ],
+        "checks": {
+          "BMD-120": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-052",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢锚梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-120",
+          "BMD-119",
+          "BMD-116",
+          "BMD-117",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6391087982
+        ],
+        "checks": {
+          "BMD-120": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-053",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索护套",
+          "material": "PE",
+          "defect": "护套刮擦"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-056"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-056": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-054",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索护套",
+          "material": "PE",
+          "defect": "护套刮擦"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-056"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-056": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-055",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索护套",
+          "material": "PE",
+          "defect": "护套刮擦"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-056"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-056": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-056",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索护套",
+          "material": "PE",
+          "defect": "护套刮擦"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-056"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-056": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-057",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-118",
+          "BMD-040",
+          "BMD-045"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.7289157657,
+          0.6843587185,
+          0.6374227075
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      },
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "涂层缺陷"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-059"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-058",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-118",
+          "BMD-040",
+          "BMD-045"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.7289157657,
+          0.6843587185,
+          0.6374227075
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      },
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "涂层劣化"
+        },
+        "candidate_count": 11,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-111",
+          "BMD-112",
+          "BMD-107"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.5916356673,
+          0.5916356673,
+          0.5916356673
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-059",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-118",
+          "BMD-040",
+          "BMD-045"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.7289157657,
+          0.6843587185,
+          0.6374227075
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      },
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "涂层缺陷"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-059"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-060",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "钢构件锈蚀"
+        },
+        "candidate_count": 25,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-118",
+          "BMD-040",
+          "BMD-045"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.7289157657,
+          0.6843587185,
+          0.6374227075
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      },
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "斜拉索锚具",
+          "material": "钢",
+          "defect": "涂层劣化"
+        },
+        "candidate_count": 11,
+        "top5": [
+          "BMD-059",
+          "BMD-048",
+          "BMD-111",
+          "BMD-112",
+          "BMD-107"
+        ],
+        "scores": [
+          1.0,
+          0.8799887243,
+          0.5916356673,
+          0.5916356673,
+          0.5916356673
+        ],
+        "checks": {
+          "BMD-059": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-061",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "涂层损伤"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-028",
+          "BMD-021",
+          "BMD-109",
+          "BMD-006",
+          "BMD-007"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8888946405,
+          0.5898414336,
+          0.5627139218
+        ],
+        "checks": {
+          "BMD-021": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-062",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "涂层损伤"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-028",
+          "BMD-021",
+          "BMD-109",
+          "BMD-006",
+          "BMD-007"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8888946405,
+          0.5898414336,
+          0.5627139218
+        ],
+        "checks": {
+          "BMD-021": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-063",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "涂层损伤"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-028",
+          "BMD-021",
+          "BMD-109",
+          "BMD-006",
+          "BMD-007"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8888946405,
+          0.5898414336,
+          0.5627139218
+        ],
+        "checks": {
+          "BMD-021": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-064",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "钢箱梁",
+          "material": "钢",
+          "defect": "涂层损伤"
+        },
+        "candidate_count": 6,
+        "top5": [
+          "BMD-028",
+          "BMD-021",
+          "BMD-109",
+          "BMD-006",
+          "BMD-007"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8888946405,
+          0.5898414336,
+          0.5627139218
+        ],
+        "checks": {
+          "BMD-021": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 2,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-065",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-116",
+          "BMD-117",
+          "BMD-120",
+          "BMD-119",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6201140022
+        ],
+        "checks": {
+          "BMD-116": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-066",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-116",
+          "BMD-117",
+          "BMD-120",
+          "BMD-119",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6201140022
+        ],
+        "checks": {
+          "BMD-116": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-067",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-116",
+          "BMD-117",
+          "BMD-120",
+          "BMD-119",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6201140022
+        ],
+        "checks": {
+          "BMD-116": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-068",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "钢箱梁螺栓",
+          "material": "钢",
+          "defect": "螺栓松动"
+        },
+        "candidate_count": 5,
+        "top5": [
+          "BMD-116",
+          "BMD-117",
+          "BMD-120",
+          "BMD-119",
+          "BMD-189"
+        ],
+        "scores": [
+          1.0,
+          1.0,
+          0.8919900219,
+          0.8919900219,
+          0.6201140022
+        ],
+        "checks": {
+          "BMD-116": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-069",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "盆式支座螺栓",
+          "material": "钢",
+          "defect": "螺栓锈断"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-074"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-074": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-070",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "盆式支座螺栓",
+          "material": "钢",
+          "defect": "螺栓锈断"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-074"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-074": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-071",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "盆式支座螺栓",
+          "material": "钢",
+          "defect": "螺栓锈断"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-074"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-074": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-072",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "斜拉桥",
+          "component": "盆式支座螺栓",
+          "material": "钢",
+          "defect": "螺栓锈断"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-074"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-074": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-073",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "涵洞",
+          "component": "混凝土构件",
+          "material": "混凝土",
+          "defect": "麻面"
+        },
+        "candidate_count": 4,
+        "top5": [
+          "BMD-192",
+          "BMD-115",
+          "BMD-129",
+          "BMD-211"
+        ],
+        "scores": [
+          1.0,
+          0.4232903246,
+          0.4,
+          0.3184082598
+        ],
+        "checks": {
+          "BMD-192": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-074",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "涵洞",
+          "component": "混凝土构件",
+          "material": "混凝土",
+          "defect": "麻面"
+        },
+        "candidate_count": 4,
+        "top5": [
+          "BMD-192",
+          "BMD-115",
+          "BMD-129",
+          "BMD-211"
+        ],
+        "scores": [
+          1.0,
+          0.4232903246,
+          0.4,
+          0.3184082598
+        ],
+        "checks": {
+          "BMD-192": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-075",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "涵洞",
+          "component": "混凝土构件",
+          "material": "混凝土",
+          "defect": "麻面"
+        },
+        "candidate_count": 4,
+        "top5": [
+          "BMD-192",
+          "BMD-115",
+          "BMD-129",
+          "BMD-211"
+        ],
+        "scores": [
+          1.0,
+          0.4232903246,
+          0.4,
+          0.3184082598
+        ],
+        "checks": {
+          "BMD-192": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-076",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "涵洞",
+          "component": "混凝土构件",
+          "material": "混凝土",
+          "defect": "麻面"
+        },
+        "candidate_count": 4,
+        "top5": [
+          "BMD-192",
+          "BMD-115",
+          "BMD-129",
+          "BMD-211"
+        ],
+        "scores": [
+          1.0,
+          0.4232903246,
+          0.4,
+          0.3184082598
+        ],
+        "checks": {
+          "BMD-192": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": false,
+    "valid_match": true
+  },
+  {
+    "id": "V4-077",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "桥面铺装",
+          "material": "环氧沥青",
+          "defect": "铺装病害"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-008"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-008": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-078",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "桥面铺装",
+          "material": "环氧沥青",
+          "defect": "铺装病害"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-008"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-008": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-079",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "桥面铺装",
+          "material": "环氧沥青",
+          "defect": "铺装病害"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-008"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-008": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  },
+  {
+    "id": "V4-080",
+    "round": 3,
+    "observations": [
+      {
+        "fields": {
+          "bridge_type": "悬索桥",
+          "component": "桥面铺装",
+          "material": "环氧沥青",
+          "defect": "铺装病害"
+        },
+        "candidate_count": 1,
+        "top5": [
+          "BMD-008"
+        ],
+        "scores": [
+          1.0
+        ],
+        "checks": {
+          "BMD-008": "unknown"
+        }
+      }
+    ],
+    "facts": {},
+    "reference_rank": 1,
+    "strict_em": true,
+    "valid_match": true
+  }
+]

@@ -14,6 +14,13 @@ from .runtime import ROOT, event
 
 TERMS = ("bridge_type", "component", "material", "defect")
 FIELDS = (*TERMS, "condition", "repair_plan")
+SNAPSHOT_VERSION = "2"
+VARIANTS = """
+CREATE TABLE IF NOT EXISTS defect_variants (
+    term TEXT NOT NULL, card TEXT NOT NULL REFERENCES cards(id) ON DELETE CASCADE,
+    PRIMARY KEY(term,card)
+);
+"""
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS reports (sha256 TEXT PRIMARY KEY, file TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS cards (
@@ -29,7 +36,7 @@ CREATE TABLE IF NOT EXISTS vocabulary (
     field TEXT, name TEXT, aliases TEXT NOT NULL, vector BLOB NOT NULL, PRIMARY KEY(field,name)
 );
 CREATE TABLE IF NOT EXISTS metadata (key TEXT PRIMARY KEY, value TEXT NOT NULL);
-"""
+""" + VARIANTS
 PATH = """
 (b:BMDBridgeType)-[:HAS_COMPONENT]->(c:BMDComponent)-[:HAS_MATERIAL]->(m:BMDMaterial)
 -[:IS_SUSCEPTIBLE_TO]->(d:BMDDefect)-[:HAS_APPLICABILITY_CONDITION]->(a:BMDCondition)
@@ -67,7 +74,11 @@ class Store:
         try:
             with self.lock:
                 self.sql.executescript(SCHEMA)
-                if not self.sql.execute("SELECT 1 FROM metadata WHERE key='model'").fetchone():
+                metadata = dict(self.sql.execute("SELECT key,value FROM metadata"))
+                if "model" not in metadata or (
+                    metadata.get("snapshot") != SNAPSHOT_VERSION
+                    and self.sql.execute("SELECT 1 FROM sources WHERE report IS NULL").fetchone()
+                ):
                     self._load_snapshot()
         except Exception:
             self.sql.close()
@@ -75,7 +86,7 @@ class Store:
             raise
 
     def _load_snapshot(self):
-        """Initialize the writable catalog once from the anonymized graph."""
+        """Refresh the packaged cards and index without removing local imports."""
         data = ROOT / "data"
         cards = json.loads((data / "decision_graph.json").read_bytes())
         vocab = json.loads((data / "vocabulary.json").read_bytes())
@@ -84,17 +95,28 @@ class Store:
             raise ValueError("Invalid vocabulary vectors")
         with self.sql:
             for card in cards:
+                self.sql.execute("DELETE FROM sources WHERE card=? AND report IS NULL", (card["id"],))
+                self.sql.execute("DELETE FROM cards WHERE id=?", (card["id"],))
                 self.sql.execute("INSERT INTO cards VALUES (?,?,?,?,?,?,?)",
                                  (card["id"], *(card[field] for field in FIELDS)))
                 self.sql.execute("INSERT INTO sources (card, kind) VALUES (?,?)",
                                  (card["id"], card["kind"]))
+                self.sql.executemany("INSERT INTO defect_variants(term,card) VALUES (?,?)",
+                                     [(term, card["id"]) for term in card.get("defect_variants", [])])
             for term, vector in zip(vocab["terms"], vectors, strict=True):
-                self.sql.execute("INSERT INTO vocabulary VALUES (?,?,?,?)", (
-                    term["field"], term["name"], json.dumps(term["aliases"], ensure_ascii=False),
+                field, name = term["field"], term["name"]
+                if field not in TERMS:
+                    raise ValueError("Invalid vocabulary field")
+                # Terms from the previous snapshot may now be aliases on local cards.
+                for alias in term["aliases"]:
+                    self.sql.execute(f"UPDATE cards SET {field}=? WHERE {field}=?", (name, alias))
+                    self.sql.execute("DELETE FROM vocabulary WHERE field=? AND name=?", (field, alias))
+                self.sql.execute("INSERT OR REPLACE INTO vocabulary VALUES (?,?,?,?)", (
+                    field, name, json.dumps(term["aliases"], ensure_ascii=False),
                     vector.astype("<f8", copy=False).tobytes(),
                 ))
-            self.sql.executemany("INSERT INTO metadata VALUES (?,?)",
-                                 [("model", vocab["model"]), ("pending", "1")])
+            self.sql.executemany("INSERT OR REPLACE INTO metadata VALUES (?,?)",
+                                 [("model", vocab["model"]), ("snapshot", SNAPSHOT_VERSION), ("pending", "1")])
 
     def __enter__(self):
         return self
@@ -133,11 +155,17 @@ class Store:
 
     def read(self, material=None, defect=None):
         query = "MATCH " + PATH
-        if material is not None or defect is not None:
-            query += " WHERE m.name=$material AND d.name=$defect "
         with self.lock, self.driver.session(database=self.database) as session:
             self._sync(session)
-            rows = session.run(query + READ, material=material, defect=defect).data()
+            params = {}
+            if material is not None or defect is not None:
+                # Only the cited card can admit a narrower defect. Never expand to sibling cards.
+                variants = [row[0] for row in self.sql.execute(
+                    "SELECT card FROM defect_variants WHERE term=? ORDER BY card", (defect,)
+                )]
+                query += " WHERE m.name=$material AND (d.name=$defect OR p.id IN $variants) "
+                params = dict(material=material, defect=defect, variants=variants)
+            rows = session.run(query + READ, **params).data()
             sources = {}
             for item in self.sql.execute("""
                 SELECT card, file, page, quote, kind FROM sources LEFT JOIN reports ON report=sha256
@@ -146,6 +174,8 @@ class Store:
                 source = {k: v for k, v in dict(item).items() if v is not None}
                 sources.setdefault(source.pop("card"), []).append(source)
             for row in rows:
+                if defect and row["defect"] != defect and row["id"] in params["variants"]:
+                    row["matched_variant"] = defect
                 citations = sources[row["id"]]
                 row["source"] = citations[0].copy()
                 if len(citations) > 1:
@@ -196,6 +226,9 @@ class Store:
                     self.sql.execute("INSERT OR IGNORE INTO cards VALUES (?,?,?,?,?,?,?)", (key, *values))
                     self.sql.execute("INSERT OR IGNORE INTO sources VALUES (?,?,?,?,?)",
                                      (key, digest, source["page"], source["quote"], source["kind"]))
+                    self.sql.executemany("INSERT OR IGNORE INTO defect_variants(term,card) VALUES (?,?)",
+                                         [(term, key) for term in source.get("defect_variants", [])
+                                          if term != card["defect"]])
                 self.sql.executemany("INSERT OR IGNORE INTO vocabulary VALUES (?,?,?,?)", terms)
                 # Replay after an interrupted commit. Readers never consume a pending projection.
                 if cards:

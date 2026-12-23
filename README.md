@@ -10,7 +10,16 @@ BMD-Agen extracts bridge maintenance decisions from inspection reports and retri
 
 The collection contains 229 recommendations and 15 records of past work. Each card has a public identifier and a `kind` field that distinguishes these two sources. The public graph uses anonymous card references. Bridge names, site identifiers, report dates, original file paths, document hashes, page references and source quotations have been removed or generalized. Engineering thresholds, units and references to technical standards are retained.
 
-The cards are in Chinese. The viewer uses [English display labels](core/data/english.json) and shows the full condition and repair plan in the original language. The [vocabulary](core/data/vocabulary.json) contains 251 entries across the first four fields. Row *i* in [vectors.npy](core/data/vectors.npy) is the 3,072-dimensional embedding of term *i* in the vocabulary. These vectors encode terminology only.
+The cards are in Chinese. The viewer uses [English display labels](core/data/english.json) and shows the full condition and repair plan in the original language. The [vocabulary](core/data/vocabulary.json) contains 238 entries across the first four fields. Row *i* in [vectors.npy](core/data/vectors.npy) is the 3,072-dimensional embedding of term *i* in the vocabulary. These vectors encode terminology only.
+
+Across 95 cards, the optional `defect_variants` lists record 306 links to specific symptoms or monitoring triggers. Each link applies to one card. For example, a query about a scratch on a PE stay cable sheath can retrieve a card for sheath surface damage that explicitly covers scratching. The substrate must match exactly, and the repair still depends on the reported conditions.
+
+## Evaluation
+
+The [evaluation guide](evaluation/README.md) describes the decision card matching benchmark, its reference data and the scoring rules. Run `python evaluation/score.py` from the repository root with Python 3.11 to recompute the metrics offline using the standard library.
+
+- [80 field questions](evaluation/decision/questions.csv) cover 20 scenarios in four variants. The [reference labels](evaluation/decision/references.json) and [240 recorded runs](evaluation/decision/results.json) use the public card identifiers. Field F1 was 93.65%, strict exact match was 74.58%, and all 240 runs met the top-five and basic condition criteria.
+- [19 first-round answers](evaluation/decision/answers.md) illustrate how the agent assessed applicability and cited the selected cards.
 
 ## Run the viewer
 
@@ -36,7 +45,7 @@ python -m core.main status
 python -m core.main serve
 ```
 
-The first run initializes a local SQLite catalog from the published cards and vocabulary, builds the Neo4j graph, and compares every returned path with the catalog. The initial graph contains **244 paths**. Open the [graph viewer](http://127.0.0.1:8765/) to select a bridge type and search by term or card ID. Use `python -m core.main rebuild` to replace the BMD graph paths from the current local catalog after switching databases.
+The first run initializes a local SQLite catalog from the published cards and vocabulary, builds the Neo4j graph, and compares every returned path with the catalog. The initial graph contains **244 paths**. After upgrading an earlier installation, run `python -m core.main status` to refresh the packaged cards and vocabulary while retaining local imports. Open the [graph viewer](http://127.0.0.1:8765/) to select a bridge type and search by term or card ID. Use `python -m core.main rebuild` to replace the BMD graph paths from the current local catalog after switching databases.
 
 To inspect paths in Neo4j Browser, run the following query.
 
@@ -69,7 +78,7 @@ python -m core.main ask "<your maintenance question>"
 The [repair assistant](http://127.0.0.1:8765/maintenance) also accepts questions while the server is running. Put the model settings in place before starting the server.
 
 - [Extraction](core/SubAgent/extraction.py) processes searchable PDFs in batches, validates physical page references and quotations, and reviews alignment, accuracy and context. A batch can undergo up to two revisions. File hashes prevent duplicate imports. Use `extract --reprocess` with the PDF path to replace a prior local extraction.
-- [Terminology normalization](core/vocabulary.py) retrieves up to five candidate terms per field and checks equivalence in context. Extraction can extend the vocabulary. Questions use the existing index.
+- [Terminology normalization](core/vocabulary.py) retrieves up to five candidate terms per field and checks equivalence in context. The defect candidates prioritize terms supported by the stated material and symptoms explicitly named in the question. Extraction can extend the vocabulary. Questions use the existing index.
 - [Decision support](core/SubAgent/decision.py) matches material and defect, then ranks cards by component and bridge-type similarity with weights of 0.7 and 0.3. It assesses severity, environment and prerequisites before generating the answer. Recommendations cite public card IDs or page-level evidence from locally added reports.
 - [Storage](core/knowledge.py) commits local cards, evidence and vocabulary changes in SQLite. A pending publication is retried on the next access. The JSON snapshot remains the starting point for new installations.
 

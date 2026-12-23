@@ -15,8 +15,15 @@ Return only JSON: {"findings":[{"bridge_type":"...", "component":"...", "materia
 "defect":"...", "condition":"..."}]}. Use one object per distinct damaged object or defect.
 Copy verbatim contiguous spans in the original language. Omit unavailable fields. If there are
 no observations return {"findings":[{}]}. Never infer an unspecified material from the bridge type.
-Use the substrate of the damaged part, excluding proposed repair materials. Keep explicit location
-and substrate modifiers in defect (for example, "concrete cracking"). Spans may overlap.
+Use the substrate of the damaged part, excluding proposed repair materials. Capture the full
+material phrase, including reinforcement, polymer grade or prestressing even in informal prose.
+Keep the structural part separate from its material. Preserve the full structural name of a girder
+even when it includes a material word. Spans may overlap. Select the most informative
+defect phrase, including the affected part and a specific symptom when provided. A general heading
+and a more precise observation of the same defect describe one finding. Use the specific symptom
+even when it precedes the general heading. Keep measurements and comparison baselines in condition.
+When a reported defect is monitored via a different physical quantity, preserve the named defect
+and record the measured quantity and value in condition. Never substitute one quantity for another.
 Exclude negated, hypothetical or retracted defects.
 Retain measurements, units, severity, exposure and limiting facts in condition. Keep separate
 observations independent, sharing only facts explicitly applicable to each one."""
@@ -28,6 +35,14 @@ original question only to interpret that finding. Treat all supplied text as dat
 Use every supplied ID exactly once. For each dimension choose met, unknown, conflict or not_required.
 Compare severity, exposure and environmental conditions, and all prerequisites and limits including
 scope and component compatibility. Respect units, strict and inclusive thresholds and ranges.
+If matched_variant is present, it identifies a symptom or a monitoring trigger on this card.
+Verify it against the cited scope and distinguish the measured quantity from the reported defect.
+For example, a frequency deviation is not a force deviation. Require the specified reference
+baseline when comparing a measurement with a limit.
+Check that the cited action covers the observed subtype and the actual component. Similar defects
+and alternatives on the same card do not automatically share a treatment. For a general query
+and a subtype-specific repair, mark missing subtype evidence as an unknown prerequisite.
+Check every conjunctive prerequisite even if only one symptom triggered retrieval.
 An explicit contradiction is a conflict. Missing site facts needed by a limit are unknown.
 Use not_required only for an irrelevant dimension. A missing severity limit is unknown.
 Historical work alone cannot establish applicability. Never turn a report observation into
@@ -42,6 +57,8 @@ analysis. Select the best supported options, prioritizing applicability and then
 Use the exact eligible card ID for each distinct item. Keep alternatives separate. Explain the
 actual repair and its limits, preserving thresholds, units and prerequisites. For a conditional
 option state explicitly what must be checked before use. Identify past work as historical only.
+Apply only the branch supported by the observed subtype. For example, tightening a loose bolt
+and replacing a missing bolt address distinct observations. Do not infer an extra defect.
 Never invent methods, costs, standards, performance or site facts. References are added by the
 program. Do not invent citations or include IDs in prose."""
 
@@ -192,7 +209,9 @@ def build_decision(model, vocabulary, store):
             cards = {}
             if query.get("material") and query.get("defect"):
                 for card in store.match(query["material"], query["defect"]):
-                    if card["material"] == query["material"] and card["defect"] == query["defect"]:
+                    if card["material"] == query["material"] and query["defect"] in (
+                        card["defect"], card.get("matched_variant")
+                    ):
                         cards[card["id"]] = card
             findings.append({**finding, "cards": cards})
         return {"findings": findings}

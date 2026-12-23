@@ -34,12 +34,19 @@ def build_publication(model, vocabulary, store):
 
     @traced("normalize_cards")
     def normalize_cards(state):
-        normalized = []
+        normalized, sources = [], []
         for card, source in zip(state["cards"], state["sources"], strict=True):
             fields = {key: card[key] for key in TERMS}
             names = vocabulary.normalize(fields, add=True, context=source["quote"])
+            if source.get("defect_variants"):
+                variants = set()
+                for raw in dict.fromkeys(source["defect_variants"]):
+                    term = vocabulary.normalize({"defect": raw}, add=True, context=source["quote"])
+                    variants.add(term["defect"])
+                source = {**source, "defect_variants": sorted(variants - {names["defect"]})}
+            sources.append(source)
             normalized.append({**card, **names})
-        return {"cards": normalized}
+        return {"cards": normalized, "sources": sources}
 
     @traced("publish")
     def publish(state):

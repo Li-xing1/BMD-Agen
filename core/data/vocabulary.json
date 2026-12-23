@@ -106,12 +106,9 @@
     {
       "field": "component",
       "name": "主缆巡检通道扶手绳及扣板",
-      "aliases": []
-    },
-    {
-      "field": "component",
-      "name": "主缆扶手绳及扣板",
-      "aliases": []
+      "aliases": [
+        "主缆扶手绳及扣板"
+      ]
     },
     {
       "field": "component",
@@ -121,32 +118,16 @@
     {
       "field": "component",
       "name": "伸缩缝装置",
-      "aliases": []
-    },
-    {
-      "field": "component",
-      "name": "伸缩缝装置混凝土",
-      "aliases": []
+      "aliases": [
+        "伸缩缝装置混凝土"
+      ]
     },
     {
       "field": "component",
       "name": "伸缩缝装置锚固区",
-      "aliases": []
-    },
-    {
-      "field": "component",
-      "name": "伸缩缝锚固区",
-      "aliases": []
-    },
-    {
-      "field": "component",
-      "name": "台帽",
-      "aliases": []
-    },
-    {
-      "field": "component",
-      "name": "台身",
-      "aliases": []
+      "aliases": [
+        "伸缩缝锚固区"
+      ]
     },
     {
       "field": "component",
@@ -215,21 +196,13 @@
     {
       "field": "component",
       "name": "支座钢构件",
-      "aliases": []
-    },
-    {
-      "field": "component",
-      "name": "支座钢组件",
-      "aliases": []
+      "aliases": [
+        "支座钢组件"
+      ]
     },
     {
       "field": "component",
       "name": "斜拉索",
-      "aliases": []
-    },
-    {
-      "field": "component",
-      "name": "斜拉索PE护套",
       "aliases": []
     },
     {
@@ -242,7 +215,12 @@
     {
       "field": "component",
       "name": "斜拉索护套",
-      "aliases": []
+      "aliases": [
+        "斜拉索HDPE护套",
+        "斜拉索PE护套",
+        "斜拉索保护套",
+        "斜拉索聚乙烯护套"
+      ]
     },
     {
       "field": "component",
@@ -292,12 +270,16 @@
     {
       "field": "component",
       "name": "桥台台帽",
-      "aliases": []
+      "aliases": [
+        "台帽"
+      ]
     },
     {
       "field": "component",
       "name": "桥台台身",
-      "aliases": []
+      "aliases": [
+        "台身"
+      ]
     },
     {
       "field": "component",
@@ -651,17 +633,18 @@
     {
       "field": "defect",
       "name": "护套刮擦",
-      "aliases": []
+      "aliases": [
+        "护套划伤",
+        "护套刮伤",
+        "护套刮痕"
+      ]
     },
     {
       "field": "defect",
       "name": "护套表面损伤",
-      "aliases": []
-    },
-    {
-      "field": "defect",
-      "name": "护套表面缺损",
-      "aliases": []
+      "aliases": [
+        "护套表面缺损"
+      ]
     },
     {
       "field": "defect",
@@ -771,7 +754,9 @@
     {
       "field": "defect",
       "name": "涂层劣化",
-      "aliases": []
+      "aliases": [
+        "表面涂层劣化"
+      ]
     },
     {
       "field": "defect",
@@ -801,13 +786,18 @@
     {
       "field": "defect",
       "name": "混凝土表观缺损",
-      "aliases": []
+      "aliases": [
+        "混凝土表面缺损",
+        "砼表观缺损"
+      ]
     },
     {
       "field": "defect",
       "name": "混凝土裂缝",
       "aliases": [
-        "混凝土开裂"
+        "混凝土开裂",
+        "砼开裂",
+        "砼裂缝"
       ]
     },
     {
@@ -840,7 +830,9 @@
     {
       "field": "defect",
       "name": "漏焊",
-      "aliases": []
+      "aliases": [
+        "缺焊"
+      ]
     },
     {
       "field": "defect",
@@ -849,13 +841,10 @@
     },
     {
       "field": "defect",
-      "name": "烟熏",
-      "aliases": []
-    },
-    {
-      "field": "defect",
       "name": "烟熏痕迹",
-      "aliases": []
+      "aliases": [
+        "烟熏"
+      ]
     },
     {
       "field": "defect",
@@ -949,18 +938,10 @@
     },
     {
       "field": "defect",
-      "name": "缺焊",
-      "aliases": []
-    },
-    {
-      "field": "defect",
       "name": "网状裂缝",
-      "aliases": []
-    },
-    {
-      "field": "defect",
-      "name": "网裂",
-      "aliases": []
+      "aliases": [
+        "网裂"
+      ]
     },
     {
       "field": "defect",
@@ -995,7 +976,9 @@
     {
       "field": "defect",
       "name": "螺栓松动",
-      "aliases": []
+      "aliases": [
+        "螺栓松了"
+      ]
     },
     {
       "field": "defect",
@@ -1019,11 +1002,6 @@
     },
     {
       "field": "defect",
-      "name": "表面涂层劣化",
-      "aliases": []
-    },
-    {
-      "field": "defect",
       "name": "表面裂缝",
       "aliases": []
     },
@@ -1038,12 +1016,9 @@
     {
       "field": "defect",
       "name": "连接件松脱",
-      "aliases": []
-    },
-    {
-      "field": "defect",
-      "name": "连接构件松弛脱落",
-      "aliases": []
+      "aliases": [
+        "连接构件松弛脱落"
+      ]
     },
     {
       "field": "defect",
@@ -1081,7 +1056,9 @@
     {
       "field": "defect",
       "name": "钢筋锈蚀",
-      "aliases": []
+      "aliases": [
+        "钢筋腐蚀"
+      ]
     },
     {
       "field": "defect",
@@ -1235,7 +1212,9 @@
     {
       "field": "material",
       "name": "PE",
-      "aliases": []
+      "aliases": [
+        "聚乙烯"
+      ]
     },
     {
       "field": "material",
@@ -1275,7 +1254,9 @@
     {
       "field": "material",
       "name": "钢筋混凝土",
-      "aliases": []
+      "aliases": [
+        "钢筋砼"
+      ]
     },
     {
       "field": "material",
@@ -1285,12 +1266,16 @@
     {
       "field": "material",
       "name": "预应力混凝土",
-      "aliases": []
+      "aliases": [
+        "预应力砼"
+      ]
     },
     {
       "field": "material",
       "name": "高密度聚乙烯",
-      "aliases": []
+      "aliases": [
+        "HDPE"
+      ]
     },
     {
       "field": "material",

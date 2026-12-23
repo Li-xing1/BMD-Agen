@@ -1,0 +1,349 @@
+{
+  "S01": {
+    "fields": {
+      "bridge_type": "悬索桥",
+      "component": "锚碇",
+      "material": "混凝土",
+      "defect": "混凝土裂缝"
+    },
+    "facts": {
+      "crack_width": {
+        "value": "0.14",
+        "unit": "mm"
+      }
+    },
+    "G": [
+      "BMD-033",
+      "BMD-031"
+    ],
+    "N": [
+      "BMD-032",
+      "BMD-030"
+    ],
+    "U": []
+  },
+  "S02": {
+    "fields": {
+      "bridge_type": "梁桥",
+      "component": "桥墩",
+      "material": "钢筋混凝土",
+      "defect": "混凝土裂缝"
+    },
+    "facts": {
+      "crack_width": {
+        "value": "0.12",
+        "unit": "mm"
+      }
+    },
+    "G": [
+      "BMD-172",
+      "BMD-174"
+    ],
+    "N": [
+      "BMD-171",
+      "BMD-173"
+    ],
+    "U": []
+  },
+  "S03": {
+    "fields": {
+      "bridge_type": "梁桥",
+      "component": "台身",
+      "material": "钢筋混凝土",
+      "defect": "混凝土裂缝"
+    },
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "mm"
+      }
+    },
+    "G": [
+      "BMD-153",
+      "BMD-152"
+    ],
+    "N": [
+      "BMD-154",
+      "BMD-155"
+    ],
+    "U": []
+  },
+  "S04": {
+    "fields": {
+      "bridge_type": "梁桥",
+      "component": "墩台基础",
+      "material": "混凝土",
+      "defect": "混凝土裂缝"
+    },
+    "facts": {
+      "crack_width": {
+        "value": "0.17",
+        "unit": "mm"
+      }
+    },
+    "G": [
+      "BMD-156"
+    ],
+    "N": [
+      "BMD-157"
+    ],
+    "U": []
+  },
+  "S05": {
+    "fields": {
+      "bridge_type": "悬索桥",
+      "component": "索塔基础",
+      "material": "钢筋混凝土",
+      "defect": "混凝土裂缝"
+    },
+    "facts": {
+      "crack_width": {
+        "value": "0.15",
+        "unit": "mm"
+      }
+    },
+    "G": [
+      "BMD-018"
+    ],
+    "N": [
+      "BMD-019"
+    ],
+    "U": []
+  },
+  "S06": {
+    "fields": {
+      "bridge_type": "连续刚构桥",
+      "component": "主梁箱梁",
+      "material": "预应力混凝土",
+      "defect": "混凝土裂缝"
+    },
+    "facts": {
+      "crack_width": {
+        "value": "0.13",
+        "unit": "mm"
+      }
+    },
+    "G": [
+      "BMD-206"
+    ],
+    "N": [
+      "BMD-205"
+    ],
+    "U": []
+  },
+  "S07": {
+    "fields": {
+      "bridge_type": "斜拉桥",
+      "component": "斜拉索",
+      "material": "钢",
+      "defect": "索力偏差"
+    },
+    "facts": {
+      "frequency_deviation": {
+        "value": "12",
+        "unit": "%"
+      }
+    },
+    "G": [
+      "BMD-047"
+    ],
+    "N": [],
+    "U": []
+  },
+  "S08": {
+    "fields": {
+      "bridge_type": "斜拉桥",
+      "component": "钢箱梁",
+      "material": "钢",
+      "defect": "焊缝开裂"
+    },
+    "facts": {
+      "焊缝开裂": true
+    },
+    "G": [
+      "BMD-100",
+      "BMD-101",
+      "BMD-099"
+    ],
+    "N": [],
+    "U": []
+  },
+  "S09": {
+    "fields": {
+      "bridge_type": "悬索桥",
+      "component": "钢箱梁",
+      "material": "钢",
+      "defect": "焊缝开裂"
+    },
+    "facts": {
+      "焊缝开裂": true
+    },
+    "G": [
+      "BMD-023",
+      "BMD-024"
+    ],
+    "N": [],
+    "U": [
+      "BMD-022"
+    ]
+  },
+  "S10": {
+    "fields": {
+      "bridge_type": "梁桥",
+      "component": "桥墩",
+      "material": "钢筋混凝土",
+      "defect": "泥土堆积"
+    },
+    "facts": {
+      "泥土堆积": true,
+      "桥墩异常变位": false
+    },
+    "G": [
+      "BMD-169"
+    ],
+    "N": [
+      "BMD-168"
+    ],
+    "U": []
+  },
+  "S11": {
+    "fields": {
+      "bridge_type": "连续刚构桥",
+      "component": "混凝土箱梁",
+      "material": "预应力混凝土",
+      "defect": "混凝土表观缺损"
+    },
+    "facts": {},
+    "G": [],
+    "N": [],
+    "U": [
+      "BMD-217"
+    ]
+  },
+  "S12": {
+    "fields": {
+      "bridge_type": "斜拉桥",
+      "component": "钢锚梁",
+      "material": "钢",
+      "defect": "钢构件锈蚀"
+    },
+    "facts": {},
+    "G": [],
+    "N": [],
+    "U": [
+      "BMD-118"
+    ]
+  },
+  "S13": {
+    "fields": {
+      "bridge_type": "斜拉桥",
+      "component": "钢锚梁螺栓",
+      "material": "钢",
+      "defect": "螺栓连接缺陷"
+    },
+    "facts": {},
+    "G": [],
+    "N": [],
+    "U": [
+      "BMD-120"
+    ]
+  },
+  "S14": {
+    "fields": {
+      "bridge_type": "斜拉桥",
+      "component": "斜拉索护套",
+      "material": "PE",
+      "defect": "护套表面损伤"
+    },
+    "facts": {},
+    "G": [],
+    "N": [],
+    "U": [
+      "BMD-056"
+    ]
+  },
+  "S15": {
+    "fields": {
+      "bridge_type": "斜拉桥",
+      "component": "斜拉索锚具",
+      "material": "钢",
+      "defect": "钢构件表面劣化"
+    },
+    "facts": {},
+    "G": [],
+    "N": [],
+    "U": [
+      "BMD-059"
+    ]
+  },
+  "S16": {
+    "fields": {
+      "bridge_type": "悬索桥",
+      "component": "钢箱梁",
+      "material": "钢",
+      "defect": "涂层损伤"
+    },
+    "facts": {},
+    "G": [],
+    "N": [],
+    "U": [
+      "BMD-021"
+    ]
+  },
+  "S17": {
+    "fields": {
+      "bridge_type": "斜拉桥",
+      "component": "钢箱梁螺栓",
+      "material": "钢",
+      "defect": "螺栓连接缺陷"
+    },
+    "facts": {},
+    "G": [],
+    "N": [],
+    "U": [
+      "BMD-116"
+    ]
+  },
+  "S18": {
+    "fields": {
+      "bridge_type": "斜拉桥",
+      "component": "盆式支座螺栓",
+      "material": "钢",
+      "defect": "螺栓锈断"
+    },
+    "facts": {},
+    "G": [],
+    "N": [],
+    "U": [
+      "BMD-074"
+    ]
+  },
+  "S19": {
+    "fields": {
+      "bridge_type": "涵洞",
+      "component": "混凝土构件",
+      "material": "混凝土",
+      "defect": "混凝土表观缺损"
+    },
+    "facts": {},
+    "G": [],
+    "N": [],
+    "U": [
+      "BMD-192"
+    ]
+  },
+  "S20": {
+    "fields": {
+      "bridge_type": "悬索桥",
+      "component": "桥面铺装",
+      "material": "环氧沥青",
+      "defect": "铺装病害"
+    },
+    "facts": {},
+    "G": [],
+    "N": [],
+    "U": [
+      "BMD-008"
+    ]
+  }
+}

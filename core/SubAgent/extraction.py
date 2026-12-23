@@ -21,6 +21,17 @@ SCOPE = """Scope of a repair decision card:
 - Use the report's structural system for bridge_type. Use the component type, its original
   material and the defect term as separate searchable fields. Keep asset IDs, side, location
   and observed extent in condition when relevant. Preserve technically distinct defect types.
+- Name the actual part consistently. Put a redundant material qualifier in material only
+  (a PE stay cable sheath is a stay cable sheath made of PE). Keep structural distinctions
+  such as steel box girder, anchor zone, bearing plate and cable anchorage. Preserve polymer
+  grades, reinforcement and prestressing in material. Never infer a grade from a generic name.
+- Distinguish synonyms from subtypes. Scratching is one type of sheath surface damage.
+  Keep a specific defect when it is the only one stated. If a broader defect is named,
+  list only specific manifestations explicitly covered by this same repair in the cited
+  passage as source.defect_variants. Copy each manifestation verbatim from the quote.
+  Preserve limits and action-specific branches in condition and repair_plan. Never list a
+  co-occurring condition, a necessary co-symptom, a cause or a different component's defect
+  as an independent variant. Omit the list when the evidence is insufficient.
 - Give each independently applicable action its own card. If escalation requires a new fact,
   keep that prerequisite on the escalation card only. Keep alternative triggers for the same
   action together with their original AND/OR logic. Keep the steps of one method together.
@@ -51,7 +62,7 @@ Page 3: Beam bridge, steel girder: remove rust and repaint corroded areas.
 {"cards":[{"bridge_type":"Beam bridge","component":"Girder","material":"Steel",
 "defect":"Corrosion","condition":"No stated limit","repair_plan":"Remove rust and repaint",
 "source":{"page":3,"quote":"remove rust and repaint corroded areas",
-"kind":"report_recommendation"}}]}
+"kind":"report_recommendation","defect_variants":[]}}]}
 Page 6: An inspection found four cracks. No action was proposed.
 {"cards":[]}"""
 
@@ -65,6 +76,8 @@ Check all three dimensions against the evidence, including any omitted in-scope 
    signs, units, limitations, exclusions and alternatives are faithful. No invented rules.
 3. context_consistency: the bridge, component, defect, environment, prerequisites and repair
    belong together. Historical work is distinct from advice. An observation is not a method.
+   Each variant alone must identify a covered symptom for this card, subject to its conditions.
+   Reject repeated material qualifiers, lost subtype restrictions and unsupported variants.
 Check coverage only in pages. Context supplies supporting information. An empty list is
 valid if these pages contain no repair decisions. Missing facts may use placeholders.
 Return only JSON: {"position_alignment":true,"content_accuracy":true,
@@ -91,6 +104,7 @@ class Source(Response):
     page: int = Field(ge=1)
     quote: str
     kind: Literal["report_recommendation", "implemented_case"]
+    defect_variants: list[str] = Field(default_factory=list)
 
 
 class Candidate(Response):
@@ -208,7 +222,9 @@ def validate(state):
             cells = (cell for table in tables for cell in re.split(r"[\t\n]", table))
             if quote not in "".join(text.split()) and not any(quote in "".join(cell.split()) for cell in cells):
                 raise ValueError(f"Card {index}: quote missing on physical page {card.source.page}.")
-        return {"cards": draft.model_dump()["cards"], "issues": []}
+            if any("".join(term.split()) not in quote for term in card.source.defect_variants):
+                raise ValueError(f"Card {index}: every defect variant must appear in the cited quote.")
+        return {"cards": draft.model_dump(exclude_defaults=True)["cards"], "issues": []}
     except ValueError as exc:
         return {"cards": [], "issues": [str(exc)]}
 

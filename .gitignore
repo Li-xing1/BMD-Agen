@@ -15,6 +15,7 @@ core/data/pdf/
 core/logs/
 core/neo4j/
 experiments/
+/evaluation/extraction/
 results/
 tests/
 .pytest_cache/

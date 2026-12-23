@@ -12,12 +12,16 @@
   {
     "id": "BMD-002",
     "bridge_type": "悬索桥",
-    "component": "主缆扶手绳及扣板",
+    "component": "主缆巡检通道扶手绳及扣板",
     "material": "未明确",
-    "defect": "连接构件松弛脱落",
+    "defect": "连接件松脱",
     "condition": "适用于该连接构件松弛脱落；程度阈值未给出。",
     "repair_plan": "主缆巡检通道扶手绳及扣板修复\n尽快修复主缆巡检通道的扶手绳及扣板",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "扶手绳扣板松弛",
+      "扶手绳扣板脱落"
+    ]
   },
   {
     "id": "BMD-003",
@@ -32,12 +36,15 @@
   {
     "id": "BMD-004",
     "bridge_type": "悬索桥",
-    "component": "吊索",
+    "component": "吊索护套",
     "material": "未明确",
     "defect": "防护层破损",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "吊索护套修复\n及时进行处置修复\n按 JTG/T 5122-2021 第5.1.6条执行",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "吊索护套破损"
+    ]
   },
   {
     "id": "BMD-005",
@@ -47,7 +54,11 @@
     "defect": "吊索表面劣化",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "吊索积水锈蚀处置\n及时进行处置修复\n加强观测\n按 JTG/T 5122-2021 第5.1.8条执行",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "积水",
+      "锈蚀"
+    ]
   },
   {
     "id": "BMD-006",
@@ -117,7 +128,16 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "混凝土表观缺损修复\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用混凝土材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n对混凝土表层进行涂料防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-013",
@@ -167,7 +187,10 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "露筋锈蚀混凝土修复\n凿除松散混凝土\n对钢筋锈蚀部位进行除锈、阻锈处理\n采用聚合物砂浆修复破损部位",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "露筋锈蚀"
+    ]
   },
   {
     "id": "BMD-018",
@@ -197,7 +220,10 @@
     "defect": "连接间隙",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "螺栓预紧力专项检测\n进行螺栓预紧力专项检测\n明确防水螺母是否松动\n进行螺栓预紧力专项检测，明确防水螺母是否松动",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "防水螺母与螺母间存在缝隙"
+    ]
   },
   {
     "id": "BMD-021",
@@ -247,7 +273,12 @@
     "defect": "焊缝缺陷",
     "condition": "适用于该焊缝施工缺陷；程度阈值未给出。",
     "repair_plan": "焊缝维修\n维修存在不饱满、气孔或漏焊的焊缝",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "漏焊",
+      "焊缝不饱满",
+      "焊缝气孔"
+    ]
   },
   {
     "id": "BMD-026",
@@ -257,7 +288,12 @@
     "defect": "焊缝缺陷",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "焊缝缺陷维修\n维修存在不饱满、气孔或漏焊的焊缝",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "漏焊",
+      "焊缝不饱满",
+      "焊缝气孔"
+    ]
   },
   {
     "id": "BMD-027",
@@ -267,7 +303,13 @@
     "defect": "钢构件表面劣化",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "钢箱梁内重新涂装\n进行重新涂装处理",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "油渍",
+      "涂层剥落",
+      "火损",
+      "钢箱梁内锈蚀"
+    ]
   },
   {
     "id": "BMD-028",
@@ -277,7 +319,10 @@
     "defect": "钢构件表面劣化",
     "condition": "适用于该钢构件表面劣化；程度阈值未给出。",
     "repair_plan": "部分防腐专项涂装\n定期进行部分防腐专项涂装",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "涂层损伤"
+    ]
   },
   {
     "id": "BMD-029",
@@ -357,7 +402,14 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出。",
     "repair_plan": "混凝土缺损修补及表面防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "混凝土破损",
+      "混凝土锈胀",
+      "蜂窝",
+      "露筋",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-037",
@@ -387,7 +439,10 @@
     "defect": "混凝土裂缝",
     "condition": "适用于伸缩缝装置锚固区裂缝；程度阈值未给出。",
     "repair_plan": "环氧砂浆修复锚固区裂缝\n采用环氧砂浆进行修复",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "锚固区开裂"
+    ]
   },
   {
     "id": "BMD-040",
@@ -407,7 +462,10 @@
     "defect": "索体防护层缺损",
     "condition": "适用于吊索护套破损；程度阈值未给出",
     "repair_plan": "吊索护套破损处置修复\n对吊索护套破损及时进行处置修复，防止进一步损坏\n按 JTG/T 5122-2021 第5.1.6条执行",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "吊索护套破损"
+    ]
   },
   {
     "id": "BMD-042",
@@ -417,7 +475,11 @@
     "defect": "基础冲蚀冲刷",
     "condition": "适用于墩台基础冲蚀、冲刷；原文仅说明必要时采用片石混凝土修补，程度阈值未给出。",
     "repair_plan": "墩台基础片石混凝土修补\n加强观测\n必要时采用片石混凝土进行修补",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "冲刷",
+      "冲蚀"
+    ]
   },
   {
     "id": "BMD-043",
@@ -427,7 +489,14 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出。",
     "repair_plan": "混凝土缺损修补及表面防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "混凝土破损",
+      "混凝土锈胀",
+      "蜂窝",
+      "露筋",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-044",
@@ -442,7 +511,7 @@
   {
     "id": "BMD-045",
     "bridge_type": "斜拉桥",
-    "component": "支座钢组件",
+    "component": "支座钢构件",
     "material": "钢",
     "defect": "钢构件锈蚀",
     "condition": "适用于该病害；程度阈值未给出",
@@ -467,7 +536,10 @@
     "defect": "索力偏差",
     "condition": "实测频率相对基准年偏差超过10%的斜拉索加强监测。",
     "repair_plan": "斜拉索索力偏差监测\n对频率偏差超过10%的斜拉索加强监测\n加强斜拉索监测",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "频率偏差"
+    ]
   },
   {
     "id": "BMD-048",
@@ -477,7 +549,11 @@
     "defect": "钢构件表面劣化",
     "condition": "适用于该病害；程度阈值未给出。",
     "repair_plan": "斜拉索防腐专项涂装\n逐年按批次进行防腐专项涂装",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "涂层劣化",
+      "钢构件锈蚀"
+    ]
   },
   {
     "id": "BMD-049",
@@ -492,12 +568,18 @@
   {
     "id": "BMD-050",
     "bridge_type": "斜拉桥",
-    "component": "斜拉索PE护套",
+    "component": "斜拉索护套",
     "material": "高密度聚乙烯",
-    "defect": "护套表面缺损",
+    "defect": "护套表面损伤",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "斜拉索PE护套修补\n对斜拉索PE护套出现的刮痕、开裂进行修补",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "刮擦",
+      "刮痕",
+      "护套刮擦",
+      "裂纹"
+    ]
   },
   {
     "id": "BMD-051",
@@ -507,7 +589,10 @@
     "defect": "密封圈渗水",
     "condition": "发生渗水的密封圈",
     "repair_plan": "斜拉索密封圈更换\n密封圈渗水后及时更换",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "渗水"
+    ]
   },
   {
     "id": "BMD-052",
@@ -517,7 +602,10 @@
     "defect": "密封圈渗水",
     "condition": "发生渗水的密封圈",
     "repair_plan": "斜拉索密封圈更换\n密封圈渗水后及时更换",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "渗水"
+    ]
   },
   {
     "id": "BMD-053",
@@ -527,7 +615,10 @@
     "defect": "密封圈渗水",
     "condition": "发生渗水的密封圈",
     "repair_plan": "斜拉索密封圈更换\n密封圈渗水后及时更换",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "渗水"
+    ]
   },
   {
     "id": "BMD-054",
@@ -537,7 +628,10 @@
     "defect": "密封圈老化开裂",
     "condition": "老化开裂的密封圈",
     "repair_plan": "斜拉索密封圈修补\n修补出现老化开裂的斜拉索橡胶密封圈",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "老化开裂"
+    ]
   },
   {
     "id": "BMD-055",
@@ -547,7 +641,10 @@
     "defect": "密封圈老化开裂",
     "condition": "老化开裂的密封圈",
     "repair_plan": "斜拉索密封圈修补\n修补出现老化开裂的斜拉索橡胶密封圈",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "老化开裂"
+    ]
   },
   {
     "id": "BMD-056",
@@ -557,7 +654,12 @@
     "defect": "护套表面损伤",
     "condition": "适用于斜拉索护套刮擦；程度阈值未给出。",
     "repair_plan": "斜拉索护套损伤处置修复\n及时进行处置修复\n按 JTG/T 5122-2021 第5.1.6条执行",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "刮擦",
+      "刮痕",
+      "护套刮擦"
+    ]
   },
   {
     "id": "BMD-057",
@@ -587,7 +689,13 @@
     "defect": "钢构件表面劣化",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "锚具钢构件锈蚀及涂层缺陷处治\n对锈蚀、涂层缺陷区域进行处治",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "涂层劣化",
+      "涂层损伤",
+      "涂层缺陷",
+      "钢构件锈蚀"
+    ]
   },
   {
     "id": "BMD-060",
@@ -597,7 +705,12 @@
     "defect": "锚固端渗漏及锈蚀",
     "condition": "适用于斜拉索锚固端漏油、积水、锈蚀；程度阈值未给出。",
     "repair_plan": "斜拉索锚固端处置修复\n及时进行处置修复\n加强对拉索下锚头渗水渗油现象的观测\n按 JTG/T 5122-2021 第5.1.8条执行",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "漏油",
+      "积水",
+      "锈蚀"
+    ]
   },
   {
     "id": "BMD-061",
@@ -617,7 +730,10 @@
     "defect": "密封材料劣化",
     "condition": "适用于斜拉索防雨罩密封胶老化开裂；程度阈值未给出。",
     "repair_plan": "防雨罩密封胶处置修复\n及时进行处置修复\n按 JTG/T 5122-2021 第5.1.6条执行",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "密封胶老化开裂"
+    ]
   },
   {
     "id": "BMD-063",
@@ -637,7 +753,16 @@
     "defect": "混凝土表观缺损",
     "condition": "存在该病害；程度阈值未给出。",
     "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-065",
@@ -647,7 +772,16 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于桥墩混凝土表观缺损；程度阈值未给出",
     "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-066",
@@ -697,7 +831,11 @@
     "defect": "钢构件表面劣化",
     "condition": "适用于该病害；程度阈值未给出。",
     "repair_plan": "检修设施防腐专项涂装\n逐年按批次进行防腐专项涂装",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "涂层劣化",
+      "钢构件锈蚀"
+    ]
   },
   {
     "id": "BMD-071",
@@ -707,7 +845,11 @@
     "defect": "附属设施缺失破损",
     "condition": "存在泄水装置缺失或破损；程度阈值未给出",
     "repair_plan": "泄水装置维修或更换\n对缺失或破损的泄水装置进行维修\n必要时进行更换",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "破损",
+      "缺失"
+    ]
   },
   {
     "id": "BMD-072",
@@ -717,7 +859,16 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出。",
     "repair_plan": "混凝土缺损修复及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复材料进行修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸或环氧树脂）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-073",
@@ -727,7 +878,11 @@
     "defect": "附属设施缺失破损",
     "condition": "存在照明装置缺失或破损；程度阈值未给出",
     "repair_plan": "照明装置维修或更换\n对缺失或破损的照明装置进行维修\n必要时进行更换",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "破损",
+      "缺失"
+    ]
   },
   {
     "id": "BMD-074",
@@ -777,7 +932,16 @@
     "defect": "混凝土表观缺损",
     "condition": "存在该病害；程度阈值未给出。",
     "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-079",
@@ -787,7 +951,16 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于索塔混凝土表观缺损；程度阈值未给出",
     "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-080",
@@ -797,7 +970,16 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于索塔破损、空洞、蜂窝或麻面等混凝土表观缺损；程度阈值未给出",
     "repair_plan": "索塔混凝土缺损修补\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹材料修复缺损（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂等涂料保护混凝土表面（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-081",
@@ -807,7 +989,10 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于索塔露筋锈蚀；程度阈值未给出",
     "repair_plan": "索塔露筋锈蚀聚合物砂浆修复\n凿除露筋锈蚀部位的松散混凝土\n对钢筋锈蚀部位进行除锈、阻锈处理\n采用聚合物砂浆修复破损部位",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "露筋锈蚀"
+    ]
   },
   {
     "id": "BMD-082",
@@ -817,7 +1002,16 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "索塔混凝土表观缺损修复\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复混凝土缺损（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n对混凝土表层进行涂料防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-083",
@@ -827,7 +1021,14 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出。",
     "repair_plan": "混凝土缺损修补及表面防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "混凝土破损",
+      "混凝土锈胀",
+      "蜂窝",
+      "露筋",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-084",
@@ -1017,7 +1218,12 @@
     "defect": "焊缝缺陷",
     "condition": "存在该病害；程度阈值未给出。",
     "repair_plan": "焊缝维修\n适时开展焊缝维修",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "漏焊",
+      "焊缝不饱满",
+      "焊缝气孔"
+    ]
   },
   {
     "id": "BMD-103",
@@ -1027,7 +1233,12 @@
     "defect": "焊缝缺陷",
     "condition": "适用于该焊缝施工缺陷；程度阈值未给出。",
     "repair_plan": "焊缝维修\n维修存在不饱满、气孔或漏焊的焊缝",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "漏焊",
+      "焊缝不饱满",
+      "焊缝气孔"
+    ]
   },
   {
     "id": "BMD-104",
@@ -1037,7 +1248,12 @@
     "defect": "焊缝缺陷",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "钢箱梁焊缝维修\n适时开展焊缝维修\n后期加强监测\n加强监测",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "漏焊",
+      "焊缝不饱满",
+      "焊缝气孔"
+    ]
   },
   {
     "id": "BMD-105",
@@ -1057,7 +1273,15 @@
     "defect": "钢构件表面劣化",
     "condition": "存在该病害；程度阈值未给出。",
     "repair_plan": "钢构件除锈除污及重新涂装\n开展除锈、除污工作\n对病害部位的钢构件表面重新涂装",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "污染",
+      "涂层劣化",
+      "烟熏痕迹",
+      "焦斑",
+      "钢构件锈蚀",
+      "霉斑"
+    ]
   },
   {
     "id": "BMD-107",
@@ -1067,7 +1291,15 @@
     "defect": "钢构件表面劣化",
     "condition": "适用于该病害；程度阈值未给出。",
     "repair_plan": "钢构件除锈除污及重新涂装\n对病害部位开展除锈、除污工作\n对病害部位的钢构件表面重新涂装\n涂层受损的钢箱梁、拉索等构件应定期局部防腐涂装",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "污染",
+      "涂层劣化",
+      "烟熏痕迹",
+      "焦斑",
+      "钢构件锈蚀",
+      "霉斑"
+    ]
   },
   {
     "id": "BMD-108",
@@ -1077,7 +1309,11 @@
     "defect": "钢构件表面劣化",
     "condition": "适用于该病害；程度阈值未给出。",
     "repair_plan": "钢箱梁防腐专项涂装\n逐年按批次进行防腐专项涂装",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "涂层劣化",
+      "钢构件锈蚀"
+    ]
   },
   {
     "id": "BMD-109",
@@ -1087,7 +1323,10 @@
     "defect": "钢构件表面劣化",
     "condition": "适用于该钢构件表面劣化；程度阈值未给出。",
     "repair_plan": "部分防腐专项涂装\n定期进行部分防腐专项涂装",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "涂层损伤"
+    ]
   },
   {
     "id": "BMD-110",
@@ -1097,7 +1336,11 @@
     "defect": "钢构件表面劣化",
     "condition": "适用于钢箱梁涂层劣化、锈蚀；程度阈值未给出",
     "repair_plan": "部分防腐专项涂装\n每年进行部分防腐专项涂装",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "涂层劣化",
+      "钢构件锈蚀"
+    ]
   },
   {
     "id": "BMD-111",
@@ -1107,7 +1350,15 @@
     "defect": "钢构件表面劣化",
     "condition": "适用于钢箱梁钢构件表面劣化；程度阈值未给出",
     "repair_plan": "钢构件除锈除污及重新涂装\n开展除锈、除污工作\n对病害部位的钢构件表面重新涂装",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "污染",
+      "涂层劣化",
+      "烟熏痕迹",
+      "焦斑",
+      "钢构件锈蚀",
+      "霉斑"
+    ]
   },
   {
     "id": "BMD-112",
@@ -1117,7 +1368,11 @@
     "defect": "钢构件表面劣化",
     "condition": "适用于钢箱梁锈蚀或涂层劣化；程度阈值未给出",
     "repair_plan": "钢箱梁重新涂装\n对钢箱梁内锈蚀、涂层劣化部位进行重新涂装处理\n每年进行部分防腐专项涂装",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "涂层劣化",
+      "钢构件锈蚀"
+    ]
   },
   {
     "id": "BMD-113",
@@ -1147,7 +1402,16 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于钢箱梁局部混凝土破损；程度阈值未给出",
     "repair_plan": "局部混凝土缺损修补及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹材料修复缺损（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂等涂料保护混凝土表面（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-116",
@@ -1157,17 +1421,25 @@
     "defect": "螺栓连接缺陷",
     "condition": "适用于钢箱梁螺栓松动或缺失；程度阈值未给出",
     "repair_plan": "螺栓紧固及增补\n对螺栓松动部位及时紧固\n对螺栓缺失部位进行螺栓增补",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "螺栓松动",
+      "螺栓缺失"
+    ]
   },
   {
     "id": "BMD-117",
     "bridge_type": "斜拉桥",
-    "component": "钢箱梁连接件",
+    "component": "钢箱梁螺栓",
     "material": "钢",
     "defect": "螺栓连接缺陷",
     "condition": "适用于该病害；程度阈值未给出。",
     "repair_plan": "螺栓紧固及增补\n对螺栓松动部位及时紧固\n对螺栓缺失部位进行螺栓增补",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "螺栓松动",
+      "螺栓缺失"
+    ]
   },
   {
     "id": "BMD-118",
@@ -1187,7 +1459,11 @@
     "defect": "螺栓缺失及松动",
     "condition": "存在该病害；程度阈值未给出。",
     "repair_plan": "钢锚梁螺栓修补\n修补索塔内钢锚梁螺栓松动或缺失的位置",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "螺栓松动",
+      "螺栓缺失"
+    ]
   },
   {
     "id": "BMD-120",
@@ -1197,7 +1473,11 @@
     "defect": "螺栓连接缺陷",
     "condition": "适用于索塔内钢锚梁螺栓缺失、松动部位；程度阈值未给出",
     "repair_plan": "钢锚梁螺栓修补\n对缺失、松动部位进行修补",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "螺栓松动",
+      "螺栓缺失"
+    ]
   },
   {
     "id": "BMD-121",
@@ -1207,7 +1487,10 @@
     "defect": "防水缺陷",
     "condition": "适用于防水帽漏油；程度阈值未给出",
     "repair_plan": "防水帽漏油处置修复\n对防水帽漏油及时进行处置修复，防止进一步损坏\n按 JTG/T 5122-2021 第5.1.6条执行",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "防水帽漏油"
+    ]
   },
   {
     "id": "BMD-122",
@@ -1232,27 +1515,35 @@
   {
     "id": "BMD-124",
     "bridge_type": "未明确",
-    "component": "伸缩缝锚固区",
+    "component": "伸缩缝装置锚固区",
     "material": "混凝土",
     "defect": "混凝土裂缝",
     "condition": "适用于伸缩缝锚固区混凝土开裂；程度阈值未给出。",
     "repair_plan": "伸缩缝锚固区混凝土修复\n对伸缩缝装置锚固区混凝土开裂进行修复",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "锚固区开裂",
+      "锚固区混凝土开裂"
+    ]
   },
   {
     "id": "BMD-125",
     "bridge_type": "未明确",
     "component": "墩台基础",
     "material": "未明确",
-    "defect": "冲蚀冲刷",
+    "defect": "基础冲蚀冲刷",
     "condition": "适用于墩台基础冲蚀或冲刷；程度阈值未给出",
     "repair_plan": "片石混凝土冲刷修补\n加强对墩台基础冲蚀、冲刷部位的观测\n必要时采用片石混凝土进行修补",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "冲刷",
+      "冲蚀"
+    ]
   },
   {
     "id": "BMD-126",
     "bridge_type": "未明确",
-    "component": "支座",
+    "component": "支座钢构件",
     "material": "钢",
     "defect": "钢构件锈蚀",
     "condition": "适用于该病害；程度阈值未给出。",
@@ -1287,7 +1578,16 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该混凝土表观缺损；程度阈值未给出。",
     "repair_plan": "混凝土缺损修复及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层进行涂料防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-130",
@@ -1337,7 +1637,16 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于混凝土箱梁破损、空洞、孔洞、蜂窝或麻面等表观缺损；程度阈值未给出",
     "repair_plan": "混凝土缺损修补及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹材料修复缺损（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂等涂料保护混凝土表面（可选：丙烯酸涂料或环氧树脂涂料）\n加强混凝土箱梁内修补裂缝封闭后的观测",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-135",
@@ -1347,7 +1656,10 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于混凝土箱梁露筋锈蚀；程度阈值未给出",
     "repair_plan": "箱梁露筋锈蚀聚合物砂浆修复\n凿除露筋锈蚀部位的松散混凝土\n对钢筋锈蚀部位进行除锈、阻锈处理\n采用聚合物砂浆修复破损部位",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "露筋锈蚀"
+    ]
   },
   {
     "id": "BMD-136",
@@ -1377,7 +1689,11 @@
     "defect": "螺栓连接缺陷",
     "condition": "适用于该螺栓连接缺陷；程度阈值未给出。",
     "repair_plan": "螺栓紧固及增补\n对螺栓松动的部位及时紧固\n对缺失部位进行螺栓增补",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "螺栓松动",
+      "螺栓缺失"
+    ]
   },
   {
     "id": "BMD-139",
@@ -1407,7 +1723,10 @@
     "defect": "混凝土裂缝",
     "condition": "适用于锥坡开裂；程度阈值未给出。表面封闭修补与注浆封闭修补两种表述并存，处治方法存在差异，需复核",
     "repair_plan": "锥坡裂缝注浆封闭修补\n加强对锥坡开裂部位的观测\n必要时采用修补剂进行注浆封闭修补",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "锥坡开裂"
+    ]
   },
   {
     "id": "BMD-142",
@@ -1417,7 +1736,10 @@
     "defect": "混凝土裂缝",
     "condition": "适用于锥坡开裂；程度阈值未给出。表面封闭修补与注浆封闭修补两种表述并存，处治方法存在差异，需复核",
     "repair_plan": "锥坡裂缝表面封闭修补\n加强对锥坡开裂部位的观测\n必要时采用修补剂进行表面封闭修补",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "锥坡开裂"
+    ]
   },
   {
     "id": "BMD-143",
@@ -1457,7 +1779,11 @@
     "defect": "混凝土裂缝",
     "condition": "适用于伸缩缝装置锚固区混凝土开裂；程度阈值未给出。",
     "repair_plan": "伸缩缝锚固区混凝土裂缝修复\n修复伸缩缝装置锚固区混凝土开裂",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "锚固区开裂",
+      "锚固区混凝土开裂"
+    ]
   },
   {
     "id": "BMD-147",
@@ -1467,12 +1793,15 @@
     "defect": "混凝土裂缝",
     "condition": "适用于该病害；程度阈值未给出。",
     "repair_plan": "环氧砂浆涂抹修复\n采用环氧砂浆进行涂抹修复\n加强观测",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "锚固区开裂"
+    ]
   },
   {
     "id": "BMD-148",
     "bridge_type": "梁桥",
-    "component": "台帽",
+    "component": "桥台台帽",
     "material": "钢筋混凝土",
     "defect": "混凝土裂缝",
     "condition": "适用于裂缝宽度大于或等于0.15mm的台帽裂缝。",
@@ -1482,7 +1811,7 @@
   {
     "id": "BMD-149",
     "bridge_type": "梁桥",
-    "component": "台帽",
+    "component": "桥台台帽",
     "material": "钢筋混凝土",
     "defect": "混凝土裂缝",
     "condition": "适用于裂缝宽度大于等于0.15mm。",
@@ -1492,7 +1821,7 @@
   {
     "id": "BMD-150",
     "bridge_type": "梁桥",
-    "component": "台帽",
+    "component": "桥台台帽",
     "material": "钢筋混凝土",
     "defect": "混凝土裂缝",
     "condition": "适用于裂缝宽度小于0.15mm。",
@@ -1502,7 +1831,7 @@
   {
     "id": "BMD-151",
     "bridge_type": "梁桥",
-    "component": "台帽",
+    "component": "桥台台帽",
     "material": "钢筋混凝土",
     "defect": "混凝土裂缝",
     "condition": "适用于裂缝宽度小于0.15mm的台帽裂缝。",
@@ -1512,7 +1841,7 @@
   {
     "id": "BMD-152",
     "bridge_type": "梁桥",
-    "component": "台身",
+    "component": "桥台台身",
     "material": "钢筋混凝土",
     "defect": "混凝土裂缝",
     "condition": "适用于裂缝宽度大于或等于0.15mm的台身裂缝。",
@@ -1522,7 +1851,7 @@
   {
     "id": "BMD-153",
     "bridge_type": "梁桥",
-    "component": "台身",
+    "component": "桥台台身",
     "material": "钢筋混凝土",
     "defect": "混凝土裂缝",
     "condition": "适用于裂缝宽度大于等于0.15mm。",
@@ -1532,7 +1861,7 @@
   {
     "id": "BMD-154",
     "bridge_type": "梁桥",
-    "component": "台身",
+    "component": "桥台台身",
     "material": "钢筋混凝土",
     "defect": "混凝土裂缝",
     "condition": "适用于裂缝宽度小于0.15mm。",
@@ -1542,7 +1871,7 @@
   {
     "id": "BMD-155",
     "bridge_type": "梁桥",
-    "component": "台身",
+    "component": "桥台台身",
     "material": "钢筋混凝土",
     "defect": "混凝土裂缝",
     "condition": "适用于裂缝宽度小于0.15mm的台身裂缝。",
@@ -1637,7 +1966,14 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "混凝土表观缺损修补及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用环氧树脂小石子混凝土或膨胀水泥混凝土涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂涂料进行表层防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "混凝土破损",
+      "混凝土锈胀",
+      "蜂窝",
+      "露筋",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-165",
@@ -1667,7 +2003,10 @@
     "defect": "混凝土裂缝",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "墩柱裂缝修复或防腐涂装\n对墩柱网状裂缝采用环氧砂浆进行涂抹修复或防腐专项涂装（可选：采用环氧砂浆进行涂抹修复或防腐专项涂装）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "网状裂缝"
+    ]
   },
   {
     "id": "BMD-168",
@@ -1697,7 +2036,14 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "混凝土表观缺损修补及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用环氧树脂小石子混凝土或膨胀水泥混凝土涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂涂料进行表层防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "混凝土破损",
+      "混凝土锈胀",
+      "蜂窝",
+      "露筋",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-171",
@@ -1827,7 +2173,14 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "混凝土表观缺损修补及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用环氧树脂小石子混凝土或膨胀水泥混凝土涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂涂料进行表层防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "混凝土破损",
+      "混凝土锈胀",
+      "蜂窝",
+      "露筋",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-184",
@@ -1837,7 +2190,16 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于箱梁钢筋锈胀、破损、露筋锈蚀、空洞、孔洞、蜂窝、麻面部位；程度阈值未给出",
     "repair_plan": "混凝土缺损修复与表面防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修复材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n对混凝土表层进行涂料防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-185",
@@ -1864,7 +2226,7 @@
     "bridge_type": "梁桥",
     "component": "预应力混凝土箱梁",
     "material": "预应力混凝土",
-    "defect": "表面涂层劣化",
+    "defect": "涂层劣化",
     "condition": "适用于箱梁出现锈蚀或涂层劣化部位；程度阈值未给出",
     "repair_plan": "箱梁涂层修补或更换\n对箱梁出现锈蚀部位涂层进行修补或更换",
     "kind": "report_recommendation"
@@ -1917,7 +2279,11 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于蜂窝、麻面部位；程度阈值未给出",
     "repair_plan": "蜂窝麻面修补\n对蜂窝、麻面部位进行修补\n恢复混凝土对钢筋的防护功能",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "蜂窝",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-193",
@@ -1957,7 +2323,10 @@
     "defect": "铰缝缺损",
     "condition": "适用于铰缝未勾缝表面；程度阈值未给出",
     "repair_plan": "铰缝高强水泥砂浆维修\n清理铰缝未勾缝表面\n采用高强水泥砂浆进行维修处理",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "未勾缝"
+    ]
   },
   {
     "id": "BMD-197",
@@ -1967,7 +2336,11 @@
     "defect": "混凝土裂缝",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "伸缩缝锚固区裂缝环氧砂浆修复\n采用环氧砂浆对伸缩缝装置锚固区混凝土开裂部位进行涂抹修复",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "锚固区开裂",
+      "锚固区混凝土开裂"
+    ]
   },
   {
     "id": "BMD-198",
@@ -1977,7 +2350,10 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "护栏栏杆混凝土刮擦修复\n对护栏栏杆处混凝土刮擦部位进行修复处理",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "刮擦"
+    ]
   },
   {
     "id": "BMD-199",
@@ -1987,7 +2363,10 @@
     "defect": "焊缝缺陷",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "钢箱梁焊缝补焊\n对钢箱梁内部缺焊、漏焊部位补焊",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "漏焊"
+    ]
   },
   {
     "id": "BMD-200",
@@ -1997,7 +2376,12 @@
     "defect": "钢构件表面劣化",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "钢箱梁内部除锈涂装\n清理钢箱梁内部的脏污、锈迹\n对锈蚀处进行除锈\n重新涂装防锈漆",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "脏污",
+      "锈蚀",
+      "锈迹"
+    ]
   },
   {
     "id": "BMD-201",
@@ -2007,7 +2391,12 @@
     "defect": "钢构件表面劣化",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "钢箱梁表面涂装处理\n对钢箱梁涂层剥落、火损、油渍等部位进行涂装处理",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "油渍",
+      "涂层剥落",
+      "火损"
+    ]
   },
   {
     "id": "BMD-202",
@@ -2017,7 +2406,10 @@
     "defect": "钢构件表面劣化",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "钢箱梁部分防腐专项涂装\n定期进行部分防腐专项涂装",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "涂层劣化"
+    ]
   },
   {
     "id": "BMD-203",
@@ -2027,7 +2419,11 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于盖板露筋、锈蚀部位；程度阈值未给出",
     "repair_plan": "盖板露筋锈蚀修复\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用专用修补砂浆予以修复",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "露筋",
+      "露筋锈蚀"
+    ]
   },
   {
     "id": "BMD-204",
@@ -2037,7 +2433,16 @@
     "defect": "混凝土表观缺损",
     "condition": "存在混凝土表观缺损；程度阈值未给出",
     "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-205",
@@ -2067,12 +2472,16 @@
     "defect": "混凝土裂缝",
     "condition": "存在伸缩缝装置锚固区混凝土开裂；程度阈值未给出",
     "repair_plan": "伸缩缝锚固区混凝土开裂修复\n对伸缩缝装置锚固区混凝土开裂进行修复",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "锚固区开裂",
+      "锚固区混凝土开裂"
+    ]
   },
   {
     "id": "BMD-208",
     "bridge_type": "连续刚构桥",
-    "component": "伸缩缝锚固区",
+    "component": "伸缩缝装置锚固区",
     "material": "混凝土",
     "defect": "混凝土裂缝",
     "condition": "适用于该病害；程度阈值未给出",
@@ -2082,7 +2491,7 @@
   {
     "id": "BMD-209",
     "bridge_type": "连续刚构桥",
-    "component": "支座",
+    "component": "支座钢构件",
     "material": "钢",
     "defect": "钢构件锈蚀",
     "condition": "存在钢构件锈蚀；程度阈值未给出",
@@ -2097,7 +2506,16 @@
     "defect": "混凝土表观缺损",
     "condition": "存在混凝土表观缺损；程度阈值未给出",
     "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-211",
@@ -2107,7 +2525,16 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "混凝土缺损凿除修补及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-212",
@@ -2137,7 +2564,16 @@
     "defect": "混凝土表观缺损",
     "condition": "存在混凝土表观缺损；程度阈值未给出",
     "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-215",
@@ -2167,7 +2603,16 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "混凝土缺损凿除修补及表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-218",
@@ -2197,7 +2642,15 @@
     "defect": "钢构件表面劣化",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "钢箱梁表面除锈除污及涂装\n开展病害部位除锈、除污工作\n对病害部位的钢构件表面重新涂装",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "污染",
+      "涂层劣化",
+      "烟熏痕迹",
+      "焦斑",
+      "钢构件锈蚀",
+      "霉斑"
+    ]
   },
   {
     "id": "BMD-221",
@@ -2227,7 +2680,16 @@
     "defect": "混凝土表观缺损",
     "condition": "存在钢筋锈胀、破损、露筋锈蚀、空洞、孔洞、蜂窝或麻面等混凝土表观缺损；程度阈值未给出。",
     "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用防护涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-224",
@@ -2262,12 +2724,16 @@
   {
     "id": "BMD-227",
     "bridge_type": "连续梁桥",
-    "component": "伸缩缝锚固区",
+    "component": "伸缩缝装置锚固区",
     "material": "混凝土",
     "defect": "混凝土裂缝",
     "condition": "存在伸缩缝装置锚固区混凝土开裂；程度阈值未给出。",
     "repair_plan": "伸缩缝锚固区混凝土裂缝修复\n对伸缩缝装置锚固区混凝土开裂进行修复",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "锚固区开裂",
+      "锚固区混凝土开裂"
+    ]
   },
   {
     "id": "BMD-228",
@@ -2287,7 +2753,16 @@
     "defect": "混凝土表观缺损",
     "condition": "存在钢筋锈胀或露筋锈蚀等混凝土表观缺损；程度阈值未给出。",
     "repair_plan": "混凝土缺损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n采用修补材料涂抹修复（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n混凝土表层采用防护涂料进行防护（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "孔洞",
+      "混凝土破损",
+      "空洞",
+      "蜂窝",
+      "钢筋锈胀",
+      "露筋锈蚀",
+      "麻面"
+    ]
   },
   {
     "id": "BMD-230",
@@ -2327,7 +2802,10 @@
     "defect": "护坡破损",
     "condition": "适用于护坡破损；严重程度阈值未给出",
     "repair_plan": "护坡病害观测\n加强观测开裂位置后续发展情况",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "护坡开裂"
+    ]
   },
   {
     "id": "BMD-234",
@@ -2357,7 +2835,10 @@
     "defect": "钢构件锈蚀",
     "condition": "适用于支座钢垫板锈蚀；程度阈值未给出",
     "repair_plan": "钢垫板除锈防锈\n除去表面的锈层\n做好防锈处理",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "支座钢垫板锈蚀"
+    ]
   },
   {
     "id": "BMD-237",
@@ -2367,7 +2848,10 @@
     "defect": "铰缝渗水",
     "condition": "适用于车行道板梁铰缝通长渗水且桥面出现纵向裂缝；长度阈值未给出",
     "repair_plan": "横向联系维修\n满足条件后及时维修相应位置的横向联系\n加强对板梁铰缝渗水的巡查",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "铰缝通长渗水"
+    ]
   },
   {
     "id": "BMD-238",
@@ -2392,7 +2876,7 @@
   {
     "id": "BMD-240",
     "bridge_type": "预应力混凝土箱梁桥",
-    "component": "伸缩缝装置混凝土",
+    "component": "伸缩缝装置",
     "material": "混凝土",
     "defect": "混凝土裂缝",
     "condition": "适用于伸缩缝装置混凝土开裂；原文未给程度阈值",
@@ -2417,7 +2901,11 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "墩身混凝土破损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹材料修复缺损（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂等涂料保护混凝土表面（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "混凝土破损",
+      "钢筋锈胀"
+    ]
   },
   {
     "id": "BMD-243",
@@ -2427,7 +2915,11 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "混凝土破损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹材料修复缺损（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂等涂料保护混凝土表面（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "混凝土破损",
+      "钢筋锈胀"
+    ]
   },
   {
     "id": "BMD-244",
@@ -2437,6 +2929,10 @@
     "defect": "混凝土表观缺损",
     "condition": "适用于该病害；程度阈值未给出",
     "repair_plan": "盖梁混凝土破损修补与表层防护\n凿除表层混凝土\n涂刷渗透性阻锈剂\n涂抹材料修复缺损（可选：环氧树脂小石子混凝土或膨胀水泥混凝土）\n采用丙烯酸或环氧树脂等涂料保护混凝土表面（可选：丙烯酸涂料或环氧树脂涂料）",
-    "kind": "report_recommendation"
+    "kind": "report_recommendation",
+    "defect_variants": [
+      "混凝土破损",
+      "钢筋锈胀"
+    ]
   }
 ]
