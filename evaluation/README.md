@@ -2,16 +2,16 @@
 
 ## Knowledge extraction results
 
-We ran the final prompts three times on the 52 passages used for prompt refinement. Each repetition covered 50 reference branches and 10 routine-upkeep passages. Initial and validated extraction matched the same branches and yielded identical scores, so the table shows one set of results per repetition.
+We ran version 7 of the extraction prompts three times independently on the same 52 passages used for prompt refinement. Each repetition used `gpt-6.2-sol` and covered 50 reference branches and 10 routine-upkeep passages. Scores refer to the final cards after validation and review.
 
 | Repetition | TP | FP | FN | Precision | Recall | F1 | Valid outputs | Upkeep false extractions |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | 50 | 0 | 0 | 100.00% | 100.00% | 100.00% | 52/52 | 0/10 |
-| 2 | 44 | 6 | 6 | 88.00% | 88.00% | 88.00% | 52/52 | 0/10 |
-| 3 | 49 | 1 | 1 | 98.00% | 98.00% | 98.00% | 52/52 | 0/10 |
-| Overall | 143 | 7 | 7 | 95.33% | 95.33% | 95.33% | 156/156 | 0/30 |
+| 1 | 49 | 1 | 1 | 98.00% | 98.00% | 98.00% | 52/52 | 0/10 |
+| 2 | 49 | 1 | 1 | 98.00% | 98.00% | 98.00% | 52/52 | 0/10 |
+| 3 | 50 | 0 | 0 | 100.00% | 100.00% | 100.00% | 52/52 | 0/10 |
+| Overall | 148 | 2 | 2 | 98.67% | 98.67% | 98.67% | 156/156 | 0/30 |
 
-Both configurations achieved a mean F1 of **95.33%** with a sample standard deviation of 6.43 percentage points. Of the 50 reference branches, 44 matched completely in all three repetitions. Review led to revisions of seven passage outputs. All seven false negatives were partial matches.
+The overall row reports total counts and mean percentages. Mean F1 was **98.67%** with a sample standard deviation of 1.15 percentage points. Of the 50 reference branches, 49 matched completely in all three repetitions. The evaluator rated one branch as a partial match twice and a complete match once.
 
 ## Question interpretation and decision card matching
 

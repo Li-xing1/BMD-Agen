@@ -16,7 +16,7 @@ Across 95 cards, the optional `defect_variants` lists record 306 links to specif
 
 ## Evaluation
 
-The [knowledge extraction results](evaluation/README.md#knowledge-extraction-results) cover three repetitions on 52 passages. Initial and validated extraction each matched 143 of 150 reference branch instances, with a mean F1 of 95.33%.
+The [version 7 extraction results](evaluation/README.md#knowledge-extraction-results) cover three independent repetitions on 52 passages. The validated cards fully matched 148 of 150 reference branch instances, with a mean F1 of 98.67%.
 
 The [evaluation guide](evaluation/README.md) describes the decision card matching benchmark, its reference data and the scoring rules. Run `python evaluation/score.py` from the repository root with Python 3.11 to recompute the metrics offline using the standard library.
 
