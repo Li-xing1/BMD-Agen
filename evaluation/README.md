@@ -17,6 +17,8 @@ The overall row reports total counts and mean percentages. Mean F1 was **98.67%*
 
 Run `python evaluation/score.py` from the repository root with Python 3.11. The script uses the standard library and the released files. It recomputes the aggregate scores from the predictions, ranked candidates and condition judgments. It also checks for missing runs and verifies the per-run labels.
 
+All card IDs in the references, recorded runs and answers refer to the [244-card graph used for evaluation](https://github.com/Li-xing1/BMD-Agen/blob/4d58f96a85bcf46cad1f083fb7ff9ba2a6b1726e/core/data/decision_graph.json).
+
 The [80 Chinese questions](decision/questions.csv) describe 20 simulated field scenarios. Each scenario has four variants with the same engineering facts. The [scenario references](decision/references.json) list the expected fields, annotated site facts and public card IDs. Each question ran three times in independent sessions with `gpt-6.2-sol` at the provider's default temperature and `text-embedding-3-large`. The same scenarios informed development and testing.
 
 | Variant | Format and wording | Field F1 | Strict EM | Hit@1 | Hit@5 | VCMR |
@@ -39,4 +41,4 @@ The [19 first-round answers](decision/answers.md) continued through applicabilit
 
 ### Trace a result
 
-Look up V4-056 in the question file and S14 in the references. The observation describes a 26 mm scratch on a PE stay cable sheath. The first-round record links to the [decision graph](../core/data/decision_graph.json) through its public card ID. The card explicitly covers scratching and gives no length threshold. The [answer](decision/answers.md#v4-056) distinguishes the measured length from the depth and penetration checks needed before repair.
+Look up V4-056 in the question file and S14 in the references. The observation describes a 26 mm scratch on a PE stay cable sheath. The first-round record links to the [decision graph](https://github.com/Li-xing1/BMD-Agen/blob/4d58f96a85bcf46cad1f083fb7ff9ba2a6b1726e/core/data/decision_graph.json) through its public card ID. The card explicitly covers scratching and gives no length threshold. The [answer](decision/answers.md#v4-056) distinguishes the measured length from the depth and penetration checks needed before repair.

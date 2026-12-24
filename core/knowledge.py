@@ -14,7 +14,7 @@ from .runtime import ROOT, event
 
 TERMS = ("bridge_type", "component", "material", "defect")
 FIELDS = (*TERMS, "condition", "repair_plan")
-SNAPSHOT_VERSION = "2"
+SNAPSHOT_VERSION = "3"
 VARIANTS = """
 CREATE TABLE IF NOT EXISTS defect_variants (
     term TEXT NOT NULL, card TEXT NOT NULL REFERENCES cards(id) ON DELETE CASCADE,
@@ -94,9 +94,10 @@ class Store:
         if vectors.shape != (len(vocab["terms"]), 3072) or not np.isfinite(vectors).all():
             raise ValueError("Invalid vocabulary vectors")
         with self.sql:
+            # Retired public IDs may be absent from the incoming snapshot.
+            self.sql.execute("DELETE FROM sources WHERE report IS NULL")
+            self.sql.execute("DELETE FROM cards WHERE NOT EXISTS (SELECT 1 FROM sources WHERE card=cards.id)")
             for card in cards:
-                self.sql.execute("DELETE FROM sources WHERE card=? AND report IS NULL", (card["id"],))
-                self.sql.execute("DELETE FROM cards WHERE id=?", (card["id"],))
                 self.sql.execute("INSERT INTO cards VALUES (?,?,?,?,?,?,?)",
                                  (card["id"], *(card[field] for field in FIELDS)))
                 self.sql.execute("INSERT INTO sources (card, kind) VALUES (?,?)",

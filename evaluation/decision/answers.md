@@ -1,6 +1,6 @@
 # First-round answers to V4 field questions
 
-These 19 questions continued through applicability assessment and answer generation in the first repetition. The Chinese responses retain the original findings and recommendations. Bridge names and dates are generalized, and each source number points to a [public decision card](../../core/data/decision_graph.json).
+These 19 questions continued through applicability assessment and answer generation in the first repetition. The Chinese responses retain the original findings and recommendations. Bridge names and dates are generalized, and each source number points to a [public decision card in the evaluation snapshot](https://github.com/Li-xing1/BMD-Agen/blob/4d58f96a85bcf46cad1f083fb7ff9ba2a6b1726e/core/data/decision_graph.json).
 
 ## V4-002
 
