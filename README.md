@@ -16,6 +16,8 @@ Across 95 cards, the optional `defect_variants` lists record 306 links to specif
 
 ## Evaluation
 
+The [knowledge extraction results](evaluation/README.md#knowledge-extraction-results) cover three repetitions on 52 passages. Initial and validated extraction each matched 143 of 150 reference branch instances, with a mean F1 of 95.33%.
+
 The [evaluation guide](evaluation/README.md) describes the decision card matching benchmark, its reference data and the scoring rules. Run `python evaluation/score.py` from the repository root with Python 3.11 to recompute the metrics offline using the standard library.
 
 - [80 field questions](evaluation/decision/questions.csv) cover 20 scenarios in four variants. The [reference labels](evaluation/decision/references.json) and [240 recorded runs](evaluation/decision/results.json) use the public card identifiers. Field F1 was 93.65%, strict exact match was 74.58%, and all 240 runs met the top-five and basic condition criteria.
